@@ -4,6 +4,7 @@
 
 - local vault onboarding and passable Secret Question setup;
 - calculator mode and its chooser removed;
+- paid-tier labels and account-upgrade gates removed; legacy features are freeware;
 - integrated browser removed from the SafeBox drawer and Settings;
 - obsolete Device Migration page removed; Back up and Restore stay available;
 - Settings reorganized into compact sections with aligned maintenance rows;
@@ -11,6 +12,7 @@
 - offline setup without active ads or telemetry providers;
 - Inter type, layered monochrome surfaces, and a softened red accent;
 - dark/light keyboard and window-bar colors follow the selected theme;
+- sidebar font, row height, padding and icon metrics are shared by both themes;
 - About identifies itsnilith and displays AGPL-3.0 information;
 - package ID is `com.itsnilith.locked`.
 
@@ -18,10 +20,10 @@
 
 - Apktool compile, zipalign and maintainer signing succeeded;
 - static resource compile/link, binding-ID checks and contrast checks passed;
-- fresh package install/start on the target Samsung device reached the PIN
-  screen with window focus, and the recent log contained no app FATAL or ANR;
-- the complete first-run sequence is still unverified because that would clear
-  the existing vault data on the test device.
+- Apktool compile, zipalign and maintainer signing completed for this build;
+- the package metadata and signing certificate were verified locally;
+- installation and runtime behavior of this exact APK remain unverified because
+  no Android device is connected to the build host.
 
 ## Known publication boundary
 

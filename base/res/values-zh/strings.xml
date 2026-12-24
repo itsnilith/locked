@@ -268,10 +268,10 @@ Locked將在支付寶中向您發送通知消息。"</string>
 
 方法一(推薦)： 
 備份： 
-將您設備根目錄的 .locked_vault 文件夾（注意該文件夾為隱藏文件夾，需要顯示隱藏文件才可以查看）拷貝至電腦或其他存儲介質中。 
+將您設備根目錄的.locked_vault 文件夾（注意該文件夾為隱藏文件夾，需要顯示隱藏文件才可以查看）拷貝至電腦或其他存儲介質中。 
 恢復： 
 1.如果您的新設備已經安裝了Locked，請先恢復或導出所有的文件以免丟失。 
-2.將 .locked_vault 文件夾拷貝到您的新設備的根目錄下。 
+2.將.locked_vault 文件夾拷貝到您的新設備的根目錄下。 
 3.重新打開Locked。 
 上述方法同樣適用於同一台設備的備份和恢復。 
 
@@ -554,7 +554,7 @@ PS：此後要想查看加密數據請登錄該賬戶。"</string>
     <string name="find_lost_file_method_msg">請將加密文件放到設備存儲根目錄下的LostFile文件夾中，已經準備好了嗎？</string>
     <string name="find_lost_file_notice_msg">"即將對加密文件進行解密處理。         
 
-※若文件的加密方式為隱藏，將無法使用此方式進行恢復，需要您自行修改加密文件的擴展名，如圖片修改為 xxx.jpg 等、視頻修改為 xxx.mp4 等。加密文件的存儲路徑位於您設備根目錄的 .locked_vault 文件夾下（注意該文件夾為隱藏文件夾，需要顯示隱藏文件才可以查看）。"</string>
+※若文件的加密方式為隱藏，將無法使用此方式進行恢復，需要您自行修改加密文件的擴展名，如圖片修改為 xxx.jpg 等、視頻修改為 xxx.mp4 等。加密文件的存儲路徑位於您設備根目錄的.locked_vault 文件夾下（注意該文件夾為隱藏文件夾，需要顯示隱藏文件才可以查看）。"</string>
     <string name="find_way">找回方式</string>
     <string name="finger_identification_failed">指紋不匹配，還可嘗試%1$d次</string>
     <string name="finger_identification_failed_one">指紋不匹配，還可嘗試1次</string>
@@ -663,7 +663,7 @@ PS：此後要想查看加密數據請登錄該賬戶。"</string>
     <string name="info">信息</string>
     <string name="info_msg">"1.若在您未刪除Locked中任何數據的情況下，不慎將App 卸載，如果您未註冊過賬號，重裝後輸入相同的解鎖密碼可繼續查看先前的加密數據。     
 
-2.加密文件的存儲路徑位於您設備根目錄的 .locked_vault 文件夾下（注意該文件夾為隱藏文件夾，需要顯示隱藏文件才可以查看），請不要刪除該文件夾下的任何文件。     
+2.加密文件的存儲路徑位於您設備根目錄的.locked_vault 文件夾下（注意該文件夾為隱藏文件夾，需要顯示隱藏文件才可以查看），請不要刪除該文件夾下的任何文件。     
 
 3.您的加密文件只保存在本地，在恢復出廠設置、更換新設備前請先進行數據備份。     
 
@@ -672,7 +672,7 @@ PS：此後要想查看加密數據請登錄該賬戶。"</string>
 
 2.若在您未刪除Locked中任何數據的情況下，不慎將 App 卸載，重裝後輸入相同的解鎖密碼可繼續查看先前的加密數據。     
 
-3.加密文件的存儲路徑位於您設備根目錄的 .locked_vault 文件夾下（注意該文件夾為隱藏文件夾，需要顯示隱藏文件才可以查看），請不要刪除該文件夾下的任何文件。     
+3.加密文件的存儲路徑位於您設備根目錄的.locked_vault 文件夾下（注意該文件夾為隱藏文件夾，需要顯示隱藏文件才可以查看），請不要刪除該文件夾下的任何文件。     
 
 4.您的加密文件只保存在本地，在恢復出廠設置、更換新設備前請先進行數據備份。     
 
@@ -1032,7 +1032,7 @@ PS：此後要想查看加密數據請登錄該賬戶。"</string>
     <string name="please_retry_after_seconds">正在等待微信返回結果，請%1$d秒後再試</string>
     <string name="please_specify_an_encryption_method_for_the_files">請指定一個文件的加密方式</string>
     <string name="please_wait">請稍候…</string>
-    <string name="premium">高級賬戶(終身享用)</string>
+    <string name="premium">Account</string>
     <string name="premium_key">高級版密鑰</string>
     <string name="premium_version">高級版</string>
     <string name="press_again_exit">再按一次退出</string>
@@ -1092,10 +1092,10 @@ PS：此後要想查看加密數據請登錄該賬戶。"</string>
     <string name="remove_black_hole">不顯示更多應用</string>
     <string name="remove_black_hole_explanation">隱藏側邊欄中的我的更多應用選項</string>
     <string name="rename">重命名</string>
-    <string name="rename_locked_vault_failed">"原有的目錄改名為 .locked_vault.old 失敗，可能該文件正在被佔用，請重啟手機後再試。若仍提示此錯誤請手動恢復，恢復方法為：         
+    <string name="rename_locked_vault_failed">"原有的目錄改名為.locked_vault.old 失敗，可能該文件正在被佔用，請重啟手機後再試。若仍提示此錯誤請手動恢復，恢復方法為：         
 1.將備份文件名改為 LockedBackup.zip         
 2.解壓縮 
-3.將解壓縮後的 LockedBackup 文件夾下的所有文件拷貝並替換至設備根目錄的 .locked_vault 文件夾下（注意該文件夾為隱藏文件夾，需要顯示隱藏文件才可以查看），替換前請備份原有的 .locked_vault 文件夾，防止誤操作導致現有的文件丟失         
+3.將解壓縮後的 LockedBackup 文件夾下的所有文件拷貝並替換至設備根目錄的.locked_vault 文件夾下（注意該文件夾為隱藏文件夾，需要顯示隱藏文件才可以查看），替換前請備份原有的.locked_vault 文件夾，防止誤操作導致現有的文件丟失         
 4.操作完成後，請點擊應用設置內的\"清理內存\"，或重啟手機"</string>
     <string name="request_authorize">請求授權</string>
     <string name="request_usage_access_detail">此功能需要獲得“輔助功能”權限才能為您服務，請點擊「確定」進行設置。</string>
@@ -1106,7 +1106,7 @@ PS：此後要想查看加密數據請登錄該賬戶。"</string>
     <string name="restore_and_export">恢復和導出</string>
     <string name="restore_backup">恢復備份</string>
     <string name="restore_backup_detail">備份文件將從設備根目錄下的 Locked/Backups/LockedBackup.db 中讀取</string>
-    <string name="restore_backup_msg">即將使用您的備份文件來恢復數據，原有的 .locked_vault 目錄將被改名為 .locked_vault.old，然後我們才會用備份文件創建新的 .locked_vault 目錄及其加密數據。立即恢復備份嗎？</string>
+    <string name="restore_backup_msg">即將使用您的備份文件來恢復數據，原有的.locked_vault 目錄將被改名為.locked_vault.old，然後我們才會用備份文件創建新的.locked_vault 目錄及其加密數據。立即恢復備份嗎？</string>
     <string name="restore_backup_success">恢復備份成功，即將重啟應用</string>
     <string name="restore_file">恢復文件</string>
     <string name="restore_file_prompt">將您的加密文件恢復到原始路徑或進行其他操作</string>
@@ -1115,7 +1115,7 @@ PS：此後要想查看加密數據請登錄該賬戶。"</string>
 請重啟手機後再試。若仍提示此錯誤請手動恢復，恢復方法為：         
 1.將備份文件名改為 LockedBackup.zip         
 2.解壓縮 
-3.將解壓縮後的 LockedBackup 文件夾下的所有文件拷貝並替換至設備根目錄的 .locked_vault 文件夾下（注意該文件夾為隱藏文件夾，需要顯示隱藏文件才可以查看），替換前請備份原有的 .locked_vault 文件夾，防止誤操作導致現有的文件丟失         
+3.將解壓縮後的 LockedBackup 文件夾下的所有文件拷貝並替換至設備根目錄的.locked_vault 文件夾下（注意該文件夾為隱藏文件夾，需要顯示隱藏文件才可以查看），替換前請備份原有的.locked_vault 文件夾，防止誤操作導致現有的文件丟失         
 4.操作完成後，請點擊應用設置內的\"清理內存\"，或重啟手機"</string>
     <string name="restore_multi_file_success">%1$d個文件已移至回收站</string>
     <string name="restore_now">立即修復</string>

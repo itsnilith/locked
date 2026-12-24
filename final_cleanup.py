@@ -15,19 +15,25 @@ BASE = ROOT / "base"
 apktool = BASE / "apktool.yml"
 text = apktool.read_text()
 text = re.sub(r"versionCode: \d+", "versionCode: 100", text)
-text = re.sub(r"versionName: .*", "versionName: 1.0.0-beta", text)
+text = re.sub(r"versionName: .*", "versionName: v1.0.0-beta", text)
 apktool.write_text(text)
 manifest_version = BASE / "AndroidManifest.xml"
 manifest_text = manifest_version.read_text()
 if "android:versionName=" in manifest_text:
-    manifest_text = re.sub(r'android:versionName="[^"]*"', 'android:versionName="1.0.0-beta"', manifest_text, count=1)
+    manifest_text = re.sub(r'android:versionName="[^"]*"', 'android:versionName="v1.0.0-beta"', manifest_text, count=1)
 else:
-    manifest_text = manifest_text.replace('<manifest ', '<manifest android:versionName="1.0.0-beta" ', 1)
+    manifest_text = manifest_text.replace('<manifest ', '<manifest android:versionName="v1.0.0-beta" ', 1)
 manifest_version.write_text(manifest_text)
 
 # Remove calculator-mode activities and aliases from the active manifest.
 manifest_path = BASE / "AndroidManifest.xml"
 manifest = manifest_path.read_text()
+manifest = re.sub(
+    r'(<activity\b[^>]*android:name="com\.hld\.anzenbokusu\.mvp\.ui\.activity\.SettingsActivity")[^>]*>',
+    lambda match: re.sub(r'\s+android:exported="[^"]*"', '', match[0]),
+    manifest,
+    count=1,
+)
 manifest = re.sub(
     r'\s*<activity\b[^>]*android:name="com\.hld\.anzenbokusu\.widgets\.calculator\.CalculatorActivity"[^>]*/>',
     '', manifest,
@@ -103,10 +109,9 @@ pin_smali.write_text(value)
 # rebuilt Settings layout. Make its click route inert as a second guard.
 settings_smali = BASE / "smali_classes2/com/hld/anzenbokusu/mvp/ui/activity/SettingsActivity.smali"
 value = settings_smali.read_text()
-value = re.sub(
-    r'(?s)(    :sswitch_11\n).*?(?=\n\s*:sswitch_12\n)',
-    r'\1    goto :goto_0\n', value, count=1,
-)
+value = re.sub(r'\n[ \t]*\n(?:[ \t]*\n){2,}', '\n\n\n', value)
+value = re.sub(r'(?s)(    :sswitch_11\n).*?(?=\n\s*:sswitch_12\n)', r'\1    goto :goto_0\n', value, count=1)
+value = re.sub(r'(    :sswitch_11\n    goto :goto_0\n)\n{3,}(?=\s*:sswitch_12)', r'\1\n\n', value, count=1)
 settings_smali.write_text(value)
 
 # Remove the remaining visible translator row from settings.
@@ -120,6 +125,136 @@ if '@id/help_translate_tv' not in value:
         1,
     )
 settings.write_text(value)
+
+# Retire subscription entry points from the product UI while keeping the
+# existing feature screens. The user-facing names no longer advertise paid
+# tiers; the actual feature entitlement checks are patched below.
+for locale_file in (BASE/'res').glob('values*/strings.xml'):
+    source=locale_file.read_text()
+    source=source.replace('<string name="">','<string name="premium">')
+    def remove_premium_badge(match):
+        content=match.group(2)
+        content=re.sub(r'[ \t]*\([ \t]*Premium[ \t]*\)', '', content, flags=re.I)
+        content=re.sub(r'\bPremium\b', '', content, flags=re.I)
+        content=re.sub(r' +([,.;:!?])', r'\1', content)
+        content=re.sub(r'([A-Za-z])  +([,.;:!?])', r'\1\2', content)
+        return match.group(1)+content+match.group(3)
+    source=re.sub(r'(^[ \t]*<string\b[^>]*>)(.*?)(</string>)',remove_premium_badge,source,flags=re.S|re.I|re.M)
+    if locale_file.parent.name in ('values','values-en','values-en-rAU','values-en-rCA','values-en-rGB','values-en-rIN'):
+        names={
+            'random_keyboard_premium':'Random Password Keyboard',
+            'app_lock_fake_premium':'Lock Disguise',
+            'fake_icon_premium':'Icon Disguise',
+            'hide_app_icon_premium':'Hide App Icon',
+            'intruder_shoot_premium':'Intruder Selfie',
+            'rock_close_premium':'Shake Close',
+            'screen_shoot_forbid_premium':'Prohibit Screenshots',
+            'theme_manager':'Theme Manager',
+            'fingerprint_lock':'Fingerprint Unlock',
+            'unlock_mode_time_premium':'Time PIN',
+            'primary_color_premium':'Primary Color',
+            'accent_color_premium':'Accent Color',
+        }
+        for key,label in names.items():
+            pattern=r'(<string name="'+re.escape(key)+r'"[^>]*>).*?(</string>)'
+            source=re.sub(pattern,lambda m:m.group(1)+label+m.group(2),source,count=1,flags=re.S)
+    locale_file.write_text(source)
+
+# Keep legacy resource IDs available to generated bindings, but replace visible
+# purchase labels with feature names and neutral offline copy.
+for locale_dir in (BASE/'res').glob('values*'):
+    p=locale_dir/'strings.xml'
+    if not p.exists(): continue
+    s=p.read_text()
+    if locale_dir.name in ('values','values-en','values-en-rAU','values-en-rCA','values-en-rGB','values-en-rIN'):
+        labels={
+            'advanced_account':'Account','advanced_account_expired':'Account unavailable',
+            'advanced_account_function':'Feature unavailable','advanced_account_function_msg':'This feature is unavailable offline.',
+            'free_account_create_folder_count_msg':'Unable to create another folder.',
+            'free_account_encrypt_file_count_msg':'Unable to add another encrypted file.',
+            'free_account_hide_app_count_msg':'Unable to hide another app.',
+            'only_vip_support_encrypt_folder':'Folder encryption is unavailable.',
+            'free_trial_msg':'This feature is available in this build.',
+            'free_update_account_msg':'This feature is available in this build.',
+            'free_update_success':'Feature access is available in this build.',
+            'advanced_account_about_to_expired_msg':'Account status is unavailable offline.',
+            'advanced_account_expired_msg':'Account status is unavailable offline.',
+            'probation_account_about_to_expired_msg':'Account status is unavailable offline.',
+            'probation_account_expired_msg':'Account status is unavailable offline.',
+            'account_update_success':'Account status is unavailable offline.',
+            'already_install_premium_key':'Account status is unavailable offline.',
+            'bargain_sale_content_text':'',
+            'activate_code_explanation':'',
+            'alipay_msg':'',
+            'other_pay_explanation':'',
+            'days_lifelong_update_plus':'',
+            'update_account':'',
+            'update_and_restore_account':'',
+            'update_to_advanced_account':'',
+            'update_now':'',
+            'pay_title':'',
+            'free_update_account':'Account settings','free_update_advanced_account':'ACCOUNT SETTINGS',
+            'manage_subscriptions':'Account settings','pay_title':'Account settings',
+            'already_install_premium_key':'Account settings','premium':'Account','premium_key':'Account key',
+            'premium_version':'Free version',
+        }
+        for name,label in labels.items():
+            pattern=r'(<string name="'+re.escape(name)+r'"[^>]*>).*?(</string>)'
+            s=re.sub(pattern,lambda match:match.group(1)+label+match.group(2),s,count=1,flags=re.S)
+    if locale_dir.name in ('values-es','values-pt'):
+        pattern=r'(<string name="premium"[^>]*>).*?(</string>)'
+        s=re.sub(pattern,r'\1Cuenta\2',s,count=1,flags=re.S)
+    p.write_text(s)
+
+for locale_file in (BASE/'res').glob('values*/strings.xml'):
+    s=locale_file.read_text()
+    s=re.sub(r'(<string name="premium"[^>]*>).*?(</string>)',r'\1Account\2',s,count=1,flags=re.S|re.I)
+    def strip_tier_words(match):
+        content=re.sub(r'(?i)[ \t]*\([ \t]*Premium[ \t]*\)', '', match.group(2))
+        content=re.sub(r'(?i)\bPremium\b', '', content)
+        return match.group(1)+content+match.group(3)
+    s=re.sub(r'(^[ \t]*<string\b[^>]*>)(.*?)(</string>)',strip_tier_words,s,flags=re.S|re.I|re.M)
+    locale_file.write_text(s)
+
+# These two methods return whether an upgrade dialog should block a feature.
+# Offline freeware has no paid tier, so both predicates always allow access.
+base_activity=BASE/'smali_classes2/com/hld/anzenbokusu/base/BaseActivity.smali'
+source=base_activity.read_text()
+for signature in ('Wwwwwwwwwwwwv()Z','Wwwwwwwwwwwwwv()Z'):
+    pattern=r'(?ms)^(\.method public '+re.escape(signature)+r')\n.*?^\.end method'
+    replacement=r'\1'+'\n    .locals 1\n    const/4 v0, 0x0\n    return v0\n.end method'
+    source,count=re.subn(pattern,replacement,source,count=1)
+    if count!=1:
+        raise SystemExit('Unable to patch freeware entitlement predicate: '+signature)
+protected_pattern=r'(?ms)^\.method protected Wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwvv\(Z\)Z\n.*?^\.end method'
+source,count=re.subn(protected_pattern,
+    '.method protected Wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwvv(Z)Z\n    .locals 1\n    const/4 v0, 0x1\n    return v0\n.end method',source,count=1)
+if count!=1:
+    raise SystemExit('Unable to grant offline freeware feature access')
+base_activity.write_text(source)
+
+# DirectoryFileActivity used a stored paid-tier flag to cap encrypted folders.
+# Keep its existing selection logic, but initialize the cap flag as disabled.
+directory_activity=BASE/'smali_classes2/com/hld/anzenbokusu/mvp/ui/activity/DirectoryFileActivity.smali'
+source=directory_activity.read_text()
+assignment='    iput-boolean v0, p0, Lcom/hld/anzenbokusu/mvp/ui/activity/DirectoryFileActivity;->Wwwwwwwwwwwwwwwwwwwv:Z'
+if source.count(assignment)!=1:
+    raise SystemExit('Unexpected folder-cap initialization')
+source=source.replace('    invoke-direct {p0}, Lcom/hld/anzenbokusu/mvp/ui/activity/DirectoryFileActivity;->WWwwwwwwwwwwwwvvv()Z\n\n    .line 61\n    .line 62\n    .line 63\n    move-result v0\n\n    .line 64\n'+assignment,
+                      '    const/4 v0, 0x0\n\n    .line 61\n    .line 62\n    .line 63\n    nop\n\n    .line 64\n'+assignment,1)
+directory_activity.write_text(source)
+
+# Existing product code uses this persisted boolean with true meaning an
+# enabled account. Seed it for current offline installs so older helper paths
+# (feature visibility and account badges) see the same entitlement.
+preference=BASE/'smali_classes2/com/hld/anzenbokusu/base/BaseActivity.smali'
+source=preference.read_text()
+source=source.replace('    const-string p1, "vault_premium_account"\n\n    .line 2\n    .line 3\n    const/4 v0, 0x0',
+                      '    const-string p1, "vault_premium_account"\n\n    .line 2\n    .line 3\n    const/4 v0, 0x1',1)
+preference.write_text(source)
+
+# The night-qualified drawer resources must use the same metrics and text
+# styles as day mode; shared rows are normalized by locked_ui.py.
 
 # About is local and reproducible: author, version, and license only. Remove
 # feedback/translation actions that previously depended on broken links.
@@ -140,7 +275,7 @@ set_string("translate_msg", "Author and maintainer: itsnilith")
 set_string("about_author", "itsnilith")
 set_string("license_agpl_v3", "GNU Affero General Public License v3.0 (AGPL-3.0)")
 set_string("license_agpl_v3_body", "Copyright © 2026 itsnilith. This program is free software under the GNU Affero General Public License version 3.")
-set_string("app_version", "v%1$s")
+set_string("app_version", "%1$s")
 set_string("app_name", "locked")
 set_string("backup_more_than_2gb", "Automatic backup supports encrypted files under 2 GB. For larger files, use manual export and keep a separate copy of the encrypted files.")
 # This screen renders app_version using getPackageInfo().versionName. Keep
@@ -156,6 +291,7 @@ value = re.sub(r'(?s)(:sswitch_0\n).*?(?=\n\s*\.line 17\n\s*:sswitch_1)', r'\1  
 value = re.sub(r'(?s)(:sswitch_2\n).*?(?=\n\s*\.line 41\n\s*:sswitch_3)', r'\1    goto :goto_0\n', value, count=1)
 value = re.sub(r'(?s)(:sswitch_5\n).*?(?=\n\s*\.line 64\n\s*:sswitch_6)', r'\1    goto :goto_0\n', value, count=1)
 value = re.sub(r'(?s)(:sswitch_8\n).*?(?=\n\s*:goto_0)', r'\1    goto :goto_0\n', value, count=1)
+value = re.sub(r'\n[ \t]*\n(?:[ \t]*\n){2,}', '\n\n\n', value)
 about_smali.write_text(value)
 
 about_layout = """<?xml version=\"1.0\" encoding=\"utf-8\"?>

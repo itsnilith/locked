@@ -71,10 +71,10 @@ Para asegurar el uso estable, por favor agrega Locked a la lista blanca de limpi
     <string name="account_or_password_incorrect">La cuenta o contraseña son inválidas</string>
     <string name="account_password">Contraseña de la cuenta</string>
     <string name="account_status">Estado de la cuenta</string>
-    <string name="account_update_success">Has mejorado a una cuenta premium exitosamente.</string>
+    <string name="account_update_success">Has mejorado a una cuenta  exitosamente.</string>
     <string name="activate">Activar</string>
     <string name="activate_code">Código de activación</string>
-    <string name="activate_code_explanation">Lanzaremos algunos códigos de activación para cuentas premium mensualmente en el grupo QQ (303173272)</string>
+    <string name="activate_code_explanation">Lanzaremos algunos códigos de activación para cuentas  mensualmente en el grupo QQ (303173272)</string>
     <string name="activite_xposed_please">Por favor activa el módulo One Vision en el instalador Xposed y reinicia el dispositivo. Si no funciona, asegúrate de no tener alguna restricción en el instalador Xposed e intenta volver marcar activo y reiniciar.</string>
     <string name="add_app">Agregar aplicación</string>
     <string name="add_bookmark">Agregar favorito</string>
@@ -86,12 +86,12 @@ Para asegurar el uso estable, por favor agrega Locked a la lista blanca de limpi
     <string name="add_to_vault">Añadir a Vault</string>
     <string name="added_a_bookmark">Favorito agregado.</string>
     <string name="address_already_copied">La url ha sido copiada al portapapeles.</string>
-    <string name="advanced_account">Premium</string>
-    <string name="advanced_account_about_to_expired_msg">El periodo de tu cuenta premium es válido por %1$d día(s) restantes, ¿Recargar ahora?</string>
-    <string name="advanced_account_expired">Premium Expirada</string>
-    <string name="advanced_account_expired_msg">Tu cuenta premium ha expirado, ¿Recargar ahora?</string>
-    <string name="advanced_account_function">Esta es una característica Premium</string>
-    <string name="advanced_account_function_msg">Mejora a una cuenta premium para usar esta y otras características premium.</string>
+    <string name="advanced_account"></string>
+    <string name="advanced_account_about_to_expired_msg">El periodo de tu cuenta  es válido por %1$d día(s) restantes, ¿Recargar ahora?</string>
+    <string name="advanced_account_expired"> Expirada</string>
+    <string name="advanced_account_expired_msg">Tu cuenta  ha expirado, ¿Recargar ahora?</string>
+    <string name="advanced_account_function">Esta es una característica </string>
+    <string name="advanced_account_function_msg">Mejora a una cuenta  para usar esta y otras características.</string>
     <string name="advanced_setting">Avanzado</string>
     <string name="advice">RETROALIMENTACION</string>
     <string name="after_exit_app">Después de salir de Locked</string>
@@ -103,7 +103,7 @@ Para asegurar el uso estable, por favor agrega Locked a la lista blanca de limpi
     <string name="aiqiyi">IQIYI</string>
     <string name="alipay">Alipay</string>
     <string name="alipay_after_add_friend">Tips: Después de la transferencia debes asegurarte de agregar amigos Alipay.</string>
-    <string name="alipay_msg">"Gracias por usar Locked. Por favor usa la transferencia [Alipay] para transferir a Locked, nosotros rápidamente (dentro de un día laboral) mejoraremos/recargaremos tu cuenta premium, gracias por tu apoyo! 
+    <string name="alipay_msg">"Gracias por usar Locked. Por favor usa la transferencia [Alipay] para transferir a Locked, nosotros rápidamente (dentro de un día laboral) mejoraremos/recargaremos tu cuenta, gracias por tu apoyo! 
 La operación es la siguiente： 
   1.Toca el botón [Pay] 
   2.Ingresa el monto del plan a pagar 
@@ -114,12 +114,12 @@ Locked te enviará un mensaje a Alipay."</string>
     <string name="alipay_reward">Vía Alipay</string>
     <string name="all_encrypted_files_export">Todos los archivos encriptados (Excepto los archivos en la papelera) serán desencriptados y exportados a la carpeta Locked/Export en el directorio raíz del dispositivo. ¿Estás seguro de exportar?</string>
     <string name="all_encrypted_files_restore">Todos los archivos encrpitados (Excepto los archivos en la papelera) serán desencriptados y exportados a su carpeta original. ¿Estás seguro de exportar?</string>
-    <string name="allow_fingerprint_unlock_fake">Permitir ingresar con huella (Premium)</string>
+    <string name="allow_fingerprint_unlock_fake">Permitir ingresar con huella</string>
     <string name="allow_fingerprint_unlock_fake_explanation">Se premitirá la huella para ingresar a Locked desde el calculadora</string>
     <string name="already_activated_code">Este código de activación ya ha sido usado.</string>
     <string name="already_copy_result">Resultados de la operación de copiado</string>
     <string name="already_expired">Expirada</string>
-    <string name="already_install_premium_key">Haz instalado la clave Premium y tendrás todas las características Premium.</string>
+    <string name="already_install_premium_key">Haz instalado la clave  y tendrás todas las características.</string>
     <string name="already_lifelong_account">¡Ya tienes una cuenta \"De por vida\"!</string>
     <string name="already_new_version">Revisando, por favor espera…</string>
     <string name="already_open">ENCENDIDO</string>
@@ -151,12 +151,12 @@ Locked te enviará un mensaje a Alipay."</string>
     <string name="app_lock_fail">• El bloque de aplicaciones no funciona.</string>
     <string name="app_lock_fail_explanation">"1.El servicio de accesibilidad pudo desactivarse inesperadamente, por favor activa el servicio de accesibilidad. 
 2.Sí el servicio de Accesibilidad está activado, desactívalo y actívalo otra vez. 
-3.Sí vuelves a activar el servicio de Accesibilidad y aún no funciona , intenta salir de la aplicación e iniciarla de nuevo. 
+3.Sí vuelves a activar el servicio de Accesibilidad y aún no funciona, intenta salir de la aplicación e iniciarla de nuevo. 
 4.Sí intentas el método de arriba y aún no soluciona el problema, necesitas reiniciar tu dispositivo."</string>
     <string name="app_lock_fake">Disfraz de bloqueo</string>
     <string name="app_lock_fake_explanation">Mostrar un mensaje falso de aplicación detenida para prevenir que otros intenten entrar</string>
     <string name="app_lock_fake_introduce">Mantén presionado el botón \"OK\".</string>
-    <string name="app_lock_fake_premium">Disfraz de bloqueo (Premium)</string>
+    <string name="app_lock_fake_premium">Disfraz de bloqueo</string>
     <string name="app_lock_help_part1">\"Bloqueo de Aplicación\" utiliza accesibilidad para bloquear las aplicaciones, necesitas asegurarte de que el servicio de accesibilidad está encendido y que puede ejecutarse en segundo plano.</string>
     <string name="app_lock_help_part2">"El servicio de Accesibilidad pudo desactivarse inesperadamente, por favor activa el servicio de Accesibilidad. 
 Si reactivas el servicio de Accesibilidad y aún así no funciona, intenta salir de la aplicación y reiniciarla. Si el método anterior no resuelve el problema, necesitas reiniciar tu dispositivo. 
@@ -255,7 +255,7 @@ A continuación, puede optar por permitirnos a nosotros y/o a nuestros socios ut
 
 Esto podría tomar algunos minutos. Por favor no apagues el teléfono o uses otras aplicaciones."</string>
     <string name="baidu_picture">Imagenes Baidu</string>
-    <string name="bargain_sale_content_text">Mejora a una cuenta premium, en venta…</string>
+    <string name="bargain_sale_content_text">Mejora a una cuenta, en venta…</string>
     <string name="bargain_sale_msg">¡Los planes De por vida están en venta, el evento terminará pronto!!</string>
     <string name="bargain_sale_title">Descuento</string>
     <string name="before_day">"hace %d  día(s)"</string>
@@ -293,10 +293,10 @@ Esto podría tomar algunos minutos. Por favor no apagues el teléfono o uses otr
 
 Opción 1 (Recomendado): 
 Respaldar: 
-Copia la carpeta .locked_vault en directorio raíz del dispositivo (Es una carpeta oculta, para verla necesitas activar la opción para mostrar archivos ocultos) a tu computadora u otro medio de almacenamiento. 
+Copia la carpeta.locked_vault en directorio raíz del dispositivo (Es una carpeta oculta, para verla necesitas activar la opción para mostrar archivos ocultos) a tu computadora u otro medio de almacenamiento. 
 Restaurar: 
 1.Si tu nuevo dispositivo tiene instalada Locked, por favor restaura o exporta todos los archivos para evitar perdida. 
-2.Copia la carpeta .locked_vault al directorio raíz de tu nuevo dispositivo. 
+2.Copia la carpeta.locked_vault al directorio raíz de tu nuevo dispositivo. 
 3.Reinicia Locked. 
 El metodo de arriba también aplica para respaldar y restaurar en el mismo dispositivo. 
 
@@ -316,11 +316,11 @@ Esto podría tomar algunos minutos, especialmente si tienes muchos archivos priv
     <string name="change_language_contact_us">Cambiar idioma</string>
     <string name="change_mobile">• Cómo mover mis archivos a un nuevo dispositivo.</string>
     <string name="change_mobile_explanation">"Respaldo： 
-Copia la carpeta .locked_vault en el directorio raíz de tu dispositivo a tu computadora o algún otro medio de almacenamiento. 
+Copia la carpeta.locked_vault en el directorio raíz de tu dispositivo a tu computadora o algún otro medio de almacenamiento. 
 
 Restaura： 
 1.Si tu nuevo dispositivo tiene Locked instalado, por favor restaura o exporta todos los archivos para evitar pérdida. 
-2.Copia la carpeta .locked_vault respaldada al directorio raíz de tu nuevo dispositivo. 
+2.Copia la carpeta.locked_vault respaldada al directorio raíz de tu nuevo dispositivo. 
 3.Inicia Locked."</string>
     <string name="change_name">Cambiar nombre de usuario</string>
     <string name="change_password_encrypted_files_info_msg">"¿Quieres cambiar la contraseña y re-encriptar todos tus datos?
@@ -417,10 +417,10 @@ Creado: %2$s"</string>
     <string name="create_vault">CREAR BÓVEDA</string>
     <string name="current_encrypt_mode_explanation">Encriptar: Encripta todos los bits de un archivo y es adecuado para archivos pequeños y de alta seguridad. Ocultar: Manipula solo nombres de archivo y es adecuado para archivos grandes de baja seguridad.</string>
     <string name="current_open_number">El numero para iniciar actual es %1$s, toca aquí para cambiar.</string>
-    <string name="custom_app_hide_wallpaper">Fondo de pantalla personalizado (Premium)</string>
+    <string name="custom_app_hide_wallpaper">Fondo de pantalla personalizado</string>
     <string name="custom_color">Color personalizado</string>
     <string name="custom_define">Personalizado</string>
-    <string name="custom_picture">Imagen Personalizada (Premium)</string>
+    <string name="custom_picture">Imagen Personalizada</string>
     <string name="custom_picture_out_of_memory">Afectado por el tamaño de la imagen, podría ocurrir desbordamiento de memoria fácilmente en modelos de gama baja o cuando no hay suficiente memoria en el dispositivo, causando que la aplicación se cierre.</string>
     <string name="custom_question">Pregunta personalizada</string>
     <string name="custom_wallpaper">Fondo de pantalla personalizado</string>
@@ -448,7 +448,7 @@ Creado: %2$s"</string>
     <string name="default_fragment_explanation">La sección predeterminada que se muestra al iniciar</string>
     <string name="default_wallpaper">Fondo de pantalla predeterminado</string>
     <string name="degrade_to_free_account">Degradar</string>
-    <string name="degrade_to_free_account_success">Has sido degradado a una cuenta gratuita, ¡todas las características premium se han reiniciado!</string>
+    <string name="degrade_to_free_account_success">Has sido degradado a una cuenta gratuita, ¡todas las características  se han reiniciado!</string>
     <string name="delete">Eliminar</string>
     <string name="delete_bookmark">Eliminar favorito</string>
     <string name="delete_bookmark_msg">¿Estás seguro de eliminar este favorito?</string>
@@ -511,7 +511,7 @@ Creado: %2$s"</string>
     <string name="encrypt_file_failed">No se encuentra el archivo encriptado.</string>
     <string name="encrypt_file_no_exist">No se encontraron archivos encriptados.</string>
     <string name="encrypt_file_storage_path">• La ubicación de los archivos encriptados.</string>
-    <string name="encrypt_file_storage_path_explanation">La ruta de almacenamiento de los archivos encriptados está localizada en la carpeta .locked_vault del directorio raíz de tu dispositivo (es una carpeta oculta, debe abrir el interruptor Mostrar archivo oculto para ver), no elimines ningún archivo dentro de esa carpeta.</string>
+    <string name="encrypt_file_storage_path_explanation">La ruta de almacenamiento de los archivos encriptados está localizada en la carpeta.locked_vault del directorio raíz de tu dispositivo (es una carpeta oculta, debe abrir el interruptor Mostrar archivo oculto para ver), no elimines ningún archivo dentro de esa carpeta.</string>
     <string name="encrypt_file_success">%1$d archivos fueron encriptados exitosamente.</string>
     <string name="encrypt_folder">Encriptar Carpeta</string>
     <string name="encrypt_folder_explanation">La carpeta puede ser encriptada directamente</string>
@@ -556,7 +556,7 @@ Creado: %2$s"</string>
     <string name="fake_calculator_icon_explanation">Disfrazar \"Locked\" como \"Calculator\"</string>
     <string name="fake_icon">Icon Disguise</string>
     <string name="fake_icon_explanation">Disfrazar \"Locked\" como \"Converter\"</string>
-    <string name="fake_icon_premium">Disfraz de icono (Premium)</string>
+    <string name="fake_icon_premium">Disfraz de icono</string>
     <string name="fake_icon_premium_explanation">Disfrazar \"Locked\" como \"BlackHole\"</string>
     <string name="fake_icon_setting">Disfrazar icono</string>
     <string name="fake_lock_unlock">Bloquear el bloqueo disfrazado</string>
@@ -601,11 +601,11 @@ La ruta de recuperación es: carpeta Locked/LostFileRestore en el directorio ra�
     <string name="find_lost_file_method_msg">Poner los archivos perdidos en la carpeta LostFile en el directorio raíz del dispositivo. ¿Estás listo?</string>
     <string name="find_lost_file_notice_msg">"Los archivos encriptados serán desencriptados. 
 
-※ Si el modo de encriptación de archivo es oculto, no podrás usar este método para recuperación. Necesitas modificar la extensión del archivo encriptado. Por ejemplo, cambia la extensión de imagen a algo como .jpg, y cambia la extensión de video a un formato como .mp4. La ruta de almacenamiento para los archivos encriptados está localizada en la carpeta .locked_vault en el directorio raíz del dispositivo (Es una carpeta oculta, necesitas activar la opción para mostrar archivos ocultos para poder visualizarla, por favor ten en cuenta que esta no es una carpeta Locked)."</string>
+※ Si el modo de encriptación de archivo es oculto, no podrás usar este método para recuperación. Necesitas modificar la extensión del archivo encriptado. Por ejemplo, cambia la extensión de imagen a algo como.jpg, y cambia la extensión de video a un formato como.mp4. La ruta de almacenamiento para los archivos encriptados está localizada en la carpeta.locked_vault en el directorio raíz del dispositivo (Es una carpeta oculta, necesitas activar la opción para mostrar archivos ocultos para poder visualizarla, por favor ten en cuenta que esta no es una carpeta Locked)."</string>
     <string name="find_way">Modo de búsqueda</string>
     <string name="finger_identification_failed">No fue posible reconocer la huella, tienes %1$d intentos más.</string>
     <string name="finger_identification_failed_one">No fue posible reconocer la huella, tienes un intento más.</string>
-    <string name="fingerprint_lock">Desbloqueo por huella (Premium)</string>
+    <string name="fingerprint_lock">Desbloqueo por huella</string>
     <string name="fingerprint_lock_explanation">Desbloquea la aplicación con la huella registrada</string>
     <string name="fingerprint_show">Mostrar bloqueo por huella</string>
     <string name="fingerprint_show_explanation">La interfaz de desbloqueo muestra la imagen de la huella</string>
@@ -628,17 +628,17 @@ La ruta de recuperación es: carpeta Locked/LostFileRestore en el directorio ra�
     <string name="found_old_encrypted_files_msg">Descubrió que tiene archivos cifrados con una versión anterior a la V1.2, use la opción \"Recuperación manual\".</string>
     <string name="found_order">Se encontró una orden sin terminar：%1$s</string>
     <string name="free_account">Gratuita</string>
-    <string name="free_account_create_folder_count_msg">La cuenta gratuita puede tener solo 3 carpetas encriptadas a la vez, mejora a una cuenta premium para crear carpetas encriptadas ilimitadas y usar otras características premium.</string>
-    <string name="free_account_encrypt_file_count_msg">La cuenta gratuita puede ocultar hasta 100 archivos a la vez, mejora a una cuenta premium para ocultar archivos ilimitados y usar otras características premium.</string>
-    <string name="free_account_hide_app_count_msg">La cuenta gratuita solo puede ocultar hasta 10 aplicaciones a la vez, mejora a una cuenta premium para ocultar aplicaciones ilimitadas y usar otras caracteristicas premium.</string>
+    <string name="free_account_create_folder_count_msg">La cuenta gratuita puede tener solo 3 carpetas encriptadas a la vez, mejora a una cuenta  para crear carpetas encriptadas ilimitadas y usar otras características.</string>
+    <string name="free_account_encrypt_file_count_msg">La cuenta gratuita puede ocultar hasta 100 archivos a la vez, mejora a una cuenta  para ocultar archivos ilimitados y usar otras características.</string>
+    <string name="free_account_hide_app_count_msg">La cuenta gratuita solo puede ocultar hasta 10 aplicaciones a la vez, mejora a una cuenta  para ocultar aplicaciones ilimitadas y usar otras caracteristicas.</string>
     <string name="free_get_30days_account">Haz sido bonificado con una cuenta de 30 días de validez gratis.</string>
     <string name="free_get_lifetime_account">Ganador Ganador, ¡Obtuviste una cuenta de por vida gratis!</string>
     <string name="free_trial">PRUEBA GRATIS</string>
-    <string name="free_trial_msg">Obtén una cuenta premium de 3 días de manera gratuita, ¡Disfruta características premium!</string>
-    <string name="free_update_account">Obtén Premium de manera gratuita</string>
-    <string name="free_update_account_msg">Obtén una cuenta premium por 3 días de manera gratuita, ¡Disfruta las características Premium!</string>
-    <string name="free_update_advanced_account">HAZTE PREMIUM GRATIS</string>
-    <string name="free_update_success">Has mejorado a una cuenta premium de manera gratuita (válido por 3 días).</string>
+    <string name="free_trial_msg">Obtén una cuenta  de 3 días de manera gratuita, ¡Disfruta características!</string>
+    <string name="free_update_account">Obtén  de manera gratuita</string>
+    <string name="free_update_account_msg">Obtén una cuenta  por 3 días de manera gratuita, ¡Disfruta las características!</string>
+    <string name="free_update_advanced_account">HAZTE  GRATIS</string>
+    <string name="free_update_success">Has mejorado a una cuenta  de manera gratuita (válido por 3 días).</string>
     <string name="free_version">Versión gratuita</string>
     <string name="freeze">Congelar</string>
     <string name="friend_share">Compartir</string>
@@ -681,7 +681,7 @@ La ruta de recuperación es: carpeta Locked/LostFileRestore en el directorio ra�
     <string name="hide_app_icon">Ocultar icono de aplicación</string>
     <string name="hide_app_icon_before_needs_prompt">Por favor intenta los métodos siguientes primero.</string>
     <string name="hide_app_icon_msg">Al usar la característica \"Esconder Icono de Aplicación\", necesitas asegurar que la aplicación no detenida forzosamente. En algunos casos especiales iniciar desde el marcador puede no funcionar, ¿Continuar usándolo?</string>
-    <string name="hide_app_icon_premium">Ocultar icono de aplicación (Premium)</string>
+    <string name="hide_app_icon_premium">Ocultar icono de aplicación</string>
     <string name="hide_app_success">%1$d aplicaciones han sido ocultadas exitosamente.</string>
     <string name="hide_app_unlimited">Ocultar aplicaciones ilimitadas</string>
     <string name="hide_app_unlimited_explanation">No hay restricciones en el número de aplicaciones ocultas a la vez</string>
@@ -709,7 +709,7 @@ La ruta de recuperación es: carpeta Locked/LostFileRestore en el directorio ra�
     <string name="info">Información</string>
     <string name="info_msg">"1. Si accidentalmente desinstalas Locked, necesitas reinstalar Locked, si no has registrado una cuenta, ingresa la misma contraseña de desbloqueo para continuar viendo los datos previamente encriptados. 
 
-2.La ruta de almacenamiento para los archivos encriptados está localizada en la carpeta .locked_vault del directorio raíz de tu dispositivo (Es una carpeta oculta, para verla necesitas activar la opción para mostrar archivos ocultos), no elimines ningún archivo de esa carpeta. 
+2.La ruta de almacenamiento para los archivos encriptados está localizada en la carpeta.locked_vault del directorio raíz de tu dispositivo (Es una carpeta oculta, para verla necesitas activar la opción para mostrar archivos ocultos), no elimines ningún archivo de esa carpeta. 
 
 3.Recuerda respaldar tus archivos antes de restablecer los ajustes de fábrica o cambiar a un nuevo dispositivo. 
 
@@ -718,7 +718,7 @@ La ruta de recuperación es: carpeta Locked/LostFileRestore en el directorio ra�
 
 2.Si accidentalmente desinstalas Locked, necesitas reinstalar Locked, si no has registrado una cuenta, ingresa la misma contraseña de desbloqueo para continuar viendo los datos previamente encriptados. 
 
-3.La ruta de almacenamiento para los archivos encriptados está localizada en la carpeta .locked_vault del directorio raíz de tu dispositivo (Es una carpeta oculta, para verla necesitas activar la opción para mostrar archivos ocultos), no elimines ningún archivo de esa carpeta. 
+3.La ruta de almacenamiento para los archivos encriptados está localizada en la carpeta.locked_vault del directorio raíz de tu dispositivo (Es una carpeta oculta, para verla necesitas activar la opción para mostrar archivos ocultos), no elimines ningún archivo de esa carpeta. 
 
 4.Recuerda respaldar tus archivos antes de restablecer los ajustes de fábrica o cambiar a un nuevo dispositivo. 
 
@@ -734,7 +734,7 @@ La ruta de recuperación es: carpeta Locked/LostFileRestore en el directorio ra�
     <string name="input_number_fourth">La contraseña es obligatoria</string>
     <string name="input_number_sign">Por favor ingresa la primer tecla #</string>
     <string name="input_open_number">Número para iniciar es obligatorio</string>
-    <string name="input_open_number_hint">Por favor ingresa 4 ~ 8 dígitos, y la tecla # , *</string>
+    <string name="input_open_number_hint">Por favor ingresa 4 ~ 8 dígitos, y la tecla #, *</string>
     <string name="input_package_name">Nombre de paquete</string>
     <string name="input_password">La contraseña es obligatoria</string>
     <string name="input_password_please">La contraseña es obligatoria</string>
@@ -763,7 +763,7 @@ La ruta de recuperación es: carpeta Locked/LostFileRestore en el directorio ra�
 4.Asegúrate de que el número de veces de errores permitidos para la característica \"Selfie de Intruso\" es correcto. 
 5.Confirma que el espacio de almacenamiento es suficiente. 
 6.Asegúrate de que la versión de sistema es Android 6.0 o superior."</string>
-    <string name="intruder_shoot_premium">Selfie de intruso (Premium)</string>
+    <string name="intruder_shoot_premium">Selfie de intruso</string>
     <string name="invalid_account">Tu cuenta se ha detectado anormal. Por favor mejora tu cuenta. Si tienes alguna objeción, por favor contacta al desarrollador!</string>
     <string name="invalid_code">Código de activación inválido</string>
     <string name="jiandan">Jiandan</string>
@@ -803,7 +803,7 @@ La ruta de recuperación es: carpeta Locked/LostFileRestore en el directorio ra�
     <string name="login_validate">Inicia sesión para verificar</string>
     <string name="logoff">Cerrar sesión</string>
     <string name="logoff_msg">¿Estás seguro de cerrar sesión en tu cuenta?</string>
-    <string name="logoff_msg_premium">Después de cerrar sesión, todas tus características premium serán desactivadas. ¿Estás seguro de querer cerrar tu sesión?</string>
+    <string name="logoff_msg_premium">Después de cerrar sesión, todas tus características  serán desactivadas. ¿Estás seguro de querer cerrar tu sesión?</string>
     <string name="long_tap">Pulsación larga</string>
     <string name="love_and_give_five_star">Si lo deseas, por favor danos 5 estrellas, ¡Gracias!</string>
     <string name="love_it_five_star">ENVIAR AMOR</string>
@@ -814,7 +814,7 @@ La ruta de recuperación es: carpeta Locked/LostFileRestore en el directorio ra�
     <string name="mock_space_password">Bóveda falsa</string>
     <string name="mock_space_password_and_password_same">El PIN Falso es igual al PIN de desbloqueo</string>
     <string name="mock_space_password_explanation">Mostrar contenido falso al desbloquear Locked usando la contraseña falsa</string>
-    <string name="mock_space_password_premium">Bóveda falsa (Premium)</string>
+    <string name="mock_space_password_premium">Bóveda falsa</string>
     <string name="mock_space_password_set_success">Configurado exitosamente</string>
     <string name="more">Más</string>
     <string name="more_detail">Mas detalle</string>
@@ -857,7 +857,7 @@ Las aplicaciones que requieren acceso al almacenamiento externo deben solicitar 
     <string name="need_login">La cuenta es anormal, ¡por favor inicia sesión otra vez!</string>
     <string name="need_login_again">Necesitas reingresar tu cuenta</string>
     <string name="need_login_click_already_payed">La cuenta es anormal, necesitas reiniciar sesión, luego toca \"¿Ya lo compraste?\".</string>
-    <string name="need_shortcut_permission">Atajo fue creado para %1$s, si no se creó exitosamente , por favor revisa que Locked haya sido otorgado con permisos para \"Crear Atajos en Inicio\".</string>
+    <string name="need_shortcut_permission">Atajo fue creado para %1$s, si no se creó exitosamente, por favor revisa que Locked haya sido otorgado con permisos para \"Crear Atajos en Inicio\".</string>
     <string name="never">Nunca</string>
     <string name="new_folder">Nueva carpeta</string>
     <string name="new_password">Nueva contraseña</string>
@@ -945,7 +945,7 @@ Las aplicaciones que requieren acceso al almacenamiento externo deben solicitar 
 2.Mantener tu contraseña en tu cabeza."</string>
     <string name="one_time">Una vez</string>
     <string name="only_digits_password">Solo se permiten dígitos para la contraseña.</string>
-    <string name="only_vip_support_encrypt_folder">Solo las cuentas premium pueden encriptar carpetas, mejora a una cuenta premium para encriptar carpetas y usar otras características premium.</string>
+    <string name="only_vip_support_encrypt_folder">Solo las cuentas  pueden encriptar carpetas, mejora a una cuenta  para encriptar carpetas y usar otras características.</string>
     <string name="open_accessibility_introduce">Desliza la pantalla, encuentra Locked y habilítalo.</string>
     <string name="open_accessibility_introduce_fake">Desliza la pantalla, encuentra Calculator y habilítalo.</string>
     <string name="open_app_failed_msg">Esta aplicación no puede ser iniciada. El servicio y la aplicación desinstalada no puede ser abierta. Si no es el caso, por favor elimina la aplicación y re-agregala.</string>
@@ -1002,7 +1002,7 @@ Método para abrir Locked：
     <string name="other_pay">Transferir</string>
     <string name="other_pay_ali">Alipay(Recommend)：3772304@qq.com(Toca para copiar)</string>
     <string name="other_pay_email">Correo electrónico：support@secretvault.app(Toca para copiar)</string>
-    <string name="other_pay_explanation">Por favor usa la siguiente información de contacto para transferir a Locked (por favor agrega amigos después de transferir por Alipay), escribe el nombre de la aplicación y tu cuenta en el campo remark cuando pagues. Nosotros rápidamente (dentro de 1 día laboral) mejoraremos/recargaremos tu cuenta premium.</string>
+    <string name="other_pay_explanation">Por favor usa la siguiente información de contacto para transferir a Locked (por favor agrega amigos después de transferir por Alipay), escribe el nombre de la aplicación y tu cuenta en el campo remark cuando pagues. Nosotros rápidamente (dentro de 1 día laboral) mejoraremos/recargaremos tu cuenta.</string>
     <string name="other_pay_explanation2">"★ Información de descuento: Si elijes el plan De por vida, Puedes enviar una captura de pantalla de tu calificación de 5 estrellas cuando transfieras, y se te descontarán CN¥5 (Monto de la transferencia es CN¥%1$.1f, MAS monto de la transferencia CN¥%2$.1f). 
 
 •Si ya tienes cuneta De por vida de BlackHole, puedes enviar tu correo electrónico de la cuenta BlackHole De por vida cuando transfieras, para un descuento de CN¥5 (Monto de la transferencia es CN¥%3$.1f, MAS monto de la transferencia es CN¥%4$.1f), puede aplicarse junto con el descuento de calificación de 5 estrellas (Monto de la transferencia es CN¥%5$.1f, MAS monto de la transferencia es CN¥%6$.1f)."</string>
@@ -1047,7 +1047,7 @@ Método para abrir Locked：
     <string name="pay_price_us">US$%1$.2f</string>
     <string name="pay_record">Registros de pago</string>
     <string name="pay_success">Pagado</string>
-    <string name="pay_title">Go Premium(%1$s)</string>
+    <string name="pay_title">Go (%1$s)</string>
     <string name="paying">Pagando</string>
     <string name="permission_btn_next">SIGUIENTE</string>
     <string name="permission_camera">Cámara</string>
@@ -1075,9 +1075,9 @@ Ruta de configuración: Aplicaciones->%3$s->Permisos."</string>
     <string name="please_relogin">Lo sentimos, deberá volver a iniciar sesión en su cuenta después de actualizar a esta versión.</string>
     <string name="please_specify_an_encryption_method_for_the_files">Por favor, especifique un método de cifrado para los archivos</string>
     <string name="please_wait">Por favor espera…</string>
-    <string name="premium">Premium (De por vida)</string>
-    <string name="premium_key">Clave Premium</string>
-    <string name="premium_version">Versión premium</string>
+    <string name="premium">Account</string>
+    <string name="premium_key">Clave </string>
+    <string name="premium_version">Versión </string>
     <string name="press_again_exit">Presiona otra vez para salir</string>
     <string name="primary_color">Color Primario</string>
     <string name="primary_color_explanation">Establece el color primario de tu tema personalizado</string>
@@ -1086,13 +1086,13 @@ Ruta de configuración: Aplicaciones->%3$s->Permisos."</string>
     <string name="privacy_policy">Política de Privacidad</string>
     <string name="privacy_policy_has_link"><u>Política de Privacidad</u></string>
     <string name="probation_account">De prueba</string>
-    <string name="probation_account_about_to_expired_msg">Tu periodo de prueba está por expirar. ¿Mejorar a una cuenta premium ahora?</string>
+    <string name="probation_account_about_to_expired_msg">Tu periodo de prueba está por expirar. ¿Mejorar a una cuenta  ahora?</string>
     <string name="probation_account_expired">Prueba Expirada</string>
-    <string name="probation_account_expired_msg">Tu cuenta de prueba ha expirado, ¿Mejorar a premium?</string>
+    <string name="probation_account_expired_msg">Tu cuenta de prueba ha expirado, ¿Mejorar a?</string>
     <string name="process_lost_file_auto_success_msg">Procesamiento completado, la ruta de recuperación es: carpeta Locked/LostFileRestore en el directorio raíz del dispositivo.</string>
     <string name="process_lost_file_success_msg">"Procesamiento completado, la ruta de recuperación es: carpeta Locked/LostFileRestore en el directorio raíz del dispositivo. 
 
-※ Ya que la aplicación no puede saber la extensión antes de que el archivo es encriptado, por favor modifica la extensión por tu cuenta. Por ejemplo, cambia la extensión de imagen a algo como .jpg, y cambia la extensión de video a un formato como .mp4."</string>
+※ Ya que la aplicación no puede saber la extensión antes de que el archivo es encriptado, por favor modifica la extensión por tu cuenta. Por ejemplo, cambia la extensión de imagen a algo como.jpg, y cambia la extensión de video a un formato como.mp4."</string>
     <string name="processing">Procesando…</string>
     <string name="prohibit_long_press_tile_unlock">Prohibir desbloqueo mediante pulsación larga en el menú</string>
     <string name="prohibit_long_press_tile_unlock_explanation">Prohibir desbloquear Locked mediante una pulsación larga en el menú del calculadora (Será invalido si no está configurado otro método de ingreso)</string>
@@ -1106,7 +1106,7 @@ Ruta de configuración: Aplicaciones->%3$s->Permisos."</string>
     <string name="random">Aleatorio</string>
     <string name="random_keyboard">Teclado de contraseña aleatorio</string>
     <string name="random_keyboard_explanation">El teclado para ingresar la contraseña será diferente cada vez</string>
-    <string name="random_keyboard_premium">Teclado de contraseña aleatorio (Premium)</string>
+    <string name="random_keyboard_premium">Teclado de contraseña aleatorio</string>
     <string name="random_skin">Tema aleatorio</string>
     <string name="random_skin_explanation">Establecer el color aleatorio al inicio</string>
     <string name="rate_5">Califica 5★</string>
@@ -1134,10 +1134,10 @@ Si tienes algún problema, por favor envía un correo electrónico a support@sec
     <string name="remove_black_hole">No mostrar más aplicaciones</string>
     <string name="remove_black_hole_explanation">Ocultar la opción Más aplicaciones gratuitas en la barra lateral</string>
     <string name="rename">Renombrar</string>
-    <string name="rename_locked_vault_failed">"El directorio original falló al ser renombrado a .locked_vault.old el archivo puede estar siendo usado. Por favor reinicia tu teléfono e intenta otra vez. Si continuas encontrando este error, por favor restáuralo manualmente. El método de recuperación es el siguiente: 
+    <string name="rename_locked_vault_failed">"El directorio original falló al ser renombrado a.locked_vault.old el archivo puede estar siendo usado. Por favor reinicia tu teléfono e intenta otra vez. Si continuas encontrando este error, por favor restáuralo manualmente. El método de recuperación es el siguiente: 
 1.Cambia el nombre del archivo de respaldo a LockedBackup.zip. 
 2.Descomprimelo. 
-3.Copia y reemplaza todos los archivos dentro del archivo descomprimido LockedBackup a la carpeta .locked_vault en el directorio raíz del dispositivo (Es una carpeta oculta, para verla necesitas activar la opción para mostrar archivos ocultos), y respalda la carpeta .locked_vault original antes de reemplazar, prevé mal uso que cause pérdida de los archivos. 
+3.Copia y reemplaza todos los archivos dentro del archivo descomprimido LockedBackup a la carpeta.locked_vault en el directorio raíz del dispositivo (Es una carpeta oculta, para verla necesitas activar la opción para mostrar archivos ocultos), y respalda la carpeta.locked_vault original antes de reemplazar, prevé mal uso que cause pérdida de los archivos. 
 4.Después de que la operación está completa, por favor toca \"Borrar caché\" en los ajustes de la aplicación, o reinicia el dispositivo."</string>
     <string name="request_authorize">Aplicar</string>
     <string name="request_usage_access_detail">Esta característica requiere acceso a \"Accesibilidad\" para funcionar, por favor toca \"OK\" para configurar.</string>
@@ -1148,8 +1148,8 @@ Si tienes algún problema, por favor envía un correo electrónico a support@sec
     <string name="restore_and_export">Restaurar y Exportar</string>
     <string name="restore_backup">Restaurar el respaldo</string>
     <string name="restore_backup_detail">El archivo de respaldo será leído desde la ruta Locked/Backups/LockedBackup.db en el directorio raíz del dispositivo.</string>
-    <string name="restore_backup_msg">Usaremos tu archivo de respaldo para restaurar tus datos. El directorio .locked_vault original será renombrado a .locked_vault.old. Luego usaremos el archivo de respaldo para crear un nuevo directorio .locked_vault y sus datos encriptados. ¿Restaurar respaldos ahora?</string>
-    <string name="restore_backup_success">Se restauró el respaldo exitosamente , se reiniciará la aplicación.</string>
+    <string name="restore_backup_msg">Usaremos tu archivo de respaldo para restaurar tus datos. El directorio.locked_vault original será renombrado a.locked_vault.old. Luego usaremos el archivo de respaldo para crear un nuevo directorio.locked_vault y sus datos encriptados. ¿Restaurar respaldos ahora?</string>
+    <string name="restore_backup_success">Se restauró el respaldo exitosamente, se reiniciará la aplicación.</string>
     <string name="restore_file">Restaurar archivos</string>
     <string name="restore_file_prompt">Restaura los archivos de tu bóveda a su ubicación original o ejecuta otras operaciones</string>
     <string name="restore_locked_vault_failed">"
@@ -1157,7 +1157,7 @@ Si tienes algún problema, por favor envía un correo electrónico a support@sec
 Por favor reinicia tu dispositivo e intenta otra vez. Si aún encuentras este error, por favor restaura manualmente. El método de recuperación es el siguiente: 
 1.Cambia el nombre del archivo de respaldo a LockedBackup.zip. 
 2.Descomprimelo. 
-3.Copia y reemplaza todos los archivos dentro del archivo descomprimido LockedBackup a la carpeta .locked_vault en el directorio raíz del dispositivo (Es una carpeta oculta, para verla necesitas activar la opción para mostrar archivos ocultos), y respalda la carpeta .locked_vault original antes de reemplazar, prevé mal uso que cause pérdida de los archivos. 
+3.Copia y reemplaza todos los archivos dentro del archivo descomprimido LockedBackup a la carpeta.locked_vault en el directorio raíz del dispositivo (Es una carpeta oculta, para verla necesitas activar la opción para mostrar archivos ocultos), y respalda la carpeta.locked_vault original antes de reemplazar, prevé mal uso que cause pérdida de los archivos. 
 4.Después de que la operación está completa, porf avor toca \"Borrar caché\" en los ajustes de la aplicación, o reinicia el dispositivo."</string>
     <string name="restore_multi_file_success">%1$d archivos fueron restaurados desde la papelera.</string>
     <string name="restore_now">ARREGLAR AHORA</string>
@@ -1177,7 +1177,7 @@ Por favor reinicia tu dispositivo e intenta otra vez. Si aún encuentras este er
     <string name="right">Derecha</string>
     <string name="rock_close">Agitar para cerrar</string>
     <string name="rock_close_explanation">Agitar el dispositivo para ir a la pantalla de inicio</string>
-    <string name="rock_close_premium">Agitar para cerrar (Premium)</string>
+    <string name="rock_close_premium">Agitar para cerrar</string>
     <string name="roger">LO TENGO</string>
     <string name="rotate">Girar</string>
     <string name="s1">Guardar imagen</string>
@@ -1204,7 +1204,7 @@ Por favor reinicia tu dispositivo e intenta otra vez. Si aún encuentras este er
     <string name="screen_off_rehide_app">La aplicación será re-ocultada, después de apagar la pantalla.</string>
     <string name="screen_shoot_forbid">Prohibir capturas de pantalla</string>
     <string name="screen_shoot_forbid_explanation">Bloquea capturas de pantalla de todas las interfaces en la aplicación</string>
-    <string name="screen_shoot_forbid_premium">Prohibir capturas de pantalla (Premium)</string>
+    <string name="screen_shoot_forbid_premium">Prohibir capturas de pantalla</string>
     <string name="screen_short">Capturas de pantalla</string>
     <string name="screenshot_and_scan">Captura la pantalla y escanea el código</string>
     <string name="sd_card">Tarjeta SD</string>
@@ -1343,7 +1343,7 @@ Por favor reinicia tu dispositivo e intenta otra vez. Si aún encuentras este er
     <string name="theme">Tema</string>
     <string name="theme_change">Gestor de temas</string>
     <string name="theme_change_explanation">Personaliza la interfaz de usuario a tu gusto</string>
-    <string name="theme_manager">Gestor de temas (Premium)</string>
+    <string name="theme_manager">Gestor de temas</string>
     <string name="theme_manager_cal">Gestor de temas</string>
     <string name="three60_picture">Imagenes 360</string>
     <string name="three_minute">3 minutos</string>
@@ -1368,7 +1368,7 @@ Por favor reinicia tu dispositivo e intenta otra vez. Si aún encuentras este er
     <string name="tutorial_reminder">Recordatorio Tutorial</string>
     <string name="unbind">Desvincular</string>
     <string name="unbind_account_msg">Después de desvincular, tu cuenta cerrará sesión, ¿Estás seguro de desvincular?</string>
-    <string name="unbind_advanced_account_msg">Después de desvincular, tu cuenta cerrará sesión y todas las características premium serán desactivadas. ¿Estás seguro de desvincular?</string>
+    <string name="unbind_advanced_account_msg">Después de desvincular, tu cuenta cerrará sesión y todas las características  serán desactivadas. ¿Estás seguro de desvincular?</string>
     <string name="unbind_explanation">La misma cuenta solo puede estar registrada en el dispositivo una vez. Por favor desvincula antes de restaurar el dispositivo o iniciar sesión en otro dispositivo.</string>
     <string name="unbind_explanation_plus">La misma cuenta soporta iniciar sesión en 3 dispositivos al mismo tiempo. Por favor desvincula antes de restaurar el dispositivo.</string>
     <string name="unbind_simple">DESVINCULAR</string>
@@ -1394,16 +1394,16 @@ Si este error ocurre continuamente, por favor desinstala y reinstala e intenta d
     <string name="unlock_mode_number">PIN</string>
     <string name="unlock_mode_setting">Tipo de bloqueo</string>
     <string name="unlock_mode_time">PIN de hora</string>
-    <string name="unlock_mode_time_premium">PIN de hora (Premium)</string>
+    <string name="unlock_mode_time_premium">PIN de hora</string>
     <string name="unlock_wallpaper">Fondo de pantalla de bloqueo</string>
     <string name="unregister_email">Dirección de correo electrónico no registrada.</string>
     <string name="update">MEJORAR</string>
-    <string name="update_account">Hazte Premium</string>
-    <string name="update_and_restore_account">Hazte Premium / Restaurar Compras</string>
+    <string name="update_account">Hazte </string>
+    <string name="update_and_restore_account">Hazte  / Restaurar Compras</string>
     <string name="update_app">Actualizar</string>
     <string name="update_content">Cambios:</string>
     <string name="update_now">MEJORAR AHORA</string>
-    <string name="update_to_advanced_account">Hazte Premium</string>
+    <string name="update_to_advanced_account">Hazte </string>
     <string name="updating_account_info">Actualizando información de la cuenta…</string>
     <string name="upgrading_database">Actualizando la base de datos…</string>
     <string name="use_fingerprint_unlock">Usa la huella dactilar para desbloquear</string>

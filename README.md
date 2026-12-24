@@ -6,7 +6,7 @@
 
 An Android vault rebuild for people who would rather keep their files on their phone.
 
-Modified by **itsnilith**. Target version: **v1.0.0-beta** (unreleased).
+Modified by **itsnilith**. Target version: **v1.0.0-beta**.
 
 ## Status
 
@@ -40,6 +40,7 @@ with an unrelated key; preserve the existing vault if a signing mismatch occurs.
 - decoded Android resources and smali from the original application;
 - scripts for the offline, no-ads and no-browser changes;
 - Inter font assets and the Nothing-inspired monochrome/pastel-red theme;
+- free access to the legacy feature set; purchase prompts and paid-tier labels removed;
 - AGPL-3.0 license text for the modifications and build material authored here.
 
 This is a decompiled rebuild, not an upstream source release. The original

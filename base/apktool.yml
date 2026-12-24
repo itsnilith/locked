@@ -13,7 +13,7 @@ packageInfo:
   renameManifestPackage: null
 versionInfo:
   versionCode: 100
-  versionName: 1.0.0-beta
+  versionName: v1.0.0-beta
 sharedLibrary: false
 sparseResources: false
 compactEntries: false

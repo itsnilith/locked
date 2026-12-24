@@ -38,6 +38,7 @@ python3 "$W/about_license_pass.py" >/dev/null
 python3 "$W/final_cleanup.py" >/dev/null
 python3 "$W/ui_navigation.py" >/dev/null
 python3 "$W/locked_ui.py" >/dev/null
+python3 "$W/check_locked_ui.py"
 echo "== build =="
 java -jar "$APKTOOL_JAR" b base -o unsigned.apk
 

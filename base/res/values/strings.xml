@@ -85,10 +85,10 @@ To ensure your stable use, please add Locked to the lock screen cleanup whitelis
     <string name="account_or_password_incorrect">Account or password is invalid</string>
     <string name="account_password">Account password</string>
     <string name="account_status">Account Status</string>
-    <string name="account_update_success">You have upgraded to a premium account successfully.</string>
+    <string name="account_update_success">Account status is unavailable offline.</string>
     <string name="activate">Activate</string>
     <string name="activate_code">Activation Code</string>
-    <string name="activate_code_explanation">"We'll release some activation codes for premium accounts monthly in the QQ group (303173272)"</string>
+    <string name="activate_code_explanation"></string>
     <string name="activite_xposed_please">"Please activate the \"One Vision\" module in the Xposed installer and restart the device. If it doesn't work, make sure you don't have any restrictions on the Xposed installer and try to recheck and restart."</string>
     <string name="add_app">Add App</string>
     <string name="add_bookmark">Add Bookmark</string>
@@ -100,12 +100,12 @@ To ensure your stable use, please add Locked to the lock screen cleanup whitelis
     <string name="add_to_vault">Add to Vault</string>
     <string name="added_a_bookmark">Added a bookmark.</string>
     <string name="address_already_copied">The url has been copied to the clipboard.</string>
-    <string name="advanced_account">Premium</string>
-    <string name="advanced_account_about_to_expired_msg">Your premium period is valid for %1$d day(s) remaining, recharge now?</string>
-    <string name="advanced_account_expired">Premium Expired</string>
-    <string name="advanced_account_expired_msg">Your premium account has expired, recharge now?</string>
-    <string name="advanced_account_function">This is a Premium Feature</string>
-    <string name="advanced_account_function_msg">Upgrade to a premium account to use this feature and other premium features.</string>
+    <string name="advanced_account">Account</string>
+    <string name="advanced_account_about_to_expired_msg">Account status is unavailable offline.</string>
+    <string name="advanced_account_expired">Account unavailable</string>
+    <string name="advanced_account_expired_msg">Account status is unavailable offline.</string>
+    <string name="advanced_account_function">Feature unavailable</string>
+    <string name="advanced_account_function_msg">This feature is unavailable offline.</string>
     <string name="advanced_setting">Advanced</string>
     <string name="advice">FEEDBACK</string>
     <string name="after_exit_app">After Exiting Locked</string>
@@ -171,24 +171,18 @@ To ensure your stable use, please add Locked to the lock screen cleanup whitelis
     <string name="al_exo_track_unknown">Unknown</string>
     <string name="alipay">Alipay</string>
     <string name="alipay_after_add_friend">Tips: After the transfer must be sure to add Alipay friends.</string>
-    <string name="alipay_msg">"Thank you for using Locked. Please use [Alipay] transfer to Locked, we will quickly (within 1 business day) upgrade/recharge your premium account, thanks for support! 
-Operation is as follows： 
-  1.Click the [Pay] button 
-  2.Enter the amount of plan to charge 
-  3.Write the app name and your account in the remark 
-  4.Confirm [Transfer], finally [Add Friends] 
-Locked will send you a message at Alipay."</string>
+    <string name="alipay_msg"></string>
     <string name="alipay_pay">Alipay</string>
     <string name="alipay_reward">Via Alipay</string>
     <string name="alipay_tip">Payment abnormalities may occur when using the latest Alipay client payment, which is currently not recommended.</string>
     <string name="all_encrypted_files_export">All encrypted files (except files in the Recycle Bin) will be decrypted and exported to the path Locked/Export in the device root directory. Are you sure to export?</string>
     <string name="all_encrypted_files_restore">All encrypted files (except files in the Recycle Bin) will be decrypted and restored to the original path. Are you sure to restore?</string>
-    <string name="allow_fingerprint_unlock_fake">Allow Entry by Fingerprint (Premium)</string>
+    <string name="allow_fingerprint_unlock_fake">Allow Entry by Fingerprint</string>
     <string name="allow_fingerprint_unlock_fake_explanation">Fingerprint is allowed to enter the Locked from Calculator</string>
     <string name="already_activated_code">This activation code has been used.</string>
     <string name="already_copy_result">Copy operation results</string>
     <string name="already_expired">Expired</string>
-    <string name="already_install_premium_key">You have installed the Premium key and will have all the premium features.</string>
+    <string name="already_install_premium_key">Account settings</string>
     <string name="already_lifelong_account">You are already a \"Lifetime\" account!</string>
     <string name="already_new_version">Checking, please wait…</string>
     <string name="already_open">ON</string>
@@ -227,7 +221,7 @@ Locked will send you a message at Alipay."</string>
     <string name="app_lock_fake">Lock Disguise</string>
     <string name="app_lock_fake_explanation">Show a fake force stop dialog to prevent others trying to break through</string>
     <string name="app_lock_fake_introduce">Long press the \"OK\" button.</string>
-    <string name="app_lock_fake_premium">Lock Disguise (Premium)</string>
+    <string name="app_lock_fake_premium">Lock Disguise</string>
     <string name="app_lock_help_part1">\"App Lock\" is through the accessibility to lock the Apps, you need to ensure that the accessibility switch is turned on and keep the background running.</string>
     <string name="app_lock_help_part2">"The accessibility feature switch may be turned off unexpectedly, please turn on the accessibility feature switch. 
 If you reopen the Accessibility switch, it still does not work, try exiting the app and restarting it. If you try the above method, still did not solve the problem, you need to restart your device. 
@@ -266,7 +260,7 @@ In order to \"App Lock\" feature is stable, it is recommended to do the followin
     <string name="app_unable_uninstall">• Unable to install/uninstall apps.</string>
     <string name="app_unable_uninstall_explanation">You may have enabled the \"Install/Uninstall Defend\" feature, please disable the \"Install/Uninstall Defend\" feature and then install/uninstall.</string>
     <string name="app_user_agreement"><b>Terms of Service</b></string>
-    <string name="app_version">v%1$s</string>
+    <string name="app_version">%1$s</string>
     <string name="appbar_scrolling_view_behavior">com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior</string>
     <string name="applovin_agree_message">Please press \"Continue\" if you choose to start using our app.</string>
     <string name="applovin_alt_privacy_policy_text" />
@@ -337,7 +331,7 @@ This may take a few minutes. Please DO NOT power off the phone or use other appl
     <string name="banner_ad_unit_id_fake_vault">dcb83beeaefc4663b18cbe73398aed3f</string>
     <string name="banner_ad_unit_id_fake_vault_fake2">f863c709340848c2954b8a765e9629e1</string>
     <string name="banner_ad_unit_id_fake_vault_hiraton">8d137b401343438d995af1a2e7454aba</string>
-    <string name="bargain_sale_content_text">Now upgrade to a premium account, on sale…</string>
+    <string name="bargain_sale_content_text"></string>
     <string name="bargain_sale_msg">The Lifetime plans are on sale, the event will end soon!!</string>
     <string name="bargain_sale_title">Discount</string>
     <string name="before_day">"%d  day(s) ago"</string>
@@ -398,11 +392,11 @@ This may take a few minutes. Please DO NOT power off the phone or use other appl
 
 OPTION 1 · VAULT FOLDER
 Backup
-Copy the hidden .locked_vault folder from the device root to a computer or other storage.
+Copy the hidden.locked_vault folder from the device root to a computer or other storage.
 
 Restore
 1. If Locked is already installed on the new device, export or restore its files first.
-2. Copy .locked_vault to the root of the new device.
+2. Copy.locked_vault to the root of the new device.
 3. Restart Locked.
 
 This also works for a backup on the same device.
@@ -420,11 +414,11 @@ This might take a few minutes, especially if you have many private files in your
     <string name="change_language_contact_us">Change Language</string>
     <string name="change_mobile">• How to move my files to new device.</string>
     <string name="change_mobile_explanation">"Backup： 
-Copy the .locked_vault folder in the device root directory to your computer or other storage media. 
+Copy the.locked_vault folder in the device root directory to your computer or other storage media. 
 
 Restore： 
 1.If your new device has installed Locked, please restore or export all files to avoid losing. 
-2.Copy the .locked_vault folder to the root directory of your new device. 
+2.Copy the.locked_vault folder to the root directory of your new device. 
 3.Start Locked."</string>
     <string name="change_name">Change Username</string>
     <string name="change_password_encrypted_files_info_msg">"Do you want to change the password and re-encrypt all your data?
@@ -531,10 +525,10 @@ Created: %2$s"</string>
     <string name="credit">Credit</string>
     <string name="current_encrypt_mode_explanation">Full: Encrypts all bits of a file and is suitable for small, high-security files. Light: Handles only file names and is suitable for large, low-security files.</string>
     <string name="current_open_number">The current Launcher Number is %1$s, click here to change.</string>
-    <string name="custom_app_hide_wallpaper">Custom Wallpaper (Premium)</string>
+    <string name="custom_app_hide_wallpaper">Custom Wallpaper</string>
     <string name="custom_color">Custom Color</string>
     <string name="custom_define">Custom</string>
-    <string name="custom_picture">Custom Picture (Premium)</string>
+    <string name="custom_picture">Custom Picture</string>
     <string name="custom_picture_out_of_memory">Affected by the size of the image, memory overflow may easily occur on the low-end models or when there is not enough memory on the device, causing the app to crash.</string>
     <string name="custom_question">Custom question</string>
     <string name="custom_wallpaper">Custom Wallpaper</string>
@@ -550,7 +544,7 @@ Created: %2$s"</string>
     <string name="days_90">90 Days</string>
     <string name="days_lifelong">Lifetime</string>
     <string name="days_lifelong_plus">Lifetime PLUS</string>
-    <string name="days_lifelong_update_plus">Upgrade to Lifetime PLUS</string>
+    <string name="days_lifelong_update_plus"></string>
     <string name="decimal_system">Decimal</string>
     <string name="decrypt_file">Decrypt File</string>
     <string name="decrypt_file_success">%1$d files were restored successfully.</string>
@@ -568,7 +562,7 @@ Created: %2$s"</string>
     <string name="define_materialdrawer">year;owner</string>
     <string name="define_materialize">year;owner</string>
     <string name="degrade_to_free_account">Downgrade</string>
-    <string name="degrade_to_free_account_success">You have been downgraded to a free account, all premium features have been reset!</string>
+    <string name="degrade_to_free_account_success">You have been downgraded to a free account, all  features have been reset!</string>
     <string name="delete">Delete</string>
     <string name="delete_bookmark">Delete Bookmark</string>
     <string name="delete_bookmark_msg">Are you sure to delete this bookmark?</string>
@@ -632,7 +626,7 @@ Created: %2$s"</string>
     <string name="encrypt_file_failed">The encrypted file is missing.</string>
     <string name="encrypt_file_no_exist">No encrypted files found.</string>
     <string name="encrypt_file_storage_path">• The location of the encrypted files.</string>
-    <string name="encrypt_file_storage_path_explanation">"The storage path for the encrypted file is located in the .locked_vault folder of your device's root directory (Its a hidden folder, you need to enable the option to see hidden files to be able to see it), do not delete any files under that folder."</string>
+    <string name="encrypt_file_storage_path_explanation">"The storage path for the encrypted file is located in the.locked_vault folder of your device's root directory (Its a hidden folder, you need to enable the option to see hidden files to be able to see it), do not delete any files under that folder."</string>
     <string name="encrypt_file_success">%1$d files were encrypted successfully.</string>
     <string name="encrypt_folder">Encrypt Folder</string>
     <string name="encrypt_folder_explanation">The folder can be encrypted directly</string>
@@ -684,7 +678,7 @@ the menu button"</string>
     <string name="fake_calculator_icon_explanation">Disguise \"Locked\" as a \"Calculator\"</string>
     <string name="fake_icon">Icon Disguise</string>
     <string name="fake_icon_explanation">Disguise \"Locked\" as a \"Converter\"</string>
-    <string name="fake_icon_premium">Icon Disguise (Premium)</string>
+    <string name="fake_icon_premium">Icon Disguise</string>
     <string name="fake_icon_premium_explanation">Disguise \"Locked\" as a \"BlackHole\"</string>
     <string name="fake_icon_setting">Disguise Icon</string>
     <string name="fake_lock_unlock">Lock The Disguise Lock</string>
@@ -733,11 +727,11 @@ Recovery path: Locked/LostFileRestore folder in the root directory of the device
     <string name="find_lost_file_method_msg">Put the encrypted files in the LostFile folder in the root directory of the device. Are you ready?</string>
     <string name="find_lost_file_notice_msg">"The encrypted files will be decrypted.          
 
-※ If the encryption mode of the file is hidden, you will not be able to use this method for recovery. You need to modify the extension of the encrypted file. For example, change the image extension to a format such as .jpg, and change the video extension to a format such as .mp4. The storage path for the encrypted file is located in the .locked_vault folder of your device's root directory (Its a hidden folder, you need to enable the option to see hidden files to be able to see it)."</string>
+※ If the encryption mode of the file is hidden, you will not be able to use this method for recovery. You need to modify the extension of the encrypted file. For example, change the image extension to a format such as.jpg, and change the video extension to a format such as.mp4. The storage path for the encrypted file is located in the.locked_vault folder of your device's root directory (Its a hidden folder, you need to enable the option to see hidden files to be able to see it)."</string>
     <string name="find_way">Retrieve Way</string>
     <string name="finger_identification_failed">Unable to recognize fingerprint, you have %1$d more attempts.</string>
     <string name="finger_identification_failed_one">Unable to recognize fingerprint, you have 1 more attempt.</string>
-    <string name="fingerprint_lock">Fingerprint Unlock (Premium)</string>
+    <string name="fingerprint_lock">Fingerprint Unlock</string>
     <string name="fingerprint_lock_explanation">Unlock app with registered fingerprint</string>
     <string name="fingerprint_show">Fingerprint Lock Display</string>
     <string name="fingerprint_show_explanation">Unlock interface displays fingerprint pattern</string>
@@ -761,17 +755,17 @@ Recovery path: Locked/LostFileRestore folder in the root directory of the device
     <string name="found_old_encrypted_files_msg">Found that you have files encrypted with version prior to V1.2, please use the \"Manual Retrieval\" option.</string>
     <string name="found_order">Found an unfinished order：%1$s</string>
     <string name="free_account">Free</string>
-    <string name="free_account_create_folder_count_msg">The free account can only have 3 encrypted folders at the same time, upgrade to a premium account to create unlimited encrypted folders and to use other premium features.</string>
-    <string name="free_account_encrypt_file_count_msg">The free account can only hide up to 100 files at the same time, upgrade to a premium account to hide unlimited files and to use other premium features.</string>
-    <string name="free_account_hide_app_count_msg">The free account can only hide up to 10 apps at the same time, upgrade to a premium account to hide unlimited apps and to use other premium features.</string>
+    <string name="free_account_create_folder_count_msg">Unable to create another folder.</string>
+    <string name="free_account_encrypt_file_count_msg">Unable to add another encrypted file.</string>
+    <string name="free_account_hide_app_count_msg">Unable to hide another app.</string>
     <string name="free_get_30days_account">You have been granted a 30 days validity period free account.</string>
     <string name="free_get_lifetime_account">Winner Winner, you have a lifetime free account!</string>
     <string name="free_trial">TRY FOR FREE</string>
-    <string name="free_trial_msg">Get premium account of 3 days for free, enjoy premium features!</string>
-    <string name="free_update_account">Get Premium for Free</string>
-    <string name="free_update_account_msg">Get premium account of 3 days for free, enjoy premium features!</string>
-    <string name="free_update_advanced_account">GO PREMIUM FOR FREE</string>
-    <string name="free_update_success">You have upgraded to a premium account for free (valid for 3 days).</string>
+    <string name="free_trial_msg">This feature is available in this build.</string>
+    <string name="free_update_account">Account settings</string>
+    <string name="free_update_account_msg">This feature is available in this build.</string>
+    <string name="free_update_advanced_account">ACCOUNT SETTINGS</string>
+    <string name="free_update_success">Feature access is available in this build.</string>
     <string name="free_version">Free version</string>
     <string name="freeze">Freeze</string>
     <string name="friend_share">Share</string>
@@ -813,7 +807,7 @@ Recovery path: Locked/LostFileRestore folder in the root directory of the device
     <string name="has_no_front_camera">This feature needs a front camera.</string>
     <string name="help">Help</string>
     <string name="help_translate_explanation">itsnilith</string>
-    <string name="help_translate_msg">"Please contact us if you want to help translate :) 
+    <string name="help_translate_msg">"Please contact us if you want to help translate:) 
 As a small reward, we will add your name to list of translation contributors."</string>
     <string name="hide">Light</string>
     <string name="hide_Icon_last_set_msg">In some special cases, launcher from dialer may not work. Please try any other method as a back-up way to launch Locked.</string>
@@ -822,7 +816,7 @@ As a small reward, we will add your name to list of translation contributors."</
     <string name="hide_app_icon">Hide App Icon</string>
     <string name="hide_app_icon_before_needs_prompt">Please try the following methods first.</string>
     <string name="hide_app_icon_msg">Using the \"Hide App Icon\" feature, you need to ensure that the app is not killed. In some special cases launcher from dialer may be invalid, continue to operate it?</string>
-    <string name="hide_app_icon_premium">Hide App Icon (Premium)</string>
+    <string name="hide_app_icon_premium">Hide App Icon</string>
     <string name="hide_app_success">%1$d apps has been hidden successfully.</string>
     <string name="hide_app_unlimited">Hide Unlimited Apps</string>
     <string name="hide_app_unlimited_explanation">There are no restrictions on the number of apps hidden at the same time</string>
@@ -847,7 +841,7 @@ As a small reward, we will add your name to list of translation contributors."</
     <string name="image_size">Image Size：</string>
     <string name="import_tips">Important Tips</string>
     <string name="important_info1">1.If you accidentally uninstalled the Locked, you need to re-install the Locked, if you have not registered an account, then enter the same unlock password to continue viewing the previous encrypted data.</string>
-    <string name="important_info2">"2.The storage path for the encrypted file is located in the .locked_vault folder of your device's root directory (Its a hidden folder, you need to enable the option to see hidden files to be able to see it), do not delete any files under that folder."</string>
+    <string name="important_info2">"2.The storage path for the encrypted file is located in the.locked_vault folder of your device's root directory (Its a hidden folder, you need to enable the option to see hidden files to be able to see it), do not delete any files under that folder."</string>
     <string name="important_info3">3.Remember to backup your files before factory reset or changing to a new device.</string>
     <string name="important_info4">4.Do not clean any files in Locked when using clean tools.</string>
     <string name="important_tips">Important Tips</string>
@@ -856,7 +850,7 @@ As a small reward, we will add your name to list of translation contributors."</
     <string name="info">Info</string>
     <string name="info_msg">"1.If you accidentally uninstalled the Locked, you need to re-install the Locked, if you have not registered an account, then enter the same unlock password to continue viewing the previous encrypted data. 
 
-2.The storage path for the encrypted file is located in the .locked_vault folder of your device's root directory (Its a hidden folder, you need to enable the option to see hidden files to be able to see it), do not delete any files under that folder. 
+2.The storage path for the encrypted file is located in the.locked_vault folder of your device's root directory (Its a hidden folder, you need to enable the option to see hidden files to be able to see it), do not delete any files under that folder. 
 
 3.Your files are stored only on your device, so please make sure to backup your files before factory reset or changing to a new device. 
 
@@ -865,7 +859,7 @@ As a small reward, we will add your name to list of translation contributors."</
 
 2.If you accidentally uninstalled the Locked, you need to re-install the Locked, then enter the same unlock password to continue viewing the previous encrypted data. 
 
-3.The storage path for the encrypted file is located in the .locked_vault folder of your device's root directory (Its a hidden folder, you need to enable the option to see hidden files to be able to see it), do not delete any files under that folder. 
+3.The storage path for the encrypted file is located in the.locked_vault folder of your device's root directory (Its a hidden folder, you need to enable the option to see hidden files to be able to see it), do not delete any files under that folder. 
 
 4.Your files are stored only on your device, so please make sure to backup your files before factory reset or changing to a new device. 
 
@@ -881,7 +875,7 @@ As a small reward, we will add your name to list of translation contributors."</
     <string name="input_number_fourth">Password is required</string>
     <string name="input_number_sign">Please enter the first # key</string>
     <string name="input_open_number">Launcher Number is required</string>
-    <string name="input_open_number_hint">Please enter the 4 ~ 8 digits, # , * key</string>
+    <string name="input_open_number_hint">Please enter the 4 ~ 8 digits, #, * key</string>
     <string name="input_package_name">Package Name</string>
     <string name="input_password">Password is required</string>
     <string name="input_password_please">Password is required</string>
@@ -916,7 +910,7 @@ As a small reward, we will add your name to list of translation contributors."</
 4.Make sure the times of errors you set for the \"Intruder Selfie\" feature is correct. 
 5.Confirm that the storage space is sufficient. 
 6.Make sure that the system version is 6.0 or higher."</string>
-    <string name="intruder_shoot_premium">Intruder Selfie (Premium)</string>
+    <string name="intruder_shoot_premium">Intruder Selfie</string>
     <string name="invalid_account">This build is offline. Account features are disabled.</string>
     <string name="invalid_code">Invalid activation code.</string>
     <string name="japanese">日本語</string>
@@ -1023,11 +1017,11 @@ As a small reward, we will add your name to list of translation contributors."</
     <string name="login_validate">Login to verify</string>
     <string name="logoff">Sign Out</string>
     <string name="logoff_msg">Are you sure to sign out of your account?</string>
-    <string name="logoff_msg_premium">After signing out, all your premium feature settings will be reset. Are you sure to sign out of your account?</string>
+    <string name="logoff_msg_premium">After signing out, all your  feature settings will be reset. Are you sure to sign out of your account?</string>
     <string name="long_tap">Long Press</string>
     <string name="love_and_give_five_star">If you like, please give us five-star, thank you!</string>
     <string name="love_it_five_star">SEND LOVE</string>
-    <string name="manage_subscriptions">Manage Subscriptions</string>
+    <string name="manage_subscriptions">Account settings</string>
     <string name="material_drawer_close">Close</string>
     <string name="material_drawer_open">Open</string>
     <string name="materialdrawer_lib_version">1.6.0</string>
@@ -1049,7 +1043,7 @@ As a small reward, we will add your name to list of translation contributors."</
     <string name="mock_space_password">Fake Vault</string>
     <string name="mock_space_password_and_password_same">The Fake PIN is the same as the Unlock PIN</string>
     <string name="mock_space_password_explanation">Show fake content when unlock Locked using the fake password</string>
-    <string name="mock_space_password_premium">Fake Vault (Premium)</string>
+    <string name="mock_space_password_premium">Fake Vault</string>
     <string name="mock_space_password_set_success">Set successfully</string>
     <string name="more">More</string>
     <string name="more_detail">More Detail</string>
@@ -1195,7 +1189,7 @@ Hidden Eye can record all the people who illegally operate your mobile phone. Wh
     <string name="one_vision">One Vision</string>
     <string name="one_vision_intruduce">Locked Xposed</string>
     <string name="only_digits_password">only digits are allowed for password.</string>
-    <string name="only_vip_support_encrypt_folder">Only premium account can encrypt folders, upgrade to a premium account to encrypt folders and to use other premium features.</string>
+    <string name="only_vip_support_encrypt_folder">Folder encryption is unavailable.</string>
     <string name="open_accessibility_introduce">Slide screen, find Locked and enable it.</string>
     <string name="open_accessibility_introduce_fake">Slide screen, find Calculator and enable it.</string>
     <string name="open_alipay_get_reward">Open Alipay to receive red envelopes~</string>
@@ -1253,7 +1247,7 @@ Open Locked method：
     <string name="other_pay">Transfer</string>
     <string name="other_pay_ali">Alipay(Recommend)：3772304@qq.com(Click to copy)</string>
     <string name="other_pay_email">itsnilith</string>
-    <string name="other_pay_explanation">Please use the following contact information transfer to Locked (please add friends after transfer by Alipay), write the app name and your account in the remark When paying. We will quickly (within 1 business day) upgrade/recharge your premium account.</string>
+    <string name="other_pay_explanation"></string>
     <string name="other_pay_explanation2">"★ Discount info: If you choose Lifetime plan, you can send your five-star rating screenshot when you transfer, you can discount CN¥5 (Transfer Amount is CN¥%1$.1f, PLUS Transfer Amount is CN¥%2$.1f). 
 
 •If you are already a BlackHole Lifetime account, you can send your BlackHole Lifetime account email when you transfer, discount CN¥5 (Transfer Amount is CN¥%3$.1f, PLUS Transfer Amount is CN¥%4$.1f), it can be enjoyed at the same time as the five-star rating discount (Transfer Amount is CN¥%5$.1f, PLUS Transfer Amount is CN¥%6$.1f)."</string>
@@ -1303,7 +1297,7 @@ Open Locked method：
     <string name="pay_price_us">US$%1$.2f</string>
     <string name="pay_record">Payment Records</string>
     <string name="pay_success">Paid</string>
-    <string name="pay_title">Go Premium(%1$s)</string>
+    <string name="pay_title">Account settings</string>
     <string name="paying">Paying</string>
     <string name="permission_btn_next">GRANT</string>
     <string name="permission_camera">Camera</string>
@@ -1333,9 +1327,9 @@ Setup path: Apps->%3$s->Permissions."</string>
     <string name="please_retry_after_seconds">Waiting for WeChat to return the result, please try again after %1$d seconds.</string>
     <string name="please_specify_an_encryption_method_for_the_files">Please specify an encryption method for the files</string>
     <string name="please_wait">Please wait…</string>
-    <string name="premium">Premium (Lifetime)</string>
-    <string name="premium_key">Premium Key</string>
-    <string name="premium_version">Premium version</string>
+    <string name="premium">Account</string>
+    <string name="premium_key">Account key</string>
+    <string name="premium_version">Free version</string>
     <string name="press_again_exit">Press again to exit</string>
     <string name="primary_color">Primary Color</string>
     <string name="primary_color_explanation">Set the primary color of your custom theme</string>
@@ -1345,13 +1339,13 @@ Setup path: Apps->%3$s->Permissions."</string>
     <string name="privacy_policy_2">に同意したとみなされます。</string>
     <string name="privacy_policy_has_link"><u>Privacy Policy</u></string>
     <string name="probation_account">Trial</string>
-    <string name="probation_account_about_to_expired_msg">Your trial period is about to expire. Now upgrade to a premium account?</string>
+    <string name="probation_account_about_to_expired_msg">Account status is unavailable offline.</string>
     <string name="probation_account_expired">Trial Expired</string>
-    <string name="probation_account_expired_msg">Your trial account has expired, go premium?</string>
+    <string name="probation_account_expired_msg">Account status is unavailable offline.</string>
     <string name="process_lost_file_auto_success_msg">Processing is completed, the recovery path is: Locked/LostFileRestore folder in the root directory of the device.</string>
     <string name="process_lost_file_success_msg">"Processing is completed, the recovery path is: Locked/LostFileRestore folder in the root directory of the device. 
 
-※ Since the app cannot know the extension before the file is encrypted, so please modify the file extension yourself. For example, change the image extension to a format such as .jpg, and change the video extension to a format such as .mp4."</string>
+※ Since the app cannot know the extension before the file is encrypted, so please modify the file extension yourself. For example, change the image extension to a format such as.jpg, and change the video extension to a format such as.mp4."</string>
     <string name="processing">Processing…</string>
     <string name="prohibit_long_press_tile_unlock">Prohibit Unlocking by Long Press Menu</string>
     <string name="prohibit_long_press_tile_unlock_explanation">Prohibit unlocking the Locked by long press menu from the Calculator(It will be invalid if no other entry method is set)</string>
@@ -1366,7 +1360,7 @@ Setup path: Apps->%3$s->Permissions."</string>
     <string name="random">Random</string>
     <string name="random_keyboard">Random Password Keyboard</string>
     <string name="random_keyboard_explanation">The password keyboard will be different every time</string>
-    <string name="random_keyboard_premium">Random Password Keyboard (Premium)</string>
+    <string name="random_keyboard_premium">Random Password Keyboard</string>
     <string name="random_skin">Random Skin</string>
     <string name="random_skin_explanation">Set the random color at startup</string>
     <string name="rate_5">RATE</string>
@@ -1395,10 +1389,10 @@ If you have any problem, please email to support@secretvault.app"</string>
     <string name="remove_black_hole">Do not show the The apps I developed</string>
     <string name="remove_black_hole_explanation">Hide the The apps I developed option in the sidebar</string>
     <string name="rename">Rename</string>
-    <string name="rename_locked_vault_failed">"The original directory was renamed to .locked_vault.old failed. The file may be being used. Please restart your phone and try again. If you still find this error, please manually restore it. The recovery method is as follows:          
+    <string name="rename_locked_vault_failed">"The original directory was renamed to.locked_vault.old failed. The file may be being used. Please restart your phone and try again. If you still find this error, please manually restore it. The recovery method is as follows:          
 1.Change the backup file name to LockedBackup.zip.          
 2.Unzip it.          
-3.Copy and replace all files under the unzipped LockedBackup folder to the .locked_vault folder in the root directory of the device (Its a hidden folder, you need to enable the option to see hidden files to be able to see it), and back up the original .locked_vault folder before replacing, prevent misuse and cause existing files to be lost.          
+3.Copy and replace all files under the unzipped LockedBackup folder to the.locked_vault folder in the root directory of the device (Its a hidden folder, you need to enable the option to see hidden files to be able to see it), and back up the original.locked_vault folder before replacing, prevent misuse and cause existing files to be lost.          
 4.After the operation is complete, please click to \"Clear Memory\" in the application settings, or restart the phone."</string>
     <string name="request_authorize">Apply</string>
     <string name="request_usage_access_detail">This feature needs access to \"Accessibility\" to service you, please click \"OK\" to set.</string>
@@ -1409,7 +1403,7 @@ If you have any problem, please email to support@secretvault.app"</string>
     <string name="restore_and_export">Restore And Export</string>
     <string name="restore_backup">Restore the Backup</string>
     <string name="restore_backup_detail">The backup file will be read from the path Locked/Backups/LockedBackup.db in the device root directory.</string>
-    <string name="restore_backup_msg">We will use your backup file to restore data. The original .locked_vault directory will be renamed to .locked_vault.old. Then we will use the backup file to create a new .locked_vault directory and its encrypted data. Restore backups now?</string>
+    <string name="restore_backup_msg">We will use your backup file to restore data. The original.locked_vault directory will be renamed to.locked_vault.old. Then we will use the backup file to create a new.locked_vault directory and its encrypted data. Restore backups now?</string>
     <string name="restore_backup_success">Restore the backup successfully, will restart app.</string>
     <string name="restore_file">Restore File</string>
     <string name="restore_file_prompt">Restore the files from your Vault to their original location or perform other operations</string>
@@ -1418,7 +1412,7 @@ If you have any problem, please email to support@secretvault.app"</string>
 Please restart your phone and try again. If you still find this error, please manually restore it. The recovery method is as follows:          
 1.Change the backup file name to LockedBackup.zip.          
 2.Unzip.  
-3.Copy and replace all files under the unzipped LockedBackup folder to the .locked_vault folder in the root directory of the device (Its a hidden folder, you need to enable the option to see hidden files to be able to see it), and back up the original .locked_vault folder before replacing, prevent misuse and cause existing files to be lost.          
+3.Copy and replace all files under the unzipped LockedBackup folder to the.locked_vault folder in the root directory of the device (Its a hidden folder, you need to enable the option to see hidden files to be able to see it), and back up the original.locked_vault folder before replacing, prevent misuse and cause existing files to be lost.          
 4.After the operation is complete, please click to \"Clear Memory\" in the application settings, or restart the phone."</string>
     <string name="restore_multi_file_success">%1$d files were moved out from Recycle Bin.</string>
     <string name="restore_now">FIX NOW</string>
@@ -1438,7 +1432,7 @@ Please restart your phone and try again. If you still find this error, please ma
     <string name="right">Right</string>
     <string name="rock_close">Shake Close</string>
     <string name="rock_close_explanation">Shake the phone go to home screen</string>
-    <string name="rock_close_premium">Shake Close (Premium)</string>
+    <string name="rock_close_premium">Shake Close</string>
     <string name="roger">GOT IT</string>
     <string name="rotate">Rotate</string>
     <string name="russian">Русский</string>
@@ -1466,7 +1460,7 @@ Please restart your phone and try again. If you still find this error, please ma
     <string name="screen_off_rehide_app">The app will be re-hided, after screen off.</string>
     <string name="screen_shoot_forbid">Prohibit Screenshots</string>
     <string name="screen_shoot_forbid_explanation">Block screenshots of all the interfaces in the app</string>
-    <string name="screen_shoot_forbid_premium">Prohibit Screenshots (Premium)</string>
+    <string name="screen_shoot_forbid_premium">Prohibit Screenshots</string>
     <string name="screen_short">Screenshots</string>
     <string name="screenshot_and_scan">Screenshots And Scan The Code</string>
     <string name="sd_card">SD Card</string>
@@ -1621,7 +1615,7 @@ Please restart your phone and try again. If you still find this error, please ma
     <string name="theme">Theme</string>
     <string name="theme_change">Theme Manager</string>
     <string name="theme_change_explanation">"Customize the app's look-and-feel, the way you want to"</string>
-    <string name="theme_manager">Theme Manager (Premium)</string>
+    <string name="theme_manager">Theme Manager</string>
     <string name="theme_manager_cal">Theme Manager</string>
     <string name="three60_picture">360 Picture</string>
     <string name="three_minute">3 minutes</string>
@@ -1652,7 +1646,7 @@ Please restart your phone and try again. If you still find this error, please ma
     <string name="unable_open_db">Unable to open the database file, you may need to restart your phone.</string>
     <string name="unbind">Unbind</string>
     <string name="unbind_account_msg">After unbind, your account will log out, Are you sure to unbind?</string>
-    <string name="unbind_advanced_account_msg">After unbind, your account will log out and all premium features settings will be reset. Are you sure to unbind?</string>
+    <string name="unbind_advanced_account_msg">After unbind, your account will log out and all  features settings will be reset. Are you sure to unbind?</string>
     <string name="unbind_explanation">The same account can only be registered on the same device at the same time. Please unbind before flashing or logging in on other devices.</string>
     <string name="unbind_explanation_plus">The same account can support login on 3 devices at the same time. Please unbind before you flash.</string>
     <string name="unbind_simple">UNBIND</string>
@@ -1678,16 +1672,16 @@ If this error occurs all the time, please uninstall and reinstall and try again.
     <string name="unlock_mode_number">PIN</string>
     <string name="unlock_mode_setting">Lock Type</string>
     <string name="unlock_mode_time">Time PIN</string>
-    <string name="unlock_mode_time_premium">Time PIN (Premium)</string>
+    <string name="unlock_mode_time_premium">Time PIN</string>
     <string name="unlock_wallpaper">Lock Screen Wallpaper</string>
     <string name="unregister_email">Unregistered email address.</string>
     <string name="update">UPGRADE</string>
-    <string name="update_account">Go Premium</string>
-    <string name="update_and_restore_account">Go Premium / Restore Purchases</string>
+    <string name="update_account"></string>
+    <string name="update_and_restore_account"></string>
     <string name="update_app">UPDATE</string>
     <string name="update_content">Changelog:</string>
-    <string name="update_now">UPGRADE NOW</string>
-    <string name="update_to_advanced_account">Go Premium</string>
+    <string name="update_now"></string>
+    <string name="update_to_advanced_account"></string>
     <string name="updating_account_info">Updating account info…</string>
     <string name="upgrading_database">Upgrading database…</string>
     <string name="use_fingerprint_unlock">Use fingerprint to unlock</string>

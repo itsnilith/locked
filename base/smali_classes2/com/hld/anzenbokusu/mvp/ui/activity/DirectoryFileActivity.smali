@@ -3649,12 +3649,12 @@
     .line 58
     .line 59
     .line 60
-    invoke-direct {p0}, Lcom/hld/anzenbokusu/mvp/ui/activity/DirectoryFileActivity;->WWwwwwwwwwwwwwvvv()Z
+    const/4 v0, 0x0
 
     .line 61
     .line 62
     .line 63
-    move-result v0
+    nop
 
     .line 64
     iput-boolean v0, p0, Lcom/hld/anzenbokusu/mvp/ui/activity/DirectoryFileActivity;->Wwwwwwwwwwwwwwwwwwwv:Z

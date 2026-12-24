@@ -50,7 +50,7 @@
             <ImageView android:id="@id/change_mobile_iv" style="@style/faq_iv" />
             <TextView android:id="@id/change_mobile_tv" android:text="@string/change_mobile" android:layout_toStartOf="@id/change_mobile_iv" style="@style/faq_tv" />
         </RelativeLayout>
-        <include layout="@layout/divider_my" />
+        <include layout="@layout/divider_my" android:visibility="gone" />
         <LinearLayout android:id="@id/change_mobile_explanation_group" style="@style/faq_explanation_llyt" android:visibility="gone" android:layout_width="0dp" android:layout_height="0dp">
             <TextView android:id="@id/change_mobile_explanation_tv" android:text="@string/change_mobile_explanation" style="@style/faq_explanation_tv" />
             <include layout="@layout/divider_my" />

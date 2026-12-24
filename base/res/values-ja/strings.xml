@@ -249,10 +249,10 @@
 
 オプション1（推奨）： 
 バックアップ： 
-デバイスルートディレクトリの .locked_vault フォルダをコピーします（フォルダは隠しフォルダです。表示するには隠しファイルの表示スイッチを開く必要があります）。 
+デバイスルートディレクトリの.locked_vault フォルダをコピーします（フォルダは隠しフォルダです。表示するには隠しファイルの表示スイッチを開く必要があります）。 
 復元： 
 1.新しいデバイスにLockedがインストールされている場合は、紛失しないようにすべてのファイルを復元またはエクスポートしてください。 
-2. .locked_vault フォルダを新しいデバイスのルートディレクトリにコピーします。 
+2..locked_vault フォルダを新しいデバイスのルートディレクトリにコピーします。 
 3.Locked を再起動します。 
 上記の方法は、同じデバイスのバックアップと復元にも適用できます。 
 
@@ -446,7 +446,7 @@
     <string name="encrypt_file">ファイルの暗号化</string>
     <string name="encrypt_file_failed">ファイルの暗号化は失敗しました、ファイルが存在するかどうかをご確認してください。</string>
     <string name="encrypt_file_no_exist">暗号化ファイルが見つかりません。</string>
-    <string name="encrypt_file_storage_path_explanation">暗号化ファイルの保存パスは、デバイスのルートディレクトリの .locked_vault フォルダにあります（フォルダは隠しフォルダです。表示するには、隠しファイルの表示スイッチを開く必要があります）</string>
+    <string name="encrypt_file_storage_path_explanation">暗号化ファイルの保存パスは、デバイスのルートディレクトリの.locked_vault フォルダにあります（フォルダは隠しフォルダです。表示するには、隠しファイルの表示スイッチを開く必要があります）</string>
     <string name="encrypt_file_success">%1$dファイルが正常に暗号化されました。</string>
     <string name="encrypt_folder">フォルダの暗号化</string>
     <string name="encrypt_folder_explanation">フォルダを直接に暗号化できる</string>
@@ -531,7 +531,7 @@
     <string name="find_lost_file_method_msg">暗号化されたファイルをデバイスのルートディレクトリのLostFileフォルダに配置してください</string>
     <string name="find_lost_file_notice_msg">"暗号化されたファイルは復号化されます。 
 
-※ファイルの暗号化モードが非表示の場合は、この方法で復旧することはできません、あなた自身でファイル拡張子を修正してください。たとえば、画像の拡張子を.jpgなどの形式に変更し、ビデオの拡張子を.mp4などの形式に変更します。暗号化ファイルの保存パスは、デバイスのルートディレクトリの .locked_vault フォルダにあります（このフォルダは隠しフォルダなので、表示するには隠しファイルを表示する必要がありますが、Locked フォルダではありません）。"</string>
+※ファイルの暗号化モードが非表示の場合は、この方法で復旧することはできません、あなた自身でファイル拡張子を修正してください。たとえば、画像の拡張子を.jpgなどの形式に変更し、ビデオの拡張子を.mp4などの形式に変更します。暗号化ファイルの保存パスは、デバイスのルートディレクトリの.locked_vault フォルダにあります（このフォルダは隠しフォルダなので、表示するには隠しファイルを表示する必要がありますが、Locked フォルダではありません）。"</string>
     <string name="find_way">方式</string>
     <string name="finger_identification_failed">指紋が一致しません。%1$d回試すこともできます</string>
     <string name="finger_identification_failed_one">指紋が一致しません。また、1回試すことができます</string>
@@ -628,7 +628,7 @@
     <string name="info">情報</string>
     <string name="info_msg">"1.誤ってLockedをアンインストールした場合、アカウントを登録していない場合は、同じロック解除パスワードを設定して以前の暗号化データの表示を続けます。     
 
-2.暗号化ファイルの保存パスは、デバイスのルートディレクトリの .locked_vault フォルダにあります（フォルダは隠しフォルダです。表示するには、隠しファイルの表示スイッチを開く必要があります     
+2.暗号化ファイルの保存パスは、デバイスのルートディレクトリの.locked_vault フォルダにあります（フォルダは隠しフォルダです。表示するには、隠しファイルの表示スイッチを開く必要があります     
 
 3.デバイスをリセットする前、または新しいデバイスに変更する前に、必ずファイルをバックアップしてください。     
 
@@ -637,7 +637,7 @@
 
 2.誤ってLockedをアンインストールした場合、同じロック解除パスワードを設定して以前の暗号化データの表示を続けます。     
 
-3.暗号化ファイルの保存パスは、デバイスのルートディレクトリの .locked_vault フォルダにあります（フォルダは隠しフォルダです。表示するには、隠しファイルの表示スイッチを開く必要があります     
+3.暗号化ファイルの保存パスは、デバイスのルートディレクトリの.locked_vault フォルダにあります（フォルダは隠しフォルダです。表示するには、隠しファイルの表示スイッチを開く必要があります     
 
 4.デバイスをリセットする前、または新しいデバイスに変更する前に、必ずファイルをバックアップしてください。     
 
@@ -942,7 +942,7 @@
     <string name="please_relogin">申し訳ありませんが、このバージョンにアップグレードした後はアカウントにログインし直す必要があります。</string>
     <string name="please_specify_an_encryption_method_for_the_files">ファイルの暗号化方法を指定してください</string>
     <string name="please_wait">お待ちください…</string>
-    <string name="premium">プレミアム（ライフタイム）</string>
+    <string name="premium">Account</string>
     <string name="premium_version">プレミアム バージョン</string>
     <string name="press_again_exit">もう一度押すと終了します</string>
     <string name="primary_color">メインカラー</string>
@@ -1001,10 +1001,10 @@
     <string name="remove_black_hole">より無料のアプリを表示しない</string>
     <string name="remove_black_hole_explanation">サイドバーの[より無料のアプリ]オプションを非表示にする</string>
     <string name="rename">名前変更</string>
-    <string name="rename_locked_vault_failed">"元のディレクトリの名前が .locked_vault.old に変更されましたが失敗しました。ファイルが使用されている可能性があります。デバイスを再起動してからもう一度お試しください。それでもこのエラーが見つかる場合は、手動で復元してください。復元方法は以下のとおり 
+    <string name="rename_locked_vault_failed">"元のディレクトリの名前が.locked_vault.old に変更されましたが失敗しました。ファイルが使用されている可能性があります。デバイスを再起動してからもう一度お試しください。それでもこのエラーが見つかる場合は、手動で復元してください。復元方法は以下のとおり 
 1.バックアップファイル名を LockedBackup.zip に変更します。 
 2.解凍してください。 
-3.解凍した LockedBackup フォルダの下にあるすべてのファイルをデバイスのルートディレクトリにある .locked_vault フォルダに置き換えます（フォルダは隠しフォルダです。表示するには隠しファイルの表示スイッチを開く必要があります。また、置き換え前に元の .locked_vault フォルダをバックアップして、誤用によって既存のファイルが失われるのを防いでください。 
+3.解凍した LockedBackup フォルダの下にあるすべてのファイルをデバイスのルートディレクトリにある.locked_vault フォルダに置き換えます（フォルダは隠しフォルダです。表示するには隠しファイルの表示スイッチを開く必要があります。また、置き換え前に元の.locked_vault フォルダをバックアップして、誤用によって既存のファイルが失われるのを防いでください。 
 4.操作が完了したら、アプリケーション設定の「メモリのクリア」をクリックするか、電話機を再起動してください。"</string>
     <string name="request_authorize">アプライ</string>
     <string name="request_usage_access_detail">この機能を使用するには、ユーザー補助をアクセスする必要があります。「はい」をクリックして、設定してください。</string>
@@ -1015,7 +1015,7 @@
     <string name="restore_and_export">復元とエクスポート</string>
     <string name="restore_backup">バックアップを復元する</string>
     <string name="restore_backup_detail">バックアップファイルは、デバイスルートディレクトリのパスLocked/Backups/LockedBackup.dbから読み込まれます</string>
-    <string name="restore_backup_msg">バックアップファイルを使用してデータを復元します。元の .locked_vault ディレクトリは .locked_vault.old に名前変更されます。その後、バックアップファイルを使用して新しい .locked_vault ディレクトリとその暗号化データを作成します。今すぐバックアップを復元しますか？</string>
+    <string name="restore_backup_msg">バックアップファイルを使用してデータを復元します。元の.locked_vault ディレクトリは.locked_vault.old に名前変更されます。その後、バックアップファイルを使用して新しい.locked_vault ディレクトリとその暗号化データを作成します。今すぐバックアップを復元しますか？</string>
     <string name="restore_backup_success">バックアップを正常に復元し、アプリを再起動します。</string>
     <string name="restore_file">ファイルの復元</string>
     <string name="restore_file_prompt">ボールトから元の場所にファイルを復元するか、他の操作を実行します。</string>
@@ -1024,7 +1024,7 @@
 デバイスを再起動してからもう一度お試しください。それでもこのエラーが見つかる場合は、手動で復元してください。復元方法は以下のとおり 
 1.バックアップファイル名を LockedBackup.zip に変更します。 
 2.解凍してください。 
-3.解凍した LockedBackup フォルダの下にあるすべてのファイルをデバイスのルートディレクトリにある .locked_vault フォルダに置き換えます（フォルダは隠しフォルダです。表示するには隠しファイルの表示スイッチを開く必要があります。また、置き換え前に元の .locked_vault フォルダをバックアップして、誤用によって既存のファイルが失われるのを防いでください。 
+3.解凍した LockedBackup フォルダの下にあるすべてのファイルをデバイスのルートディレクトリにある.locked_vault フォルダに置き換えます（フォルダは隠しフォルダです。表示するには隠しファイルの表示スイッチを開く必要があります。また、置き換え前に元の.locked_vault フォルダをバックアップして、誤用によって既存のファイルが失われるのを防いでください。 
 4.操作が完了したら、アプリケーション設定の「メモリのクリア」をクリックするか、電話機を再起動してください。"</string>
     <string name="restore_multi_file_success">%1$dファイルがごみ箱から移出されました。</string>
     <string name="restore_now">今すぐ修正</string>

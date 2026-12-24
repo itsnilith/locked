@@ -151,6 +151,16 @@ def themes():
             title='title' in name
             style(doc,name,{**font('semibold' if title else 'regular'),'android:textSize':'20sp' if name=='custom_dialog_title' else '16sp' if title else '14sp',
                             'android:textColor':'@color/primary_text' if title else '@color/secondary_text'})
+        style(doc,'common_setting_detail_right_tv',{
+            'android:layout_width':'wrap_content','android:layout_height':'wrap_content','android:layout_margin':'5.0dip',
+            'android:layout_centerInParent':'true','android:layout_toStartOf':'@id/common_setting_extension_iv'})
+        detail_style=doc.find('style[@name="common_setting_detail_right_tv"]')
+        for item in list(detail_style.findall('item')):
+            if item.get('name') in ('android:layout_alignParentEnd','android:layout_alignParentStart','android:layout_marginEnd','android:paddingStart'):
+                detail_style.remove(item)
+        style(doc,'common_setting_detail_right_tv',{
+            'android:layout_width':'wrap_content','android:layout_height':'wrap_content','android:layout_margin':'5.0dip',
+            'android:layout_centerInParent':'true','android:layout_toStartOf':'@id/common_setting_extension_iv'})
         style(doc,'common_setting_rlyt',{'android:paddingTop':'12dp','android:paddingBottom':'12dp','android:minHeight':'54dp'})
         style(doc,'number_password_tv',{**font('medium'),'android:textSize':'26sp','android:textColor':'@color/primary_text',
                 'android:background':'@drawable/locked_key','android:backgroundTint':'@null','backgroundTint':'@null',
@@ -279,12 +289,12 @@ def screens():
         ('TOOLS',['friend_share_tv','clear_cash_group','clear_memory_group','file_prevent_lose_tv','faq_tv','uninstall_tv']),
     ]
     content.clear()
-    attr(content,orientation='vertical',paddingStart='18dp',paddingEnd='18dp',paddingTop='8dp',paddingBottom='24dp')
+    attr(content,orientation='vertical',layout_width='match_parent',layout_height='wrap_content',
+         paddingStart='18dp',paddingEnd='18dp',paddingTop='8dp',paddingBottom='24dp')
     for heading,names in section_specs:
         label=child(content,'TextView',text=heading,textSize='12sp',textColor='@color/secondary_text',fontFamily='@font/inter_semibold',
                     letterSpacing='0.08',paddingStart='4dp',paddingTop='14dp',paddingBottom='8dp',importantForAccessibility='no')
         card=child(content,orientation='vertical',padding='4dp',background='@drawable/locked_surface_card',layout_marginBottom='8dp')
-        visible_rows=[]
         for name in names:
             node=rows[name]
             if node is None: continue
@@ -293,44 +303,74 @@ def screens():
             elif name in ('clear_cash_group','clear_memory_group'):
                 for old_icon in [x for x in list(node) if x.tag=='ImageView']:
                     node.remove(old_icon)
-                for label_node in node.iter('TextView'):
-                    attr(label_node,drawablePadding='14dp',layout_width='wrap_content',layout_height='match_parent',layout_alignParentStart='true',layout_centerVertical='true',paddingStart='12dp')
-                attr(node,layout_height='58dp',paddingStart='12dp',paddingEnd='12dp',layout_marginStart='0dp',layout_marginEnd='0dp',background='?selectableItemBackground')
-                for detail in (x for x in node.iter('TextView') if x.get(android+'id')=='@id/used_memory_tv'):
-                    attr(detail,layout_alignParentEnd='true',layout_toStartOf=None,layout_centerInParent=None,layout_margin='0dp',layout_marginEnd='12dp',paddingStart='8dp')
+                labels=[x for x in node.iter('TextView') if x.get(android+'text') in ('@string/clear_cash','@string/clear_cache','@string/clear_memory')]
+                for label_node in labels:
+                    attr(label_node,drawablePadding='14dp',layout_width='wrap_content',layout_height='match_parent',
+                         layout_alignParentStart='true',layout_centerVertical='true',paddingStart='14dp',paddingEnd='0dp')
+                attr(node,layout_height='58dp',paddingStart='0dp',paddingEnd='0dp',layout_marginStart='0dp',layout_marginEnd='0dp',background='?selectableItemBackground')
+                details=[x for x in node.iter('TextView') if x not in labels]
+                for detail in details:
+                    attr(detail,layout_width='wrap_content',layout_height='match_parent',gravity='center_vertical',
+                         layout_alignParentEnd='true',layout_alignParentStart='false',layout_centerInParent='false',
+                         layout_toStartOf='@null',layout_margin='0dp',layout_marginEnd='12dp',paddingStart='8dp')
             else:
                 attr(node,layout_marginStart='0dp',layout_marginEnd='0dp',minHeight='52dp',paddingStart='14dp',paddingEnd='14dp')
                 if node.get(android+'drawablePadding') is not None: attr(node,drawablePadding='14dp')
             card.append(node)
-            if node.get(android+'visibility')!='gone': visible_rows.append(node)
-        # fine separators keep the rows grouped without stacking thick cards
-        for row in visible_rows[:-1]:
-            index=list(card).index(row)
-            divider=attr(ET.Element('View'),layout_width='match_parent',layout_height='1dp',background='@color/gray_divider',
-                         alpha='0.65',layout_marginStart='58dp',layout_marginEnd='14dp')
-            card.insert(index+1,divider)
     if rows['choose_mode_tv'] is not None:
         attr(rows['choose_mode_tv'],visibility='gone',layout_width='0dp',layout_height='0dp')
         content.append(rows['choose_mode_tv'])
     save(settings_layout,settings_root)
     faq_layout=L/'content_faq.xml'
     faq_root=ET.parse(faq_layout).getroot()
+    faq_content=faq_root[0]
+    faq_children=list(faq_content)
     for node in faq_root.iter():
         if node.get(android+'id') in ('@id/change_mobile_group','@id/change_mobile_explanation_group'):
             attr(node,visibility='gone',layout_width='0dp',layout_height='0dp')
+            index=faq_children.index(node)
+            if index and faq_children[index-1].tag=='include':
+                attr(faq_children[index-1],visibility='gone')
+            if index+1<len(faq_children) and faq_children[index+1].tag=='include':
+                attr(faq_children[index+1],visibility='gone')
     save(faq_layout,faq_root)
     # Compact and restyle MaterialDrawer's own reusable rows and header.
-    for filename in ('material_drawer_item_primary.xml','material_drawer_item_expandable.xml','material_drawer_item_expandable_badge.xml'):
-        drawer_file=L/filename
-        if not drawer_file.exists(): continue
-        drawer_root=ET.parse(drawer_file).getroot()
-        attr(drawer_root,layout_height='56dp',paddingStart='18dp',paddingEnd='18dp')
-        for node in drawer_root.iter():
-            if node.get(android+'id')=='@id/material_drawer_icon':
-                attr(node,layout_width='24dp',layout_height='24dp',padding='0dp',layout_marginEnd='20dp',tint='@color/secondary_text')
-            elif node.get(android+'id')=='@id/material_drawer_name':
-                text(node,15,'medium','primary_text')
-        save(drawer_file,drawer_root)
+    drawer_files=(
+        'material_drawer_item_primary.xml','material_drawer_item_secondary.xml',
+        'material_drawer_item_expandable.xml','material_drawer_item_expandable_badge.xml',
+        'material_drawer_item_toggle.xml','material_drawer_item_switch.xml',
+        'material_drawer_item_secondary_switch.xml','material_drawer_item_secondary_toggle.xml',
+        'material_drawer_item_profile.xml','material_drawer_item_profile_setting.xml',
+        'material_drawer_item_mini.xml','material_drawer_item_mini_profile.xml','material_drawer_item_section.xml',
+    )
+    for folder in (L, RES/'layout-night'):
+        for filename in drawer_files:
+            drawer_file=folder/filename
+            if not drawer_file.exists():
+                continue
+            drawer_root=ET.parse(drawer_file).getroot()
+            for key in ('paddingLeft','paddingRight','paddingTop','paddingBottom','paddingStart','paddingEnd'):
+                drawer_root.attrib.pop(android+key,None)
+            height='72dp' if 'profile' in filename else '56dp'
+            attr(drawer_root,layout_height=height,padding='0dp',paddingStart='18dp',paddingEnd='18dp')
+            for node in drawer_root.iter():
+                if node.get(android+'id')=='@id/material_drawer_icon':
+                    for key in ('paddingLeft','paddingRight','paddingTop','paddingBottom','paddingStart','paddingEnd'):
+                        node.attrib.pop(android+key,None)
+                    attr(node,layout_width='24dp',layout_height='24dp',padding='0dp',layout_marginEnd='20dp',tint='@color/secondary_text')
+                elif node.get(android+'id')=='@id/material_drawer_profileIcon':
+                    attr(node,layout_width='40dp',layout_height='40dp')
+                elif node.get(android+'id')=='@id/material_drawer_account_header_current':
+                    attr(node,layout_width='48dp',layout_height='48dp')
+                elif node.get(android+'id')=='@id/material_drawer_account_header_background':
+                    attr(node,layout_height='132dp')
+                elif node.get(android+'id')=='@id/material_drawer_name':
+                    text(node,15,'medium','primary_text')
+                elif node.get(android+'id') in ('@id/material_drawer_description','@id/material_drawer_email'):
+                    text(node,12,'regular','secondary_text')
+                elif node.get(android+'id')=='@id/material_drawer_badge':
+                    text(node,11,'medium','locked_link',minWidth='20dp')
+            save(drawer_file,drawer_root)
     for dim_name,value in [('material_drawer_width','304dp'),('material_drawer_vertical_padding','14dp'),
                            ('material_drawer_item_primary_icon_padding_right','16dp'),('material_drawer_item_primary_icon','40dp'),
                            ('material_drawer_account_header_height','132dp')]:
