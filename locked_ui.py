@@ -260,30 +260,83 @@ def screens():
         if name=='activity_safe_box':
             attr(view(root,'recycler_view'),layout_marginStart='10dp',layout_marginEnd='10dp',paddingBottom='96dp',paddingTop='6dp',clipToPadding='false')
         save(p,root)
-    # Keep the two maintenance rows on the same text column as every other
-    # settings action. The legacy layout reserved a second invisible icon and
-    # added 40dp drawable padding, which made these labels visibly drift right.
+    # Rebuild Settings as short, consistently spaced sections. Keep the
+    # generated binding IDs and click targets intact while removing the
+    # obsolete migration action from the visible and reachable UI.
     settings_layout=L/'content_settings.xml'
     settings_root=ET.parse(settings_layout).getroot()
-    for node in settings_root.iter():
-        if node.tag=='TextView' and node.get(android+'text') in ('@string/clear_cash','@string/clear_cache','@string/clear_memory'):
-            attr(node,drawablePadding='16dp')
-    for group_name in ('clear_cash_group','clear_memory_group'):
-        group=view(settings_root,group_name)
-        for child_node in list(group):
-            if child_node.tag=='ImageView' and child_node.get(android+'visibility')=='invisible':
-                group.remove(child_node)
+    content=settings_root[0]
+    view_nodes={n.get(android+'id'):n for n in content.iter() if n.get(android+'id')}
+    rows={key:view_nodes.get('@id/'+key) for key in (
+        'account_info_tv','common_setting_tv','safe_setting_tv','fake_icon_setting_tv','secret_camera_setting_tv',
+        'intruder_tv','fake_vault_tv','app_lock_setting_tv','app_hide_setting_tv','advanced_setting_tv','help_translate_tv',
+        'restore_and_export_tv','find_lost_file_tv','backup_tv','change_device_tv','change_language_tv','friend_share_tv',
+        'clear_cash_group','clear_memory_group','file_prevent_lose_tv','faq_tv','uninstall_tv','choose_mode_tv')}
+    section_specs=[
+        ('VAULT',['common_setting_tv','safe_setting_tv','secret_camera_setting_tv','intruder_tv','fake_vault_tv','app_lock_setting_tv','app_hide_setting_tv','advanced_setting_tv','account_info_tv','fake_icon_setting_tv','help_translate_tv']),
+        ('BACKUP',['find_lost_file_tv','backup_tv','restore_and_export_tv','change_device_tv']),
+        ('PREFERENCES',['change_language_tv']),
+        ('TOOLS',['friend_share_tv','clear_cash_group','clear_memory_group','file_prevent_lose_tv','faq_tv','uninstall_tv']),
+    ]
+    content.clear()
+    attr(content,orientation='vertical',paddingStart='18dp',paddingEnd='18dp',paddingTop='8dp',paddingBottom='24dp')
+    for heading,names in section_specs:
+        label=child(content,'TextView',text=heading,textSize='12sp',textColor='@color/secondary_text',fontFamily='@font/inter_semibold',
+                    letterSpacing='0.08',paddingStart='4dp',paddingTop='14dp',paddingBottom='8dp',importantForAccessibility='no')
+        card=child(content,orientation='vertical',padding='4dp',background='@drawable/locked_surface_card',layout_marginBottom='8dp')
+        visible_rows=[]
+        for name in names:
+            node=rows[name]
+            if node is None: continue
+            if name=='change_device_tv':
+                attr(node,visibility='gone',layout_width='0dp',layout_height='0dp')
+            elif name in ('clear_cash_group','clear_memory_group'):
+                for old_icon in [x for x in list(node) if x.tag=='ImageView']:
+                    node.remove(old_icon)
+                for label_node in node.iter('TextView'):
+                    attr(label_node,drawablePadding='14dp',layout_width='wrap_content',layout_height='match_parent',layout_alignParentStart='true',layout_centerVertical='true',paddingStart='12dp')
+                attr(node,layout_height='58dp',paddingStart='12dp',paddingEnd='12dp',layout_marginStart='0dp',layout_marginEnd='0dp',background='?selectableItemBackground')
+                for detail in (x for x in node.iter('TextView') if x.get(android+'id')=='@id/used_memory_tv'):
+                    attr(detail,layout_alignParentEnd='true',layout_toStartOf=None,layout_centerInParent=None,layout_margin='0dp',layout_marginEnd='12dp',paddingStart='8dp')
+            else:
+                attr(node,layout_marginStart='0dp',layout_marginEnd='0dp',minHeight='52dp',paddingStart='14dp',paddingEnd='14dp')
+                if node.get(android+'drawablePadding') is not None: attr(node,drawablePadding='14dp')
+            card.append(node)
+            if node.get(android+'visibility')!='gone': visible_rows.append(node)
+        # fine separators keep the rows grouped without stacking thick cards
+        for row in visible_rows[:-1]:
+            index=list(card).index(row)
+            divider=attr(ET.Element('View'),layout_width='match_parent',layout_height='1dp',background='@color/gray_divider',
+                         alpha='0.65',layout_marginStart='58dp',layout_marginEnd='14dp')
+            card.insert(index+1,divider)
+    if rows['choose_mode_tv'] is not None:
+        attr(rows['choose_mode_tv'],visibility='gone',layout_width='0dp',layout_height='0dp')
+        content.append(rows['choose_mode_tv'])
     save(settings_layout,settings_root)
-
-    # Migration remains fully actionable, but presents the instructions as a
-    # compact, readable card instead of a wall of unspaced legacy copy.
-    migration=L/'activity_change_device.xml'
-    migration_root=ET.parse(migration).getroot()
-    for node in migration_root.iter():
-        if node.get(android+'id')=='@id/change_device_msg_tv':
-            attr(node,textSize='16sp',paddingTop='22dp',paddingBottom='22dp',paddingStart='20dp',paddingEnd='20dp',
-                 lineSpacingExtra='5dp',background='@drawable/locked_surface_card')
-    save(migration,migration_root)
+    faq_layout=L/'content_faq.xml'
+    faq_root=ET.parse(faq_layout).getroot()
+    for node in faq_root.iter():
+        if node.get(android+'id') in ('@id/change_mobile_group','@id/change_mobile_explanation_group'):
+            attr(node,visibility='gone',layout_width='0dp',layout_height='0dp')
+    save(faq_layout,faq_root)
+    # Compact and restyle MaterialDrawer's own reusable rows and header.
+    for filename in ('material_drawer_item_primary.xml','material_drawer_item_expandable.xml','material_drawer_item_expandable_badge.xml'):
+        drawer_file=L/filename
+        if not drawer_file.exists(): continue
+        drawer_root=ET.parse(drawer_file).getroot()
+        attr(drawer_root,layout_height='56dp',paddingStart='18dp',paddingEnd='18dp')
+        for node in drawer_root.iter():
+            if node.get(android+'id')=='@id/material_drawer_icon':
+                attr(node,layout_width='24dp',layout_height='24dp',padding='0dp',layout_marginEnd='20dp',tint='@color/secondary_text')
+            elif node.get(android+'id')=='@id/material_drawer_name':
+                text(node,15,'medium','primary_text')
+        save(drawer_file,drawer_root)
+    for dim_name,value in [('material_drawer_width','304dp'),('material_drawer_vertical_padding','14dp'),
+                           ('material_drawer_item_primary_icon_padding_right','16dp'),('material_drawer_item_primary_icon','40dp'),
+                           ('material_drawer_account_header_height','132dp')]:
+        dim_doc=ET.parse(RES/'values/dimens.xml').getroot()
+        set_val(dim_doc,'dimen',dim_name,value)
+        save(RES/'values/dimens.xml',dim_doc)
     for name in ('item_safe_box','item_safe_box_linear'):
         p=L/(name+'.xml');root=ET.parse(p).getroot()
         if name=='item_safe_box':

@@ -243,7 +243,7 @@
     <dimen name="material_drawer_account_header_dropdown">22.0dip</dimen>
     <dimen name="material_drawer_account_header_dropdown_margin_bottom">14.0dip</dimen>
     <dimen name="material_drawer_account_header_dropdown_padding">5.0dip</dimen>
-    <dimen name="material_drawer_account_header_height">148.0dip</dimen>
+    <dimen name="material_drawer_account_header_height">132dp</dimen>
     <dimen name="material_drawer_account_header_height_compact">72.0dip</dimen>
     <dimen name="material_drawer_account_header_horizontal_bottom">4.0dip</dimen>
     <dimen name="material_drawer_account_header_horizontal_top">16.0dip</dimen>
@@ -254,9 +254,9 @@
     <dimen name="material_drawer_item_padding">8.0dip</dimen>
     <dimen name="material_drawer_item_primary">48.0dip</dimen>
     <dimen name="material_drawer_item_primary_description">14.0sp</dimen>
-    <dimen name="material_drawer_item_primary_icon">56.0dip</dimen>
+    <dimen name="material_drawer_item_primary_icon">40dp</dimen>
     <dimen name="material_drawer_item_primary_icon_padding">12.0dip</dimen>
-    <dimen name="material_drawer_item_primary_icon_padding_right">32.0dip</dimen>
+    <dimen name="material_drawer_item_primary_icon_padding_right">16dp</dimen>
     <dimen name="material_drawer_item_primary_text">14.0sp</dimen>
     <dimen name="material_drawer_item_profile">72.0dip</dimen>
     <dimen name="material_drawer_item_profile_description">14.0sp</dimen>
@@ -277,8 +277,8 @@
     <dimen name="material_drawer_margin">0.0dip</dimen>
     <dimen name="material_drawer_padding">8.0dip</dimen>
     <dimen name="material_drawer_sticky_footer_elevation">4.0dip</dimen>
-    <dimen name="material_drawer_vertical_padding">16.0dip</dimen>
-    <dimen name="material_drawer_width">320.0dip</dimen>
+    <dimen name="material_drawer_vertical_padding">14dp</dimen>
+    <dimen name="material_drawer_width">304dp</dimen>
     <dimen name="material_mini_drawer_item">72.0dip</dimen>
     <dimen name="material_mini_drawer_item_badge_text">12.0sp</dimen>
     <dimen name="material_mini_drawer_item_icon">56.0dip</dimen>

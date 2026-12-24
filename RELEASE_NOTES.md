@@ -5,6 +5,9 @@
 - local vault onboarding and passable Secret Question setup;
 - calculator mode and its chooser removed;
 - integrated browser removed from the SafeBox drawer and Settings;
+- obsolete Device Migration page removed; Back up and Restore stay available;
+- Settings reorganized into compact sections with aligned maintenance rows;
+- SafeBox drawer spacing, typography and active state refined;
 - offline setup without active ads or telemetry providers;
 - Inter type, layered monochrome surfaces, and a softened red accent;
 - dark/light keyboard and window-bar colors follow the selected theme;

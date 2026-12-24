@@ -43,6 +43,12 @@ for cls in (
     "com.hld.anzenbokusu.mvp.ui.activity.CalculatorThemeSelectActivity",
 ):
     manifest = re.sub(r'\s*<activity\b[^>]*android:name="' + re.escape(cls) + r'"[^>]*/>', '', manifest)
+# No QR transfer implementation is shipped, so don't advertise the legacy
+# manual migration page as an active destination.
+manifest = re.sub(
+    r'\s*<activity\b[^>]*android:name="com\.hld\.anzenbokusu\.mvp\.ui\.activity\.ChangeDeviceActivity"[^>]*/>',
+    '', manifest,
+)
 manifest_path.write_text(manifest)
 # SafeBox is the normal destination after onboarding and must remain declared.
 if not re.search(r'<activity\b[^>]*android:name="com\.hld\.anzenbokusu\.mvp\.ui\.activity\.SafeBoxActivity"', manifest):
@@ -93,6 +99,16 @@ elif new not in value:
     raise SystemExit("Unexpected PIN delete-icon color block")
 pin_smali.write_text(value)
 
+# The old migration row keeps its generated binding ID but is hidden in the
+# rebuilt Settings layout. Make its click route inert as a second guard.
+settings_smali = BASE / "smali_classes2/com/hld/anzenbokusu/mvp/ui/activity/SettingsActivity.smali"
+value = settings_smali.read_text()
+value = re.sub(
+    r'(?s)(    :sswitch_11\n).*?(?=\n\s*:sswitch_12\n)',
+    r'\1    goto :goto_0\n', value, count=1,
+)
+settings_smali.write_text(value)
+
 # Remove the remaining visible translator row from settings.
 settings = BASE / "res/layout/content_settings.xml"
 value = settings.read_text()
@@ -126,7 +142,7 @@ set_string("license_agpl_v3", "GNU Affero General Public License v3.0 (AGPL-3.0)
 set_string("license_agpl_v3_body", "Copyright © 2026 itsnilith. This program is free software under the GNU Affero General Public License version 3.")
 set_string("app_version", "v%1$s")
 set_string("app_name", "locked")
-set_string("change_device_msg", "Migrate your vault to another device.\n\nOPTION 1 · VAULT FOLDER\nBackup\nCopy the hidden .locked_vault folder from the device root to a computer or other storage.\n\nRestore\n1. If Locked is already installed on the new device, export or restore its files first.\n2. Copy .locked_vault to the root of the new device.\n3. Restart Locked.\n\nThis also works for a backup on the same device.\n\nOPTION 2 · BACKUP FILE\nFor encrypted files under 2 GB, use Back up in Settings and copy the generated file to your computer or other storage. On the new device, place the file in its matching directory and use Restore the Backup in Settings.\n\nKeep a copy of your backup until you have confirmed that the vault opens correctly.")
+set_string("backup_more_than_2gb", "Automatic backup supports encrypted files under 2 GB. For larger files, use manual export and keep a separate copy of the encrypted files.")
 # This screen renders app_version using getPackageInfo().versionName. Keep
 # the format string intact; app metadata is set in apktool.yml below.
 strings.write_text(value)

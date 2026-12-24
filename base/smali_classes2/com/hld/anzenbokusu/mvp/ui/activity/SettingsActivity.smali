@@ -1849,18 +1849,11 @@
 
     .line 165
     :sswitch_11
-    const-class p1, Lcom/hld/anzenbokusu/mvp/ui/activity/ChangeDeviceActivity;
-
-    .line 166
-    .line 167
-    invoke-virtual {p0, p1}, Lcom/hld/anzenbokusu/base/BaseActivity;->Wwwwwwwv(Ljava/lang/Class;)V
-
-    .line 168
-    .line 169
-    .line 170
     goto :goto_0
 
-    .line 171
+
+
+
     :sswitch_12
     const-class p1, Lcom/hld/anzenbokusu/mvp/ui/activity/BackupActivity;
 

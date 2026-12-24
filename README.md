@@ -10,18 +10,16 @@ Modified by **itsnilith**. Target version: **v1.0.0-beta** (unreleased).
 
 ## Status
 
-The latest UI and navigation changes are local. The UI archive contains no APK.
-The existing APK predates the redesign. The resource compiler and static checks
-passed, but the redesigned app has not been tested on a device. There is no
-published GitHub release. See [validation notes](RELEASE_NOTES.md).
+The source and release APK are built locally. Static UI checks passed; the
+existing install has reached the PIN screen on the target device. Some first-run
+and vault screens still need hands-on validation. See [release notes](RELEASE_NOTES.md).
 
 Package ID: `com.itsnilith.locked`.
 
 ## Build it
 
-The local `base/` tree is a decompiled Android project. The build script does
-not run the latest UI and navigation steps. Its output is not a verified build
-of the redesign. The existing build uses Java, Apktool and Android Build Tools
+The local `base/` tree is a decompiled Android project. The build script runs
+the product patches, UI redesign and static checks. The build uses Java, Apktool and Android Build Tools
 (`zipalign`, `apksigner`):
 
 ```bash
@@ -34,10 +32,8 @@ export KEYSTORE_ALIAS='…'
 ```
 
 The resulting file is `locked-itsnilith.apk`, package ID `com.itsnilith.locked`.
-If no `KEYSTORE` is supplied, the script uses Android's local debug key.
-Android rejects an update signed with an unrelated key for the same package ID.
-Do not uninstall or clear the existing vault to resolve a signing mismatch:
-you could lose access to your files.
+Release signing requires an explicit keystore. Android rejects updates signed
+with an unrelated key; preserve the existing vault if a signing mismatch occurs.
 
 ## What is in this tree
 

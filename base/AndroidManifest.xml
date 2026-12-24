@@ -131,7 +131,6 @@
             </intent-filter>
         </activity>
         <activity android:excludeFromRecents="true" android:name="com.hld.anzenbokusu.mvp.ui.activity.SecretCameraSettingActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme"/>
-        <activity android:excludeFromRecents="true" android:name="com.hld.anzenbokusu.mvp.ui.activity.ChangeDeviceActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme"/>
         <activity android:excludeFromRecents="true" android:name="com.hld.anzenbokusu.mvp.ui.activity.SetRecoverEmailActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme"/>
         <activity android:excludeFromRecents="true" android:launchMode="singleTask" android:name="com.hld.anzenbokusu.mvp.ui.activity.IntroActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme"/>
         <activity android:excludeFromRecents="true" android:name="com.hld.anzenbokusu.mvp.ui.activity.IconChangeActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme"/>

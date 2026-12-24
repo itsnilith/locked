@@ -55,6 +55,15 @@ check('0x7f12013e' not in safe+common and '0x7f0f0071' not in safe and 'BrowserF
 check('0x7f0d0111' not in intro and '0x7f0d0112' not in intro and '0x7f0d0116' in intro,'Intro pages')
 check(safe.count(':locked_position_ready')==2,'Drawer remapping')
 print('Drawer, preference and onboarding checks OK')
+settings_layout = ET.parse(res/'layout/content_settings.xml').getroot()
+change_device = [n for n in settings_layout.iter() if n.get(android+'id')=='@id/change_device_tv']
+check(len(change_device)==1 and change_device[0].get(android+'visibility')=='gone','Legacy migration row remains visible')
+manifest = (base/'AndroidManifest.xml').read_text()
+check('ChangeDeviceActivity' not in manifest,'Legacy migration activity remains exported')
+settings_smali = (ui/'SettingsActivity.smali').read_text()
+migration_handler = re.search(r'(?s):sswitch_11\n(.*?)(?=\n\s*:sswitch_12\n)',settings_smali)
+check(migration_handler and 'ChangeDeviceActivity' not in migration_handler[1],'Legacy migration click route remains active')
+print('Migration entry point removed; backup and restore entries retained')
 for f in ui.glob('*.smali'):
     if re.search(r'const-class [vp]\d+, L[^;]+/ChooseModeActivity;', f.read_text()):
         raise ValueError('Old chooser reference in '+f.name)

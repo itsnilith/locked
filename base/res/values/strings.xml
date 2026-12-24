@@ -325,7 +325,7 @@ Below you can choose to allow us and/or our partners to use this data for the fo
     <string name="back_directory_c">..</string>
     <string name="backup">Back up</string>
     <string name="backup_files_regular">• Please backup your encrypted data regularly to avoid data loss caused by lost phone or encrypted files were deleted by clean tools.</string>
-    <string name="backup_more_than_2gb">Automatic backup only supports encrypted files of size less than 2GB. When over 2GB, please backup manually. For backup method, please refer to Device Migration.</string>
+    <string name="backup_more_than_2gb">Automatic backup supports encrypted files under 2 GB. For larger files, use manual export and keep a separate copy of the encrypted files.</string>
     <string name="backup_success">Back up successful, it is recommended to upload the backup file to the network disk for synchronization.</string>
     <string name="backuping">"Processing… 
 
