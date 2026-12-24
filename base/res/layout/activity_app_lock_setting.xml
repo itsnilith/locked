@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/root_layout">
+    <include layout="@layout/appbar_layout" />
+    <include layout="@layout/content_app_lock_setting" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:layout_marginBottom="6dp" android:layout_marginStart="5.0dip" android:layout_marginEnd="5.0dip" android:background="@drawable/locked_surface_card" android:padding="9dp" android:elevation="1dp">
+    <androidx.cardview.widget.CardView android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/AppCardView2">
+        <LinearLayout android:orientation="vertical" android:background="@color/item_background" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ImageView android:id="@id/folder_iv" android:layout_width="fill_parent" android:layout_height="@dimen/safebox_item_height2" android:scaleType="centerCrop" android:transitionName="@string/transition_photos" />
+                <View android:background="@color/night_mask" android:layout_width="fill_parent" android:layout_height="@dimen/safebox_item_height2" />
+            </FrameLayout>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+    <TextView android:textSize="16sp" android:textColor="@color/primary_text" android:id="@id/folder_name_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:singleLine="true" android:layout_marginStart="5dp" android:ellipsize="end" app:fontFamily="@font/inter_semibold" android:fontFamily="@font/inter_semibold" />
+    <TextView android:textSize="13sp" android:textColor="@color/secondary_text" android:id="@id/file_count_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:singleLine="true" android:layout_marginStart="5dp" android:layout_marginBottom="6dp" app:fontFamily="@font/inter_medium" android:fontFamily="@font/inter_medium" />
+</LinearLayout>

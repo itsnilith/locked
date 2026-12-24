@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:padding="@dimen/item_margin" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout style="@style/file_detail_item_group">
+            <TextView android:text="@string/file_name" style="@style/file_detail_title" />
+            <TextView android:id="@id/file_name" style="@style/file_detail_content" />
+        </LinearLayout>
+        <LinearLayout style="@style/file_detail_item_group">
+            <TextView android:text="@string/file_size" style="@style/file_detail_title" />
+            <TextView android:id="@id/file_size" style="@style/file_detail_content" />
+        </LinearLayout>
+        <LinearLayout android:id="@id/image_size_group" android:visibility="gone" style="@style/file_detail_item_group">
+            <TextView android:text="@string/image_size" style="@style/file_detail_title" />
+            <TextView android:id="@id/image_size" style="@style/file_detail_content" />
+        </LinearLayout>
+        <LinearLayout style="@style/file_detail_item_group">
+            <TextView android:text="@string/add_time" style="@style/file_detail_title" />
+            <TextView android:id="@id/add_time" style="@style/file_detail_content" />
+        </LinearLayout>
+        <LinearLayout style="@style/file_detail_item_group">
+            <TextView android:text="@string/create_time" style="@style/file_detail_title" />
+            <TextView android:id="@id/create_time" style="@style/file_detail_content" />
+        </LinearLayout>
+        <LinearLayout style="@style/file_detail_item_group">
+            <TextView android:text="@string/file_path" style="@style/file_detail_title" />
+            <TextView android:id="@id/file_path" android:textIsSelectable="true" style="@style/file_detail_content" />
+        </LinearLayout>
+        <LinearLayout style="@style/file_detail_item_group">
+            <TextView android:text="@string/origin_path" style="@style/file_detail_title" />
+            <TextView android:id="@id/origin_path" android:textIsSelectable="true" style="@style/file_detail_content" />
+        </LinearLayout>
+        <LinearLayout style="@style/file_detail_item_group">
+            <TextView android:text="@string/encrypt_mode_detail" style="@style/file_detail_title" />
+            <TextView android:id="@id/encrypt_mode" style="@style/file_detail_content" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

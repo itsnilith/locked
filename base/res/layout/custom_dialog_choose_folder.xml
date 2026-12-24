@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/custom_dialog_group2"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:text="@string/select_folder" style="@style/custom_dialog_title" />
+    <com.hld.anzenbokusu.widgets.MaxHeightRecyclerView android:id="@id/recycler_view" android:layout_width="fill_parent" android:layout_height="wrap_content" app:maxHeight="400.0dip" />
+    <TextView android:layout_gravity="start" android:id="@id/create_new_folder_tv" android:text="@string/create_new_folder" android:textAllCaps="true" android:layout_marginStart="15.0dip" style="@style/custom_dialog_btn" />
+</LinearLayout>

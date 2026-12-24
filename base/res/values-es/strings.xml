@@ -1,0 +1,1478 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="Answer">Respuesta</string>
+    <string name="Immediately">Al instante</string>
+    <string name="Information">Muy Importante</string>
+    <string name="_0">0</string>
+    <string name="a_cancel">Cancelar</string>
+    <string name="a_install">Instalar</string>
+    <string name="a_new_user">¿Un nuevo usuario?</string>
+    <string name="a_no">No</string>
+    <string name="a_sure">OK</string>
+    <string name="a_uninstall">Desinstalar</string>
+    <string name="a_yes">Si</string>
+    <string name="abc_action_bar_home_description">Ir a inicio</string>
+    <string name="abc_action_bar_up_description">Desplazarse hacia arriba</string>
+    <string name="abc_action_menu_overflow_description">Más opciones</string>
+    <string name="abc_action_mode_done">Listo</string>
+    <string name="abc_activity_chooser_view_see_all">Ver todo</string>
+    <string name="abc_activitychooserview_choose_application">Seleccionar una aplicación</string>
+    <string name="abc_capital_off">DESACTIVADO</string>
+    <string name="abc_capital_on">ACTIVADO</string>
+    <string name="abc_menu_alt_shortcut_label">Alt +</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl +</string>
+    <string name="abc_menu_delete_shortcut_label">Suprimir</string>
+    <string name="abc_menu_enter_shortcut_label">Intro</string>
+    <string name="abc_menu_function_shortcut_label">Función +</string>
+    <string name="abc_menu_meta_shortcut_label">Meta +</string>
+    <string name="abc_menu_shift_shortcut_label">Mayús +</string>
+    <string name="abc_menu_space_shortcut_label">Espacio</string>
+    <string name="abc_menu_sym_shortcut_label">Sym +</string>
+    <string name="abc_prepend_shortcut_label">Menú +</string>
+    <string name="abc_search_hint">Buscar…</string>
+    <string name="abc_searchview_description_clear">Borrar consulta</string>
+    <string name="abc_searchview_description_query">Consulta de búsqueda</string>
+    <string name="abc_searchview_description_search">Buscar</string>
+    <string name="abc_searchview_description_submit">Enviar consulta</string>
+    <string name="abc_searchview_description_voice">Búsqueda por voz</string>
+    <string name="abc_shareactionprovider_share_with">Compartir con</string>
+    <string name="abc_shareactionprovider_share_with_application">Compartir con %s</string>
+    <string name="abc_toolbar_collapse_description">Ocultar</string>
+    <string name="about">Acerca de</string>
+    <string name="accent_color">Color de acento</string>
+    <string name="accent_color_explanation">Establece el color de acento de tu tema personalizado</string>
+    <string name="accent_color_premium">Color de acento(gratis)</string>
+    <string name="accessibility_abnormal">Accesibilidad Anormal</string>
+    <string name="accessibility_abnormal_msg">"Se encontró que el servicio de accesibilidad fue deshabilitado accidentalmente, las siguientes características podrían no funcionar normalmente： 
+
+\"Bloque de Aplicación\"、\"Defensa de Instalar/Desinstalar\" 
+
+Por favor habilita el servicio de accesibilidad y agrega Locked a la lista blanca de limpieza de la pantalla de bloqueo y no limpies la aplicación y permite que la aplicación auto inicie. 
+※Desabilita la característica correspondiente, este mensaje no se mostrará nuevamente."</string>
+    <string name="accessibility_service_description">"Por favor habilita el botón de arriba a la derecha. 
+
+Después de habilitar el servicio, puedes: 
+1.Usar la función \"Bloqueo de Aplicación\" normalmente. 
+2.Monitorear el comportamiento de la instalación/desinstalación de aplicaciones. 
+3.Lanzar Locked desde el marcador será más estable. 
+Nunca lo usamos para recolectar ninguna información personal! 
+ 
+Para asegurar el uso estable, por favor agrega Locked a la lista blanca de limpieza de la pantalla de bloqueo y no limpies la aplicación y permite que la aplicación auto inicie."</string>
+    <string name="accessibility_switch_close">• El servicio de Accesibilidad se desactiva inesperadamente.</string>
+    <string name="accessibility_switch_close_explanation">Por favor agrega Locked a la lista blanca de limpieza de la pantalla de bloqueo y no limpies la aplicación y permite que la aplicación auto-inicie.</string>
+    <string name="account_abnormal">Cuenta anormal</string>
+    <string name="account_already_bind">La cuenta ha sido vinculada a otro dispositivo, por favor desvincúlala primero.</string>
+    <string name="account_email">Correo electrónico vinculado</string>
+    <string name="account_expenses_success">Tu cuenta ha sido recargada exitosamente.</string>
+    <string name="account_info">Información de la cuenta</string>
+    <string name="account_info_can_not_update">• La información de la cuenta no se puede actualizar.</string>
+    <string name="account_info_can_not_update_explanation">Tu cuenta puede estar iniciada en múltiples dispositivos a la vez, y este problema se resolverá después de reiniciar sesión.</string>
+    <string name="account_invalid">Se ha detectado anormalidad en tu cuenta. Ésta cuenta ha sido degradada a una cuenta regular. Si tienes alguna objeción. ¡Por favor contáctanos!</string>
+    <string name="account_or_password_incorrect">La cuenta o contraseña son inválidas</string>
+    <string name="account_password">Contraseña de la cuenta</string>
+    <string name="account_status">Estado de la cuenta</string>
+    <string name="account_update_success">Has mejorado a una cuenta premium exitosamente.</string>
+    <string name="activate">Activar</string>
+    <string name="activate_code">Código de activación</string>
+    <string name="activate_code_explanation">Lanzaremos algunos códigos de activación para cuentas premium mensualmente en el grupo QQ (303173272)</string>
+    <string name="activite_xposed_please">Por favor activa el módulo One Vision en el instalador Xposed y reinicia el dispositivo. Si no funciona, asegúrate de no tener alguna restricción en el instalador Xposed e intenta volver marcar activo y reiniciar.</string>
+    <string name="add_app">Agregar aplicación</string>
+    <string name="add_bookmark">Agregar favorito</string>
+    <string name="add_files_by_share">Agregar archivos compartiendo</string>
+    <string name="add_files_by_share_msg">Los archivos pueden ser agregados en Locked en lotes compartiendo desde la galería o el navegador de archivos.</string>
+    <string name="add_note">Nueva Nota</string>
+    <string name="add_picture">Agregar Imágenes</string>
+    <string name="add_time">Hora de adición：</string>
+    <string name="add_to_vault">Añadir a Vault</string>
+    <string name="added_a_bookmark">Favorito agregado.</string>
+    <string name="address_already_copied">La url ha sido copiada al portapapeles.</string>
+    <string name="advanced_account">Premium</string>
+    <string name="advanced_account_about_to_expired_msg">El periodo de tu cuenta premium es válido por %1$d día(s) restantes, ¿Recargar ahora?</string>
+    <string name="advanced_account_expired">Premium Expirada</string>
+    <string name="advanced_account_expired_msg">Tu cuenta premium ha expirado, ¿Recargar ahora?</string>
+    <string name="advanced_account_function">Esta es una característica Premium</string>
+    <string name="advanced_account_function_msg">Mejora a una cuenta premium para usar esta y otras características premium.</string>
+    <string name="advanced_setting">Avanzado</string>
+    <string name="advice">RETROALIMENTACION</string>
+    <string name="after_exit_app">Después de salir de Locked</string>
+    <string name="after_lock">Has sido bloqueado para desbloquear la aplicación. Por favor intenta más tarde en %1$s minutos.</string>
+    <string name="after_lock_one_minute">Has sido bloqueado para desbloquear la aplicación. Por favor intenta más tarde en 1 minuto.</string>
+    <string name="after_lock_one_second">Has sido bloqueado para desbloquear la aplicación. Por favor intenta más tarde en 1 segundo.</string>
+    <string name="after_lock_second">Has sido bloqueado para desbloquear la aplicación. Por favor intenta más tarde en %1$s segundos.</string>
+    <string name="after_unlock_update_account">Como Locked no ha sido desbloqueado, por favor desbloquea y luego mejora la cuenta.</string>
+    <string name="aiqiyi">IQIYI</string>
+    <string name="alipay">Alipay</string>
+    <string name="alipay_after_add_friend">Tips: Después de la transferencia debes asegurarte de agregar amigos Alipay.</string>
+    <string name="alipay_msg">"Gracias por usar Locked. Por favor usa la transferencia [Alipay] para transferir a Locked, nosotros rápidamente (dentro de un día laboral) mejoraremos/recargaremos tu cuenta premium, gracias por tu apoyo! 
+La operación es la siguiente： 
+  1.Toca el botón [Pay] 
+  2.Ingresa el monto del plan a pagar 
+  3.Escribe el nombre de la aplicación y tu cuenta en el campo remark 
+  4.Confirma [Transfer], Para finalizar [Add Friends] 
+Locked te enviará un mensaje a Alipay."</string>
+    <string name="alipay_pay">Alipay</string>
+    <string name="alipay_reward">Vía Alipay</string>
+    <string name="all_encrypted_files_export">Todos los archivos encriptados (Excepto los archivos en la papelera) serán desencriptados y exportados a la carpeta Locked/Export en el directorio raíz del dispositivo. ¿Estás seguro de exportar?</string>
+    <string name="all_encrypted_files_restore">Todos los archivos encrpitados (Excepto los archivos en la papelera) serán desencriptados y exportados a su carpeta original. ¿Estás seguro de exportar?</string>
+    <string name="allow_fingerprint_unlock_fake">Permitir ingresar con huella (Premium)</string>
+    <string name="allow_fingerprint_unlock_fake_explanation">Se premitirá la huella para ingresar a Locked desde el calculadora</string>
+    <string name="already_activated_code">Este código de activación ya ha sido usado.</string>
+    <string name="already_copy_result">Resultados de la operación de copiado</string>
+    <string name="already_expired">Expirada</string>
+    <string name="already_install_premium_key">Haz instalado la clave Premium y tendrás todas las características Premium.</string>
+    <string name="already_lifelong_account">¡Ya tienes una cuenta \"De por vida\"!</string>
+    <string name="already_new_version">Revisando, por favor espera…</string>
+    <string name="already_open">ENCENDIDO</string>
+    <string name="already_pay"><u>¿Ya lo compraste?</u></string>
+    <string name="already_pay_this_produce">Ya has comprado este elemento no necesitas comprarlo otra vez.</string>
+    <string name="already_register">¿Ya tienes una cuenta?</string>
+    <string name="already_verify">Verificado</string>
+    <string name="alter_gesture_password">Cambiar el patrón de desbloqueo</string>
+    <string name="alter_login_password">Cambiar contraseña de inicio de sesión</string>
+    <string name="alter_mock_space_number_password">Cambiar PIN Falso</string>
+    <string name="alter_mock_space_pattern_password">Cambiar Patrón Falso</string>
+    <string name="alter_note">Editar Nota</string>
+    <string name="alter_number_password">Cambiar PIN de desbloqueo</string>
+    <string name="alter_open_number">Cambiar número para iniciar</string>
+    <string name="alter_success">Opciones actualizadas exitosamente</string>
+    <string name="always_use_first">Siempre usar la primera</string>
+    <string name="android_links">Enlaces Android</string>
+    <string name="answer">Respuesta   </string>
+    <string name="answer_error">Respuesta incorrecta.</string>
+    <string name="anti_lost_notes_msg">Para asegurar que nunca se pierdan tus datos, Por favor lee \"Notas Anti-Pérdida de archivos\".</string>
+    <string name="app_already_stop">Desafortunadamente, \"%1$s\" se ha detenido.</string>
+    <string name="app_already_stop_mock">Desafortunadamente, \"xxx\" se ha detenido.</string>
+    <string name="app_hide">Ocultar Aplicación</string>
+    <string name="app_hide_setting">Ocultar Aplicación</string>
+    <string name="app_intro_done_button">HECHO</string>
+    <string name="app_intro_skip_button">SALTAR</string>
+    <string name="app_list">Lista de aplicaciones</string>
+    <string name="app_lock">Bloquear Aplicación</string>
+    <string name="app_lock_fail">• El bloque de aplicaciones no funciona.</string>
+    <string name="app_lock_fail_explanation">"1.El servicio de accesibilidad pudo desactivarse inesperadamente, por favor activa el servicio de accesibilidad. 
+2.Sí el servicio de Accesibilidad está activado, desactívalo y actívalo otra vez. 
+3.Sí vuelves a activar el servicio de Accesibilidad y aún no funciona , intenta salir de la aplicación e iniciarla de nuevo. 
+4.Sí intentas el método de arriba y aún no soluciona el problema, necesitas reiniciar tu dispositivo."</string>
+    <string name="app_lock_fake">Disfraz de bloqueo</string>
+    <string name="app_lock_fake_explanation">Mostrar un mensaje falso de aplicación detenida para prevenir que otros intenten entrar</string>
+    <string name="app_lock_fake_introduce">Mantén presionado el botón \"OK\".</string>
+    <string name="app_lock_fake_premium">Disfraz de bloqueo (Premium)</string>
+    <string name="app_lock_help_part1">\"Bloqueo de Aplicación\" utiliza accesibilidad para bloquear las aplicaciones, necesitas asegurarte de que el servicio de accesibilidad está encendido y que puede ejecutarse en segundo plano.</string>
+    <string name="app_lock_help_part2">"El servicio de Accesibilidad pudo desactivarse inesperadamente, por favor activa el servicio de Accesibilidad. 
+Si reactivas el servicio de Accesibilidad y aún así no funciona, intenta salir de la aplicación y reiniciarla. Si el método anterior no resuelve el problema, necesitas reiniciar tu dispositivo. 
+
+Para que la característica \"Bloqueo de Aplicación\" sea estable, se recomienda hacer lo siguiente:"</string>
+    <string name="app_lock_help_part3">EMUI：</string>
+    <string name="app_lock_help_part4">"
+『Aplicaciones Protegidas』 
+1.Abre Ajustes 
+2.Toca Batería 
+3.Toca limpieza de pantalla de bloqueo 
+4.Busca Locked, elige no cerrar"</string>
+    <string name="app_lock_help_part5">"
+『Auto Inicio de Aplicaciones』 
+1.Abre Ajustes 
+2.Toca Aplicaciones 
+3.Busca Locked 
+4.Toca Permisos 
+5.Toca Establecer permisos individuales 
+6.Abre Auto Iniciar aplicación"</string>
+    <string name="app_lock_mechanism">Opciones de bloqueo</string>
+    <string name="app_lock_mechanism_10seconds">Bloquear después de 10 segundos</string>
+    <string name="app_lock_mechanism_1minute">Bloquear después de 1 minuto</string>
+    <string name="app_lock_mechanism_30seconds">Bloquear después de 30 segundos</string>
+    <string name="app_lock_mechanism_always">Bloquea cada vez que inicias una aplicación</string>
+    <string name="app_lock_mechanism_explanation">Después de apagar la pantalla</string>
+    <string name="app_lock_mechanism_screen_off">Después de que la pantalla es bloqueada</string>
+    <string name="app_lock_open_success">Disfraz de bloqueo ha sido habilitado.</string>
+    <string name="app_lock_setting">Bloqueo de Aplicaciones</string>
+    <string name="app_name">Locked</string>
+    <string name="app_name_bold"><b>Locked</b></string>
+    <string name="app_name_xposed">One Vision</string>
+    <string name="app_package_name">Nombre del paquete de aplicación</string>
+    <string name="app_privacy_policy"><b>Política de Privacidad</b></string>
+    <string name="app_restore_path">Carpeta raíz del dispositivo/Locked/Restore</string>
+    <string name="app_unable_uninstall">• No se puede instalar/desinstalar aplicaciones.</string>
+    <string name="app_unable_uninstall_explanation">Puedes haber habilitado la característica \"Defensa de Instalar/Desinstalar\", por favor deshabilita la característica \"Defensa de Instalar/Desinstalar\" y después instala/desinstala.</string>
+    <string name="app_user_agreement"><b>Términos de servicio</b></string>
+    <string name="app_version">v%1$s</string>
+    <string name="applovin_agree_message">Por favor, presione \"Continuar\" si elige comenzar a usar nuestra aplicación.</string>
+    <string name="applovin_alt_privacy_policy_text">Política de Privacidad</string>
+    <string name="applovin_continue_button_text">Continuar</string>
+    <string name="applovin_gdpr_advertising_partners_screen_message">Como se explica en nuestra Políza de Privacidad, con su consentimiento, podemos compartir estos datos con los siguientes socios para permitirles publicar anuncios o contenido personalizados:</string>
+    <string name="applovin_gdpr_advertising_partners_screen_title">Anuncios y contenido personalizados</string>
+    <string name="applovin_gdpr_analytics_partners_screen_message">Como se explica en nuestra Políza de Privacidad, con su consentimiento, podemos compartir estos datos con los siguientes socios para ayudar a medir el rendimiento y mejorar nuestros productos y servicios:</string>
+    <string name="applovin_gdpr_analytics_partners_screen_title">Mediciones de rendimiento y desarrollo de productos</string>
+    <string name="applovin_gdpr_are_you_sure_screen_message">"Permitirnos a nosotros y/o a nuestros socios usar estos datos para anuncios y contenido personalizados y otros propósitos, como se describe en nuestra Políza de Privacidad:
+
+• Le brinda una experiencia, anuncios, y contenido más personalizados
+
+• Ayuda a respaldar mejoras y desarrollos de productos
+
+• Te permite participar en promociones."</string>
+    <string name="applovin_gdpr_are_you_sure_screen_title">¿Estas seguro?</string>
+    <string name="applovin_gdpr_back_button_text">De vuelta</string>
+    <string name="applovin_gdpr_learn_more_screen_bullet_1">¡Ayudando a mantener nuestra aplicación gratis!</string>
+    <string name="applovin_gdpr_learn_more_screen_bullet_2">Dandote una experiencia más personal, incluidos anuncios y contenido personalizados</string>
+    <string name="applovin_gdpr_learn_more_screen_bullet_3">Ayudar a respaldar mejoras y desarrollos de productos</string>
+    <string name="applovin_gdpr_learn_more_screen_bullet_4">Permitirle participar en promociones</string>
+    <string name="applovin_gdpr_learn_more_screen_message_1">¡Gracias por descargar nuestra aplicación! Permitiéndo a nosotros y a nuestros socios, usar estos datos, nos ayuda a crear una experiencia de aplicación única, incluso al:</string>
+    <string name="applovin_gdpr_learn_more_screen_message_2">Siempre puede cambiar sus selecciones más adelante. Si elige no compartir sus datos, aún podrá acceder a la aplicación y seguirá recibiendo anuncios. Sin embargo, esos anuncios pueden ser menos relevantes para sus intereses.</string>
+    <string name="applovin_gdpr_main_screen_analytics_purposes_switch_text">Mediciones de rendimiento y desarrollo de productos.</string>
+    <string name="applovin_gdpr_main_screen_learn_more_button_text">Aprende más</string>
+    <string name="applovin_gdpr_main_screen_message">"Como se explica en nuestra Políza de Privacidad, con su consentimiento, recopilamos cierta información sobre su dispositivo, como la dirección IP y los identificadores de publicidad. Estos datos nos permiten a nosotros y a nuestros socios ofrecer anuncios y contenido personalizados y realizar mejoras.
+
+A continuación, puede optar por permitirnos a nosotros y/o a nuestros socios utilizar estos datos para los siguientes propósitos:"</string>
+    <string name="applovin_gdpr_main_screen_personalized_advertising_purposes_switch_text">Anuncios y contenido personalizados</string>
+    <string name="applovin_gdpr_main_screen_pp_and_tos_switch_text">Tengo más de dieciséis años, acepto los Términos de Uso y reconozco que se aplica la Política de Privacidad.</string>
+    <string name="applovin_gdpr_main_screen_privacy_policy_switch_text">Certifico que soy mayor de dieciséis años y que he leído y entendido la Políza de Privacidad.</string>
+    <string name="applovin_gdpr_main_screen_title">"¡Gracias por descargar 
+%s!"</string>
+    <string name="applovin_gdpr_understand_and_continue_button_text">Entiendo y confirmo</string>
+    <string name="applovin_learn_more_screen_title">¡Ayúdanos a mantener %s gratis y más divertido para ti!</string>
+    <string name="applovin_pp_and_tos_title">Para usar %s debe aceptar nuestros Términos y Condiciones Y afirmar que ha revisado nuestra Políza de Privacidad.</string>
+    <string name="applovin_pp_title">Para usar %s, debe afirmar que ha revisado y aceptado nuestra Políza de Privacidad.</string>
+    <string name="applovin_privacy_policy_text">Políza de Privacidad</string>
+    <string name="applovin_terms_of_service_text">Términos y Condiciones</string>
+    <string name="applovin_terms_of_use_text">Términos de Uso</string>
+    <string name="asc">Asc</string>
+    <string name="audio">Audio</string>
+    <string name="authenticate_fingerprinter_abnormal">¡Reconocimiento de hulla anormal!</string>
+    <string name="authenticate_fingerprinter_disabled">Huella suspendida. Intenta más tarde.</string>
+    <string name="auto">Auto</string>
+    <string name="auto_hide_condition">Condición para Auto-ocultar</string>
+    <string name="auto_hide_condition_extension">Tiempo para ocultar automáticamente después de desocultar</string>
+    <string name="auto_unbind_msg">Considerando que el dispositivo fue olvidado para vincularse antes de restaurar el dispositivo o el teléfono fue dañado o perdido, etc., cada cuenta puede desvincularse 3 veces incondicionalmente. Después de este número de veces, no se proveerá de servicios de desvinculación. Número de desvinculaciones restantes: %1$d</string>
+    <string name="auto_unbind_msg_downgrade">Tu número de desvinculaciones (3 veces) se ha agotado. Por favor desvincula el dispositivo antiguo primero. Si continuas desvinculando, tu cuenta será degradada a una cuenta normal. ¿Estás seguro de desvincular?</string>
+    <string name="back">Atrás</string>
+    <string name="back_directory">Carpeta padre</string>
+    <string name="back_directory_c">..</string>
+    <string name="backup">Respaldar</string>
+    <string name="backup_files_regular">• Realice una copia de seguridad de sus datos cifrados con regularidad para evitar la pérdida de datos causada por la pérdida del teléfono o la eliminación de archivos cifrados por la aplicación de limpieza.</string>
+    <string name="backup_more_than_2gb">El respaldo automático solo soporta archivos encriptados de menos de 2GB. Para archivos mayores a 2GB, por favor respalda manualmente. Para el método de respaldo, por favor ve a Migración de dispositivo.</string>
+    <string name="backup_success">Respaldo exitoso, se recomienda cargar el archivo de respaldo al disco de red para su sincronización.</string>
+    <string name="backuping">"Procesando… 
+
+Esto podría tomar algunos minutos. Por favor no apagues el teléfono o uses otras aplicaciones."</string>
+    <string name="baidu_picture">Imagenes Baidu</string>
+    <string name="bargain_sale_content_text">Mejora a una cuenta premium, en venta…</string>
+    <string name="bargain_sale_msg">¡Los planes De por vida están en venta, el evento terminará pronto!!</string>
+    <string name="bargain_sale_title">Descuento</string>
+    <string name="before_day">"hace %d  día(s)"</string>
+    <string name="before_half_hour">hace media hora</string>
+    <string name="before_hour">"hace %d  hora(s)"</string>
+    <string name="before_month">"hace %d  mes(es)"</string>
+    <string name="before_year">"hace %d  año(s)"</string>
+    <string name="binary_system">Binario</string>
+    <string name="black_hole">BlackHole</string>
+    <string name="black_hole_intruduce">BlackHole puede congelar las aplicaciones que raramente uses, y oculta las aplicaciones que no quieres que otros vean.</string>
+    <string name="bottom">Parte inferior</string>
+    <string name="browser">Navegador</string>
+    <string name="busy_retry_later">Intenta otra vez.</string>
+    <string name="calculator_mode">Modo alculadora</string>
+    <string name="calculator_mode_explanation">Disguise your Vault as a native Calculator. Calculator interface will be used for getting into the vault. The icon and the apps name will be the same as a default Calculator, so it will be difficult to find out that you use a secret safe. Preferred mode for most of users</string>
+    <string name="camera">Cámara</string>
+    <string name="can_not_find_file_path">No se puede obtener la ruta del archivo.</string>
+    <string name="can_not_open">Error, no se pueden abrir los ajustes.</string>
+    <string name="can_not_open_need_manually">No se pueden abrir los ajustes, por favor ábrelos manualmente.</string>
+    <string name="can_not_reset_password_in_future">Si omites no podrás restablecer tu contraseña. Estas seguro de omitir?</string>
+    <string name="can_not_reset_security_question">No puedes restablecer la contraseña porque no has configurado una pregunta de seguridad.</string>
+    <string name="can_not_use_function_msg">Lo sentimos, esta característica no es soportada en dispositivos con Android menor a 6.0.</string>
+    <string name="can_success">Cancelación exitosa.</string>
+    <string name="cancel">CANCELAR</string>
+    <string name="cancel_device_admin">Cancelaar Administrador de dispositivo</string>
+    <string name="cancel_device_admin_msg">Después de tocar \"OK\", el administrador de dispositivo será desactivado. Por favor asegúrate de que todas las aplicaciones están desocultadas antes de cancelar.</string>
+    <string name="cancel_grant_request_sd_msg">Al cancelar conceder permisos a Locked para operar archivos en la tarjeta SD, cuando un archivo es encriptado, el archivo original no será eliminado automáticamente, necesitas eliminar el archivo original manualmente.</string>
+    <string name="capture">Tomar Foto</string>
+    <string name="capture_encrypt_to_vault_success">La imagen ha sido encriptada exitosamente en la bóveda.</string>
+    <string name="change_application_icon">Cambiar el icono de la Calculadora</string>
+    <string name="change_application_icon_explanation">Elija el icono de la Calculadora</string>
+    <string name="change_data_completed_msg">La migración de datos encriptados ha sido completada. Si no se muestra la información, por favor cierra sesión e inicia sesión otra vez.</string>
+    <string name="change_device">Cambio de dispositivo</string>
+    <string name="change_device_msg">"Migra archivos de un dispositivo anterior a uno nuevo. 
+
+Opción 1 (Recomendado): 
+Respaldar: 
+Copia la carpeta .locked_vault en directorio raíz del dispositivo (Es una carpeta oculta, para verla necesitas activar la opción para mostrar archivos ocultos) a tu computadora u otro medio de almacenamiento. 
+Restaurar: 
+1.Si tu nuevo dispositivo tiene instalada Locked, por favor restaura o exporta todos los archivos para evitar perdida. 
+2.Copia la carpeta .locked_vault al directorio raíz de tu nuevo dispositivo. 
+3.Reinicia Locked. 
+El metodo de arriba también aplica para respaldar y restaurar en el mismo dispositivo. 
+
+Opción 2 (solo soporta archivos encriptados menores a 2GB): 
+Respaldar: 
+Usa la función\"Respaldar\" en los ajustes de la aplicación para respaldar y copia el archivo de respaldo en tu computadora u otro medio de almacenamiento. 
+Restaurar: 
+1.Si tu nuevo dispositivo tiene instalada Locked, por favor restaura o exporta todos los archivos para evitar perdida. 
+2.Copia el archivo de respaldo al directorio correspondiente del nuevo dispositivo. 
+3.Usa la función \"Restaurar el respaldo\" en los ajustes de la aplicación para restaurar."</string>
+    <string name="change_encrypted_files_info_msg">"Todos tus datos encriptados serán encriptados en esta cuenta.
+
+Esto podría tomar algunos minutos, especialmente si tienes muchos archivos privados."</string>
+    <string name="change_icon_success">Ícono cambiado exitosamente</string>
+    <string name="change_icon_success_msg">El reemplazo del ícono de la aplicación puede demorar unos minutos dependiendo del lanzador de aplicaciones del teléfono. Si no aparece el ícono nuevo, reiniciar el teléfono hará el trabajo.</string>
+    <string name="change_language">Cambiar idioma</string>
+    <string name="change_language_contact_us">Cambiar idioma</string>
+    <string name="change_mobile">• Cómo mover mis archivos a un nuevo dispositivo.</string>
+    <string name="change_mobile_explanation">"Respaldo： 
+Copia la carpeta .locked_vault en el directorio raíz de tu dispositivo a tu computadora o algún otro medio de almacenamiento. 
+
+Restaura： 
+1.Si tu nuevo dispositivo tiene Locked instalado, por favor restaura o exporta todos los archivos para evitar pérdida. 
+2.Copia la carpeta .locked_vault respaldada al directorio raíz de tu nuevo dispositivo. 
+3.Inicia Locked."</string>
+    <string name="change_name">Cambiar nombre de usuario</string>
+    <string name="change_password_encrypted_files_info_msg">"¿Quieres cambiar la contraseña y re-encriptar todos tus datos?
+
+Esto podría tomar algunos minutos, especialmente si tienes muchos archivos privados en tu teléfono."</string>
+    <string name="change_restart_apply">Los cambios tomarán efecto después de reiniciar la aplicación.</string>
+    <string name="changing_password_encrypted_files_info_msg">"Re-encriptando todos tus datos.
+
+Esto podría tomar algunos minutos. Por favor no apagues el teléfono o uses otras aplicaciones."</string>
+    <string name="cheap_percent_20">Ahorra 20%!</string>
+    <string name="cheap_percent_40">Ahorra 40%!</string>
+    <string name="cheap_percent_99">Ahorra 99%!</string>
+    <string name="check_again">Revisar otra vez</string>
+    <string name="check_google_store_is_open">Por favor revisa tu conexión de red para asegurarte de que Google Play Store esté instalada y abierta.</string>
+    <string name="checked_unhandled_order">Encontramos que tienes una orden no procesada, por favor ve a la interfaz de pago, toca \"¿Ya lo compraste?\".</string>
+    <string name="checking">Revisando, por favor espera…</string>
+    <string name="choose_an_icon">Elige un icono</string>
+    <string name="choose_an_icon_msg">Por favor, elija un icono para su bóveda para disfrazarlo como una calculadora</string>
+    <string name="choose_mode">Elija el modo</string>
+    <string name="chooser_browser">Selecciona el Navegador</string>
+    <string name="chosen_mode_notice_msg">Tenga en cuenta que el nombre de la aplicación Locked se cambiará a Calculadora. El ícono de Locked será cambiado en unos segundos. Si el ícono no cambia, podrías necesitar reiniciar el dispositivo.</string>
+    <string name="chosen_mode_title">Has seleccionado el modo de funcionamiento. Posteriormente podrás cambiarlo a través del menú de configuración</string>
+    <string name="clear_cache">Limpiar cache</string>
+    <string name="clear_cache_msg">¿Está seguro de borrar la memoria caché del navegador?</string>
+    <string name="clear_cash">Borrar caché</string>
+    <string name="clear_memory">Limpiar Memoria</string>
+    <string name="clear_up">Eliminar</string>
+    <string name="clear_up_intruder">Borrar Intrusos</string>
+    <string name="clear_up_intruder_msg">¿Estás seguro de limpiar todos los intrusos?</string>
+    <string name="click_header_login">Click Avatar Login</string>
+    <string name="click_home">Al tocar el botón inicio</string>
+    <string name="click_represent_agree">Al tocar el botón \"CREAR BÓVEDA\", aceptas los</string>
+    <string name="click_retry_refresh">Tócame para recargar</string>
+    <string name="close">Cerrar</string>
+    <string name="close_fake_icon">Deshabilitar Disfraz de Ícono</string>
+    <string name="close_fake_icon_msg">Disfraz de Icono deshabilitado exitosamente. El ícono de Locked será cambiado en unos segundos. Si el ícono no cambia, podrías necesitar reiniciar el dispositivo.</string>
+    <string name="close_hide_app_icon">Desocultar icono de aplicación</string>
+    <string name="close_hide_app_icon_explanation">Icono de aplicación desocultado exitosamente. El icono de Locked aparecerá en la pantalla de inicio en unos pocos segundos. Si el ícono no aparece, podrías necesitar reiniciar el dispositivo.</string>
+    <string name="close_mock_space_gesture_password">Deshabilitar Patrón Falso</string>
+    <string name="close_mock_space_number_password">Deshabilitar Pin Falso</string>
+    <string name="cold">Refrigeración</string>
+    <string name="color_theme_msg">Escoge un nuevo tema, disfruta la completamente nueva experiencia.</string>
+    <string name="colored_navigation_bar">Barra de navegación colorida</string>
+    <string name="colored_navigation_bar_explanation">La barra de navegación del sistema es coloreada con el tema</string>
+    <string name="colorful_theme">Tema colorido</string>
+    <string name="colors">Color</string>
+    <string name="common_google_play_services_enable_button">Habilitar</string>
+    <string name="common_google_play_services_enable_text">%1$s no funcionará hasta que no habilites Servicios de Google Play.</string>
+    <string name="common_google_play_services_enable_title">Habilita Servicios de Google Play</string>
+    <string name="common_google_play_services_install_button">Instalar</string>
+    <string name="common_google_play_services_install_text">%1$s no se ejecutará si los Servicios de Google Play no están instalados en tu dispositivo.</string>
+    <string name="common_google_play_services_install_title">Descargar Servicios de Google Play</string>
+    <string name="common_google_play_services_notification_channel_name">Disponibilidad Servicios de Google Play</string>
+    <string name="common_google_play_services_notification_ticker">Error de Servicios de Google Play</string>
+    <string name="common_google_play_services_unknown_issue">La aplicación %1$s tiene problemas con los Servicios de Google Play. Vuelve a intentarlo.</string>
+    <string name="common_google_play_services_unsupported_text">No es posible ejecutar la aplicación %1$s sin los Servicios de Google Play, que no son compatibles con tu dispositivo.</string>
+    <string name="common_google_play_services_update_button">Actualizar</string>
+    <string name="common_google_play_services_update_text">%1$s no funcionará hasta que no actualices Servicios de Google Play.</string>
+    <string name="common_google_play_services_update_title">Actualiza Servicios de Google Play</string>
+    <string name="common_google_play_services_updating_text">%1$s no se ejecutará hasta que finalice la actualización en curso de Servicios de Google Play.</string>
+    <string name="common_google_play_services_wear_update_text">Se necesita una nueva versión de Servicios de Google Play. Se actualizará en breve.</string>
+    <string name="common_open_on_phone">Abrir en teléfono</string>
+    <string name="common_setting">General</string>
+    <string name="common_signin_button_text">Iniciar sesión</string>
+    <string name="common_signin_button_text_long">Iniciar sesión con Google</string>
+    <string name="confirm_admin_administrator">Por favor confirma si se ha configurado el administrador de dispositivo.</string>
+    <string name="confirm_new_password">Confirma la nueva contraseña</string>
+    <string name="confirm_new_password_differ">La contraseña de confirmación no coincide</string>
+    <string name="confirm_old_pattern">Confirma el patrón guardado</string>
+    <string name="confirm_password">Confirma contraseña</string>
+    <string name="confirm_password_msg">"Ingresa tu contraseña otra vez y presiona el botón '=' para confirmar y entrar a Locked."</string>
+    <string name="confirm_your_password">Confirma tu contraseña</string>
+    <string name="confirm_your_pattern">Dibuja tu patrón otra vez para confirmar</string>
+    <string name="confirming_root">Autorización ROOT siendo confirmada…</string>
+    <string name="connect_at_least_4_points">Conecata al menos 4 puntos</string>
+    <string name="constant">CONSTANTES</string>
+    <string name="contact_us">Contáctanos</string>
+    <string name="continue_to">Continuar</string>
+    <string name="continue_to_pay">Recargar</string>
+    <string name="conversion_system">PConverter</string>
+    <string name="copy_adb_cmd">Copiar comando ADB</string>
+    <string name="copy_alipay_account">Copiar Aplipay de Locked</string>
+    <string name="copy_alipay_success_msg">Copia exitosa, por favor abre Alipay para operar~</string>
+    <string name="copy_success">Copia exitosa.</string>
+    <string name="copy_toast_msg">Enlace copiado en el portapapeles</string>
+    <string name="create">CREAR</string>
+    <string name="create_folder_limit">Archivos encriptados ilimitados</string>
+    <string name="create_folder_limit_explanation">No hay límite en el número de archivos que puedes tener a la vez</string>
+    <string name="create_new_folder">Nueva carpeta</string>
+    <string name="create_time">Hora de creación：</string>
+    <string name="create_time2">Creado：%1$s</string>
+    <string name="create_update_time">"Ultima modificación: %1$s
+Creado: %2$s"</string>
+    <string name="create_vault">CREAR BÓVEDA</string>
+    <string name="current_encrypt_mode_explanation">Encriptar: Encripta todos los bits de un archivo y es adecuado para archivos pequeños y de alta seguridad. Ocultar: Manipula solo nombres de archivo y es adecuado para archivos grandes de baja seguridad.</string>
+    <string name="current_open_number">El numero para iniciar actual es %1$s, toca aquí para cambiar.</string>
+    <string name="custom_app_hide_wallpaper">Fondo de pantalla personalizado (Premium)</string>
+    <string name="custom_color">Color personalizado</string>
+    <string name="custom_define">Personalizado</string>
+    <string name="custom_picture">Imagen Personalizada (Premium)</string>
+    <string name="custom_picture_out_of_memory">Afectado por el tamaño de la imagen, podría ocurrir desbordamiento de memoria fácilmente en modelos de gama baja o cuando no hay suficiente memoria en el dispositivo, causando que la aplicación se cierre.</string>
+    <string name="custom_question">Pregunta personalizada</string>
+    <string name="custom_wallpaper">Fondo de pantalla personalizado</string>
+    <string name="custom_wallpaper_explanation">Establece cualquier imagen como fondo de pantalla de la pantalla de bloqueo o de la pantalla de bloqueo de aplicaciones</string>
+    <string name="custom_wallpaper_explanation2">Establece cualquier imagen como fondo de pantalla de la pantalla de bloqueo</string>
+    <string name="dark_color">Color oscuro</string>
+    <string name="dark_theme">Tema oscuro</string>
+    <string name="day">días</string>
+    <string name="day_hour">%1$d días %2$d horas</string>
+    <string name="days_180">180 Días</string>
+    <string name="days_30">30 Días</string>
+    <string name="days_360">Un año</string>
+    <string name="days_90">90 Días</string>
+    <string name="days_lifelong">De por vida</string>
+    <string name="days_lifelong_plus">De por vida PLUS</string>
+    <string name="days_lifelong_update_plus">Mejora a De por vida PLUS</string>
+    <string name="decimal_system">Decimal</string>
+    <string name="decrypt_file">Densencriptar archivos</string>
+    <string name="decrypt_file_success">%1$d archivos restaurados exitosamente.</string>
+    <string name="decrypt_one_file_success">Un archivo fue restaurado exitosamente.</string>
+    <string name="decrypt_restore">Ocultar</string>
+    <string name="decrypt_restore_file_failed">¡La restauración del archivo falló! El directorio donde se encuentra el archivo origen puede ser de sólo lectura.</string>
+    <string name="decrypting">Desencriptando…</string>
+    <string name="default_fragment">Sección Predeterminada</string>
+    <string name="default_fragment_explanation">La sección predeterminada que se muestra al iniciar</string>
+    <string name="default_wallpaper">Fondo de pantalla predeterminado</string>
+    <string name="degrade_to_free_account">Degradar</string>
+    <string name="degrade_to_free_account_success">Has sido degradado a una cuenta gratuita, ¡todas las características premium se han reiniciado!</string>
+    <string name="delete">Eliminar</string>
+    <string name="delete_bookmark">Eliminar favorito</string>
+    <string name="delete_bookmark_msg">¿Estás seguro de eliminar este favorito?</string>
+    <string name="delete_file">Borrar archivo</string>
+    <string name="delete_file_time_day">%1$d días</string>
+    <string name="delete_file_time_hour">%1$d horas</string>
+    <string name="delete_file_time_minute">%1$d minutos</string>
+    <string name="delete_file_time_one_day">un día</string>
+    <string name="delete_file_time_one_hour">una hora</string>
+    <string name="delete_file_time_one_minute">un minuto</string>
+    <string name="delete_intruder">Eliminar Intruso</string>
+    <string name="delete_intruder_msg">¿Estás seguro de eliminar el intruso?</string>
+    <string name="delete_multi_file_success">%1$d archivos fueron eliminados exitósamente.</string>
+    <string name="delete_note">Eliminar Nota</string>
+    <string name="delete_note_msg">¿Estás seguro de eliminar las notas seleccionadas?</string>
+    <string name="delete_one_file_success">Un archivo fue eliminado exitosamente.</string>
+    <string name="delete_origin_file_failed">Fallo al eliminar el archivo origen \"%1$s\", el archivo puede ser de solo lectura.</string>
+    <string name="desc">Desc</string>
+    <string name="detail">Detalle</string>
+    <string name="detection_untreated_order">Encontramos que tienes una orden no procesada, por favor toca \"¿Ya lo compraste?\"</string>
+    <string name="device_available_storage_not_enough">¡No hay suficiente espacio de almacenamiento!</string>
+    <string name="device_no_crop_picture">Tu dispositivo no provee de recorte.</string>
+    <string name="dial_need_unlock">Requerir desbloquear después de marcar</string>
+    <string name="dial_need_unlock_explanation">Necesitas desbloquear otra vez después de iniciar Locked desde el marcador</string>
+    <string name="dial_open_fail">• Qué puedo hacer si fallo al iniciar desde el marcador.</string>
+    <string name="dial_open_request_usage_access_detail">Para asegurar de que iniciar Locked desde el marcador es más estable, Locked necesita acceder a Accesibilidad, por favor toca OK para configurar.</string>
+    <string name="disable_intruder_shoot">Deshabilitar Selfie de Intruso</string>
+    <string name="divide_by_0">No se puede dividir entre 0</string>
+    <string name="do_not_clear_file_use_clear_app">• No elimines ningún archivo en Locked cuando uses herramientas de limpieza.</string>
+    <string name="do_not_delete_warning">_Archivos en esta carpeta son muy importantes ¡por favor no elimines!</string>
+    <string name="do_you_like_this_app">¿Te gusta esta app?</string>
+    <string name="document">Documento</string>
+    <string name="donate">Donar</string>
+    <string name="donate_detail">Si lo deaseas, puedes comprar una taza de café para los desarrolladores~</string>
+    <string name="done">Hecho</string>
+    <string name="double_click_home">Doble toque en el botón inicio</string>
+    <string name="double_click_open_app">Mantén pulsado el título para abrir Locked.</string>
+    <string name="download">Descarga</string>
+    <string name="download_to_phone">Descargar al dispositivo</string>
+    <string name="draggable">Cuadrícula</string>
+    <string name="draw_mock_space_pattern">Dibuja el Patrón Falso</string>
+    <string name="draw_pattern">Dibuja tu patrón</string>
+    <string name="draw_pattern_unlock_app">Dibuja tu patrón para desbloquear \"%1$s\"</string>
+    <string name="draw_your_pattern">Dibuja tu patrón para desbloquear</string>
+    <string name="edit">Editar</string>
+    <string name="email">correo electrónico</string>
+    <string name="email_already_exist">El correo electrónico se ha registrado</string>
+    <string name="email_illegal">Correo electrónico inválido</string>
+    <string name="email_retrieve">Por correo electrónico</string>
+    <string name="email_use">El correo electrónico es usado para restaurar la contraseña si la olvidaste.</string>
+    <string name="empty_bin">Eliminar</string>
+    <string name="enable_now">Habilitar ahora</string>
+    <string name="encrpt_files_prompt">Toca el botón para encriptar tus fotos, videos y archivos</string>
+    <string name="encrypt">Encriptar</string>
+    <string name="encrypt_decrypt_time_slow">• Encriptación/Desencriptación tarda demasiado.</string>
+    <string name="encrypt_decrypt_time_slow_explanation">Para proteger tu privacidad, usamos el algoritmo AES para encriptar/desencriptar los archivos. El tiempo de encriptación/desencriptación variará dependiendo del tamaño del archivo y del poder de procesamiento del dispositivo. Si el tiempo de encriptación/desencriptación es largo, por favor se paciente.</string>
+    <string name="encrypt_download_picture">Encriptar Imagen de Red</string>
+    <string name="encrypt_download_picture_explanation">Las imágenes del navegador pueden ser encriptadas directamente</string>
+    <string name="encrypt_file">Encriptar archivos</string>
+    <string name="encrypt_file_failed">No se encuentra el archivo encriptado.</string>
+    <string name="encrypt_file_no_exist">No se encontraron archivos encriptados.</string>
+    <string name="encrypt_file_storage_path">• La ubicación de los archivos encriptados.</string>
+    <string name="encrypt_file_storage_path_explanation">La ruta de almacenamiento de los archivos encriptados está localizada en la carpeta .locked_vault del directorio raíz de tu dispositivo (es una carpeta oculta, debe abrir el interruptor Mostrar archivo oculto para ver), no elimines ningún archivo dentro de esa carpeta.</string>
+    <string name="encrypt_file_success">%1$d archivos fueron encriptados exitosamente.</string>
+    <string name="encrypt_folder">Encriptar Carpeta</string>
+    <string name="encrypt_folder_explanation">La carpeta puede ser encriptada directamente</string>
+    <string name="encrypt_mode">Modo de encriptación</string>
+    <string name="encrypt_mode_detail">Modo de encriptación：</string>
+    <string name="encrypt_one_file_success">Un archivo fue encriptado exitosamente.</string>
+    <string name="encrypt_picture_folder">Encriptar carpeta</string>
+    <string name="encrypt_picture_folder_msg">Las imágenes en esta carpeta serán encriptadas. ¿Estás seguro de encriptar estas imágenes?</string>
+    <string name="encrypt_sd_files">Encriptar archivos en la tarjeta SD</string>
+    <string name="encrypt_sd_files_msg">Por favor selecciona el directorio raíz de la tarjeta SD para permitir a Locked operar archivos en la tarjeta SD.</string>
+    <string name="encrypt_to_vault">Encriptar en la bóveda</string>
+    <string name="encrypting">Encriptando…</string>
+    <string name="encryption_method">Método de cifrado</string>
+    <string name="enquiry_every_time">Siempre preguntar</string>
+    <string name="enter_4digit_password">Por favor ingresa una contraseña de 4–8 dígitos.</string>
+    <string name="enter_edit_mode_prompt">Mantener presionado para entrar al modo edición</string>
+    <string name="enter_question">Por favor ingresa tu pregunta</string>
+    <string name="enter_select_file_mode_prompt">Mantén presionado o toca el icono para seleccionar el archivo</string>
+    <string name="error">Error!</string>
+    <string name="error_click_already_pay">Error, por favor toca \"¿Ya lo compraste?\" mas tarde.</string>
+    <string name="error_msg">Error: %1$s</string>
+    <string name="error_password">PIN:%1$s</string>
+    <string name="error_password_input_time">Registros de contraseña incorrecta</string>
+    <string name="error_pattern">Patrón incorrecto</string>
+    <string name="error_retry_later">Error, por favor intenta mas tarde.</string>
+    <string name="error_title">Error</string>
+    <string name="exit">Salir</string>
+    <string name="exit_app">¿Estás seguro de salir de la aplicación?</string>
+    <string name="exit_app_delete">Eliminar el archivo desencriptado temporal después de salir de la aplicación</string>
+    <string name="exit_ask">Confirmacion para salir de la aplicación</string>
+    <string name="exit_ask_explanation">Confirma presionando el botón Atrás para salir de la aplicación</string>
+    <string name="exit_browser_msg">¿Estás seguro de salir del navegador?</string>
+    <string name="exiting">Saliendo …</string>
+    <string name="export">Exportar</string>
+    <string name="export_file">Exportar Archivos</string>
+    <string name="export_file_before_change_mobile">• Recuerda respaldar tus archivos antes de hacer un restablecimiento de fábrica o cambiar a un nuevo dispositivo.</string>
+    <string name="export_file_failed">Fallo al exportar.</string>
+    <string name="export_file_success">%1$d archivos fueron desencriptados y exportados a la ruta Locked/Export en el directorio raíz del dispositivo.</string>
+    <string name="export_one_file_success">Un archivo fue desencriptado y exportado a la ruta Locked/Export en el directorio raíz del dispositivo.</string>
+    <string name="fade">Desvanecer</string>
+    <string name="fake_calculator">Calculadora</string>
+    <string name="fake_calculator_icon_explanation">Disfrazar \"Locked\" como \"Calculator\"</string>
+    <string name="fake_icon">Icon Disguise</string>
+    <string name="fake_icon_explanation">Disfrazar \"Locked\" como \"Converter\"</string>
+    <string name="fake_icon_premium">Disfraz de icono (Premium)</string>
+    <string name="fake_icon_premium_explanation">Disfrazar \"Locked\" como \"BlackHole\"</string>
+    <string name="fake_icon_setting">Disfrazar icono</string>
+    <string name="fake_lock_unlock">Bloquear el bloqueo disfrazado</string>
+    <string name="fake_lock_unlock_explanation">Necesitas desbloquear de nuevo después de desbloquear el bloqueo disfrazado</string>
+    <string name="fake_vault">Bóveda falsa</string>
+    <string name="fallback_menu_item_copy_link">Copiar enlace</string>
+    <string name="fallback_menu_item_open_in_browser">Abrir en el navegador</string>
+    <string name="fallback_menu_item_share_link">Compartir enlace</string>
+    <string name="faq">PYR</string>
+    <string name="faq_dial_open_fail_explanation">"Opción 1.Visita file:///sdcard/.locked_vault/locked_vault.html en el navegador.
+Opción 2.Ve a:Ajustes -> Aplicaciones -> Locked -> Almacenamiento -> Administrar almacenamiento."</string>
+    <string name="feedback_msg">Si tienes alguna idea por favor dinos</string>
+    <string name="file">Archivo</string>
+    <string name="file_count">%1$d</string>
+    <string name="file_count_number">%1$d artículos</string>
+    <string name="file_detail">Detalle del archivo</string>
+    <string name="file_export">Exportar archivos</string>
+    <string name="file_name">Nombre：</string>
+    <string name="file_name2">Nombre del archivo</string>
+    <string name="file_name_empty">El nombre del archivo es obligatorio</string>
+    <string name="file_name_exist">El nombre del archivo ya existe</string>
+    <string name="file_no_exist_confirm">No se encuentra el archivo (%1$s).</string>
+    <string name="file_path">Ruta del archivo：</string>
+    <string name="file_prevent_lose">Notas Anti-pérdida de archivos</string>
+    <string name="file_prevent_lose_way">• Cómo asegurar que mis archivos nunca se pierdan.</string>
+    <string name="file_prevent_lose_way_explanation">Por favor ver la página de ajustes de Locked settings \"Notas Anti Pérdida de Archivos\"</string>
+    <string name="file_restore">Restaurar archivos</string>
+    <string name="file_saved_to">Archivo guardado en: %1$s</string>
+    <string name="file_size">Tamaño del archivo：</string>
+    <string name="find_intruder">Intruso encontrado</string>
+    <string name="find_intruder_msg">Esta persona trató de desbloquear tu Locked.</string>
+    <string name="find_lost_app">Buscar Aplicación</string>
+    <string name="find_lost_app_failed">Fallo al recuperar, por favor confirma que el nombre de paquete de la aplicaión es correcto o que la aplicación no esta oculta.</string>
+    <string name="find_lost_app_failed_list">Fallo al recuperar, por favor asegúrate de haber configurado exitosamente el modo Dueño del dispositivo o que tu dispositivo esta rooteado y ve al gestor de permisos root para autorizar, o que la aplicación no este oculta.</string>
+    <string name="find_lost_app_success">Recuperación exitosa, la aplicación ha sido desocultada, ve a la pantalla de inicio del dispositivo o la lista de aplicaciones para confirmar.</string>
+    <string name="find_lost_app_success_count">Recuperación exitosa, %1$d aplicación(es) han sido desocultadas, ve a la pantalla de inicio del dispositivo o la lista de aplicaciones para confirmar.</string>
+    <string name="find_lost_file">Recuperar Archivos Perdidos</string>
+    <string name="find_lost_file_auto">Recuperación Automática</string>
+    <string name="find_lost_file_auto_msg">"Use esta opción si el archivo cifrado está cifrado con v1.2 o posterior. 
+La ruta de recuperación es: carpeta Locked/LostFileRestore en el directorio raíz del dispositivo."</string>
+    <string name="find_lost_file_manual">Recuperación manual</string>
+    <string name="find_lost_file_method_msg">Poner los archivos perdidos en la carpeta LostFile en el directorio raíz del dispositivo. ¿Estás listo?</string>
+    <string name="find_lost_file_notice_msg">"Los archivos encriptados serán desencriptados. 
+
+※ Si el modo de encriptación de archivo es oculto, no podrás usar este método para recuperación. Necesitas modificar la extensión del archivo encriptado. Por ejemplo, cambia la extensión de imagen a algo como .jpg, y cambia la extensión de video a un formato como .mp4. La ruta de almacenamiento para los archivos encriptados está localizada en la carpeta .locked_vault en el directorio raíz del dispositivo (Es una carpeta oculta, necesitas activar la opción para mostrar archivos ocultos para poder visualizarla, por favor ten en cuenta que esta no es una carpeta Locked)."</string>
+    <string name="find_way">Modo de búsqueda</string>
+    <string name="finger_identification_failed">No fue posible reconocer la huella, tienes %1$d intentos más.</string>
+    <string name="finger_identification_failed_one">No fue posible reconocer la huella, tienes un intento más.</string>
+    <string name="fingerprint_lock">Desbloqueo por huella (Premium)</string>
+    <string name="fingerprint_lock_explanation">Desbloquea la aplicación con la huella registrada</string>
+    <string name="fingerprint_show">Mostrar bloqueo por huella</string>
+    <string name="fingerprint_show_explanation">La interfaz de desbloqueo muestra la imagen de la huella</string>
+    <string name="fingerprint_unlock">Desbloqueo por huella</string>
+    <string name="fingerprint_unlock_explanation">Desbloquea la aplicación con la huella registrada</string>
+    <string name="fingerprinter_hardware_not_supported_android6">Temporalmente no se soporta reconocimiento de huellas de Android 6.0 o posterior.</string>
+    <string name="five_minute">5 minutos</string>
+    <string name="five_time">5 Veces</string>
+    <string name="folder_already_exist">El nombre de la carpeta ya existe</string>
+    <string name="folder_file_detail">%1$s Fotos • %2$s Videos • %3$s Archivos</string>
+    <string name="folder_file_detail_default">0 Fotos • 0 Videos • 0 Archivos</string>
+    <string name="folder_name">Nombre de la carpeta</string>
+    <string name="folder_name_with_file_count">%1$s (%2$d)</string>
+    <string name="follow_theme">De acuerdo al tema</string>
+    <string name="font">Fuente</string>
+    <string name="forget_password">Olvidé la contraseña</string>
+    <string name="forget_password_has_link">¿Olvidaste la contraseña?</string>
+    <string name="found_db_was_deleted">El archivo de base de datos que almacena la información del archivo cifrado puede haber sido eliminado por la aplicación de limpieza, lo que resulta en la incapacidad de mostrar los archivos cifrados. Intente recuperar los archivos cifrados utilizando la función \"Recuperar archivos perdidos\".</string>
+    <string name="found_new_version">Una nueva versión de Locked %1$s está disponible.</string>
+    <string name="found_old_encrypted_files_msg">Descubrió que tiene archivos cifrados con una versión anterior a la V1.2, use la opción \"Recuperación manual\".</string>
+    <string name="found_order">Se encontró una orden sin terminar：%1$s</string>
+    <string name="free_account">Gratuita</string>
+    <string name="free_account_create_folder_count_msg">La cuenta gratuita puede tener solo 3 carpetas encriptadas a la vez, mejora a una cuenta premium para crear carpetas encriptadas ilimitadas y usar otras características premium.</string>
+    <string name="free_account_encrypt_file_count_msg">La cuenta gratuita puede ocultar hasta 100 archivos a la vez, mejora a una cuenta premium para ocultar archivos ilimitados y usar otras características premium.</string>
+    <string name="free_account_hide_app_count_msg">La cuenta gratuita solo puede ocultar hasta 10 aplicaciones a la vez, mejora a una cuenta premium para ocultar aplicaciones ilimitadas y usar otras caracteristicas premium.</string>
+    <string name="free_get_30days_account">Haz sido bonificado con una cuenta de 30 días de validez gratis.</string>
+    <string name="free_get_lifetime_account">Ganador Ganador, ¡Obtuviste una cuenta de por vida gratis!</string>
+    <string name="free_trial">PRUEBA GRATIS</string>
+    <string name="free_trial_msg">Obtén una cuenta premium de 3 días de manera gratuita, ¡Disfruta características premium!</string>
+    <string name="free_update_account">Obtén Premium de manera gratuita</string>
+    <string name="free_update_account_msg">Obtén una cuenta premium por 3 días de manera gratuita, ¡Disfruta las características Premium!</string>
+    <string name="free_update_advanced_account">HAZTE PREMIUM GRATIS</string>
+    <string name="free_update_success">Has mejorado a una cuenta premium de manera gratuita (válido por 3 días).</string>
+    <string name="free_version">Versión gratuita</string>
+    <string name="freeze">Congelar</string>
+    <string name="friend_share">Compartir</string>
+    <string name="from_browser">Desde el navegador</string>
+    <string name="from_camera">Desde la cámara</string>
+    <string name="function">FUNCIONES</string>
+    <string name="function_background_color">Color de fondo del área funcional</string>
+    <string name="function_color">Color Adicional</string>
+    <string name="function_color_explanation">Establece el color de las funciones de la Calculadora</string>
+    <string name="function_text_color">Color del texto del área funcional</string>
+    <string name="gesture_password_and_mock_space_password_same">El Patrón de desbloqueo es igual al Patrón Falso</string>
+    <string name="gesture_password_has_link"><u>PATRÓN</u></string>
+    <string name="get_order_success_waiting">¡Orden obtenida exitosamente! Por favor espera para pasar a la pantalla de pago~</string>
+    <string name="getting_order">Obteniendo orden…</string>
+    <string name="gift">Oferta de tiempo limitado</string>
+    <string name="gift_tip">"★Si eliges el plan De por vida, pago mediante \"Transferencia\", puedes enviar la captura de pantalla de tu calificación de cinco estrellas cuando transfieras, por un descuento de CN¥5. 
+
+•Si ya tienes una cuenta De por vida de BlackHole, puedes enviar tu correo electrónico de la cuenta De por vida de BlackHole cuando transfieras, por un descuento de CN¥5."</string>
+    <string name="give_five_star">ENVIAR AMOR</string>
+    <string name="give_reputation">Califícanos</string>
+    <string name="give_reputation_msg">Locked necesita crecer, ¡cada uno de tus alientos es muy importante! ¡Muchas gracias!</string>
+    <string name="go">OK</string>
+    <string name="go_record_finger_failed_msg">Fallo al saltar a las opciones de huella, por favor abre los ajustes de huella dactilar para registrar.</string>
+    <string name="go_to_setting">Ir a ajustes</string>
+    <string name="google_play">Google Play</string>
+    <string name="grade">Ámanos</string>
+    <string name="grant">Conceder</string>
+    <string name="grant_failed">Acceso permitido.</string>
+    <string name="grant_failed_msg">El directorio raíz de la tarjeta SD no fue seleccionado, por favor intente nuevamente.</string>
+    <string name="grant_permission_on_settings">Otorgue los permisos en la administración de aplicaciones.</string>
+    <string name="grant_phone_permission">Necesitamos obtener información del dispositivo, Por favor otorga permisos de teléfono.</string>
+    <string name="grid">Cuadrícula</string>
+    <string name="has_no_front_camera">Esta característica requiere una cámara frontal.</string>
+    <string name="help">Ayuda</string>
+    <string name="help_translate_explanation">Ayúdanos a traducir</string>
+    <string name="hide">Ocultar</string>
+    <string name="hide_Icon_last_set_msg">En algunos casos especiales, iniciar desde el marcador podría no funcionar. Por favor intenta otro método como manera de respaldo de iniciar Locked.</string>
+    <string name="hide_app">Ocultar Aplicación</string>
+    <string name="hide_app_failed">Ocultar Aplicación falló, por favor asegúrate de haber configurado exitosamente el modo Dueño del dispositivo o que tu dispositivo esta rooteado y ve al gestor de permisos root para autorizar.</string>
+    <string name="hide_app_icon">Ocultar icono de aplicación</string>
+    <string name="hide_app_icon_before_needs_prompt">Por favor intenta los métodos siguientes primero.</string>
+    <string name="hide_app_icon_msg">Al usar la característica \"Esconder Icono de Aplicación\", necesitas asegurar que la aplicación no detenida forzosamente. En algunos casos especiales iniciar desde el marcador puede no funcionar, ¿Continuar usándolo?</string>
+    <string name="hide_app_icon_premium">Ocultar icono de aplicación (Premium)</string>
+    <string name="hide_app_success">%1$d aplicaciones han sido ocultadas exitosamente.</string>
+    <string name="hide_app_unlimited">Ocultar aplicaciones ilimitadas</string>
+    <string name="hide_app_unlimited_explanation">No hay restricciones en el número de aplicaciones ocultas a la vez</string>
+    <string name="hide_apps_fake_success">%1$d aplicación(es) han sido limpiadas exitosamente.</string>
+    <string name="hide_apps_success">%1$d aplicación(es) han sido ocultadas exitosamente.</string>
+    <string name="hide_icon_closed">\"Disfraz de Icono\" Está Deshabilitado</string>
+    <string name="hide_icon_closed_msg">\"Disfraz de Icono\" será deshabilitado después de habilitar \"Ocultar Icono de Aplicación\".</string>
+    <string name="hide_mode">Modo de ocultado (Root)</string>
+    <string name="hide_mode_explanation">Refrigeración: Deshabilita la aplicación. Congelar: Casi como si la aplicación estuviera desinstalada, pero conservando los datos</string>
+    <string name="hide_one_app_success">Una aplicación ha sido ocultada exitosamente.</string>
+    <string name="hide_system_app_notice">Ocultar aplicaciones de sistema puede causar fallos en el dispositivo. Hazlo bajo tu propio riesgo.</string>
+    <string name="hiding_app">Ocultando…</string>
+    <string name="hour_minute">%1$d horas %2$d minutos</string>
+    <string name="how_open_security_question_msg">"En caso de que olvides tu contraseña, simplemente ingresa el número '11223344' en la Calculadora y presiona el botón '=', luego recupera tu contraseña ingresando la respuesta a tu pregunta de seguridad."</string>
+    <string name="how_to_use">Como Usar</string>
+    <string name="how_to_use_private_camera_msg">"1.Toma una foto o video. 
+2.Asegurate de tocar el botón Atrás para encriptar en la bóveda después de capturar."</string>
+    <string name="icon_change">Icono de cambio</string>
+    <string name="ignore_color">:ignorar color de estética</string>
+    <string name="image_size">Tamaño de la imágen：</string>
+    <string name="import_tips">Tips Importantes</string>
+    <string name="important_tips">Tips Importantes</string>
+    <string name="incorrect_fingerprint_go_home">Pantalla de inicio con huella incorrecta</string>
+    <string name="incorrect_fingerprint_go_home_explanation">Ir a la pantalla de inicio cuando el reconocimiento de huella falla en la calculadora</string>
+    <string name="info">Información</string>
+    <string name="info_msg">"1. Si accidentalmente desinstalas Locked, necesitas reinstalar Locked, si no has registrado una cuenta, ingresa la misma contraseña de desbloqueo para continuar viendo los datos previamente encriptados. 
+
+2.La ruta de almacenamiento para los archivos encriptados está localizada en la carpeta .locked_vault del directorio raíz de tu dispositivo (Es una carpeta oculta, para verla necesitas activar la opción para mostrar archivos ocultos), no elimines ningún archivo de esa carpeta. 
+
+3.Recuerda respaldar tus archivos antes de restablecer los ajustes de fábrica o cambiar a un nuevo dispositivo. 
+
+4.No elimines ningún archivo en Locked al usar herramientas de limpieza."</string>
+    <string name="info_msg_vault">"1.En caso de que olvides tu contraseña puedes recuperarla ingresando '11223344' en la Calculadora y presionando el botón '=', luego recupera tu contraseña ingresando la respuesta a tu pregunta de seguridad. 
+
+2.Si accidentalmente desinstalas Locked, necesitas reinstalar Locked, si no has registrado una cuenta, ingresa la misma contraseña de desbloqueo para continuar viendo los datos previamente encriptados. 
+
+3.La ruta de almacenamiento para los archivos encriptados está localizada en la carpeta .locked_vault del directorio raíz de tu dispositivo (Es una carpeta oculta, para verla necesitas activar la opción para mostrar archivos ocultos), no elimines ningún archivo de esa carpeta. 
+
+4.Recuerda respaldar tus archivos antes de restablecer los ajustes de fábrica o cambiar a un nuevo dispositivo. 
+
+5.No elimines ningún archivo en Locked al usar herramientas de limpieza."</string>
+    <string name="inner_storage">Almacenamiento interno</string>
+    <string name="input_activate_code">Código de activación</string>
+    <string name="input_app_package_name">Nombre del paquete es obligatorio</string>
+    <string name="input_email">El correo electrónico es obligatorio</string>
+    <string name="input_folder_name">El nombre de la carpeta es obligatorio</string>
+    <string name="input_name">El nombre de usuario es obligatorio</string>
+    <string name="input_new_password_please">La contraseña es obligatoria</string>
+    <string name="input_number4_8">Por favor ingresa 4~8 dígitos</string>
+    <string name="input_number_fourth">La contraseña es obligatoria</string>
+    <string name="input_number_sign">Por favor ingresa la primer tecla #</string>
+    <string name="input_open_number">Número para iniciar es obligatorio</string>
+    <string name="input_open_number_hint">Por favor ingresa 4 ~ 8 dígitos, y la tecla # , *</string>
+    <string name="input_package_name">Nombre de paquete</string>
+    <string name="input_password">La contraseña es obligatoria</string>
+    <string name="input_password_please">La contraseña es obligatoria</string>
+    <string name="input_password_unlock">Ingresa contraseña</string>
+    <string name="input_password_unlock_app">Ingresa la contraseña para desbloquear \"%1$s\"</string>
+    <string name="input_security_answer">La respuesta es obligatoria</string>
+    <string name="install_alipay">Por favor installa la aplicación Alipay primero.</string>
+    <string name="install_defend">Defensa de Instalar/Desinstalar</string>
+    <string name="install_defend_explanation">La aplicación necesita estar desbloqueada cuando sea instalada/desinstalada, y puede ser instalada/desinstalada libremente en 3 minutos después de ser desbloqueada.</string>
+    <string name="install_pay_plugin">Por favor instala el plug-in de pago seguro primero.</string>
+    <string name="install_wechat">Por favor instala la aplicación WeChat primero.</string>
+    <string name="internet_error">La red no está disponible, por favor revisa la configuración de red.</string>
+    <string name="intro_msg_calculator_mode">Disfraz bloqueado como una calculadora común. Será difícil descubrir que usas una caja fuerte secreta</string>
+    <string name="intro_msg_fake_vault">Ingresar una contraseña falsa causará que ingreses una bóveda falsa con contenido falso</string>
+    <string name="intro_msg_privacy_browser">Un navegador basado en la privacidad le permitirá navegar por la web sin dejar rastros. Descarga fotos y ocúltalas instantáneamente en tu bóveda secreta</string>
+    <string name="intro_msg_secret_notes">Mantenga un diario secreto o escriba notas pequeñas en su cuaderno especial y guárdelas en su bóveda de seguridad</string>
+    <string name="intro_msg_vault">Oculta todas tus fotos, videos y cualquier otro tipo de archivos seguros. Los archivos ocultos están totalmente encriptados</string>
+    <string name="intruder_not_found">Sin fotos de intruso</string>
+    <string name="intruder_shoot">Selfie de intruso</string>
+    <string name="intruder_shoot_explanation">Si la contraseña que desbloquea Locked es ingresada incorrectamente, una foto del intruso será tomada</string>
+    <string name="intruder_shoot_msg_privacy_browser">Toma automáticamente una foto de intruso cuando alguien intenta romper su privacidad al ingresar una contraseña incorrecta</string>
+    <string name="intruder_shoot_not_capture">• La característica \"Selfie de Intruso\" no funciona.</string>
+    <string name="intruder_shoot_not_capture_explanation">"1.Asegurate de que la característica \"Selfie de Intruso\" ha sido habilitada. 
+2.Asegurate de que tu dispositivo cuente con una cámara frontal y que ya tiene los permisos relevantes. 
+3.Confirma si hay otras aplicaciones usando la cámara. 
+4.Asegúrate de que el número de veces de errores permitidos para la característica \"Selfie de Intruso\" es correcto. 
+5.Confirma que el espacio de almacenamiento es suficiente. 
+6.Asegúrate de que la versión de sistema es Android 6.0 o superior."</string>
+    <string name="intruder_shoot_premium">Selfie de intruso (Premium)</string>
+    <string name="invalid_account">Tu cuenta se ha detectado anormal. Por favor mejora tu cuenta. Si tienes alguna objeción, por favor contacta al desarrollador!</string>
+    <string name="invalid_code">Código de activación inválido</string>
+    <string name="jiandan">Jiandan</string>
+    <string name="join_qq_group">Únete al grupo</string>
+    <string name="just_now">justo ahora</string>
+    <string name="key_password3">CnUI</string>
+    <string name="kitcat_can_not_write_sd_msg">Desde Android 4.4, la tarjeta SD ya no permite escritura para aplicación que no son de sistema. Después de que la encriptación se complete, necesitas eliminar el archivo original manualmente.</string>
+    <string name="last_set">Último paso</string>
+    <string name="launch_market_fail">No se puede abrir la aplicación Market!</string>
+    <string name="least_select_one_app">Por favor selecciona al menos una aplicación.</string>
+    <string name="least_select_one_file">Por favor seleccionar al menos un archivo.</string>
+    <string name="least_select_one_file2">Seleccione un archivo.</string>
+    <string name="leave_it">No</string>
+    <string name="left">Izquierda</string>
+    <string name="left_lock">Bloquear al salir de la aplicación</string>
+    <string name="left_lock_explanation">Volver a bloquear cuando presiones el botón Atrás o el botón Inicio para salir de la aplicación</string>
+    <string name="less_character50">Menos de 50 caracteres</string>
+    <string name="lifelong">De por vida</string>
+    <string name="lifelong_super">De por vida PLUS</string>
+    <string name="light_color">Color claro</string>
+    <string name="light_theme">Tema claro</string>
+    <string name="line_space">Espaciado entre lineas</string>
+    <string name="linear">Lista</string>
+    <string name="list">Lista</string>
+    <string name="load_more_failed">cargar más fallido</string>
+    <string name="loading">Cargando…</string>
+    <string name="lock_again">Bloquear otra vez</string>
+    <string name="lock_delay">Retraso para apagar pantalla</string>
+    <string name="lock_delay_explanation">Necesitas mantener Locked ejecutándose en segundo plano para que funcione</string>
+    <string name="lock_delete">Elimina el archivo desencriptado temporal después de que la aplicación es bloqueada</string>
+    <string name="locked_vault_intruduce">Oculta fotos, videos, aplicaciones</string>
+    <string name="login">Iniciar sesión</string>
+    <string name="login2">Iniciar sesión</string>
+    <string name="login_first">Por favor inicia sesión primero.</string>
+    <string name="login_retry">Por favor inicia sesión otra vez.</string>
+    <string name="login_to_validate">Inicia sesión para verificar.</string>
+    <string name="login_validate">Inicia sesión para verificar</string>
+    <string name="logoff">Cerrar sesión</string>
+    <string name="logoff_msg">¿Estás seguro de cerrar sesión en tu cuenta?</string>
+    <string name="logoff_msg_premium">Después de cerrar sesión, todas tus características premium serán desactivadas. ¿Estás seguro de querer cerrar tu sesión?</string>
+    <string name="long_tap">Pulsación larga</string>
+    <string name="love_and_give_five_star">Si lo deseas, por favor danos 5 estrellas, ¡Gracias!</string>
+    <string name="love_it_five_star">ENVIAR AMOR</string>
+    <string name="manage_subscriptions">Administrar Suscripciones</string>
+    <string name="meet_pay_problem_contact_us">Si tienes un problema con el pago por favor contáctanos a tiempo.</string>
+    <string name="minute">%1$d minutos</string>
+    <string name="mock_space_gesture_password_and_gesture_password_same">El Patrón Falso es igual al Patrón de desbloqueo</string>
+    <string name="mock_space_password">Bóveda falsa</string>
+    <string name="mock_space_password_and_password_same">El PIN Falso es igual al PIN de desbloqueo</string>
+    <string name="mock_space_password_explanation">Mostrar contenido falso al desbloquear Locked usando la contraseña falsa</string>
+    <string name="mock_space_password_premium">Bóveda falsa (Premium)</string>
+    <string name="mock_space_password_set_success">Configurado exitosamente</string>
+    <string name="more">Más</string>
+    <string name="more_detail">Mas detalle</string>
+    <string name="move">Mover</string>
+    <string name="move_file_to_recycler_bin_success">%1$d archivos fueron movidos a la papelera.</string>
+    <string name="move_one_file_to_recycler_bin_success">Un archivo fue movido a la papelera.</string>
+    <string name="move_to">Mover a</string>
+    <string name="move_to_vault">Mover a bóveda</string>
+    <string name="multi_devices_bind">Esta cuenta ha sido vinculada a otros 3 dispositivos. Por favor desvincúlala primero.</string>
+    <string name="my_app">Aplicaciones instaladas</string>
+    <string name="my_apps">Las apps que desarrollé</string>
+    <string name="my_birthday">¿Cuándo es mi cumpleaños?</string>
+    <string name="my_birthplace">¿Cuál es mi lugar de nacimiento?</string>
+    <string name="my_camera">Cámara</string>
+    <string name="my_father_birthday">¿Cuándo es el cumpleaños de mi papá?</string>
+    <string name="my_file">Archivos</string>
+    <string name="my_mother_birthday">¿Cuándo es el cumpleaños de mi mamá?</string>
+    <string name="my_picture">Imágenes</string>
+    <string name="my_video">Videos</string>
+    <string name="name">Nombre</string>
+    <string name="name_unchanged">El nombre de usuario no ha sido cambiado</string>
+    <string name="native_body">Cuerpo</string>
+    <string name="native_headline">Título</string>
+    <string name="native_media_view">Vista del contenido multimedia</string>
+    <string name="native_mode">Modo nativo</string>
+    <string name="native_mode_explanation">Acceda a su bóveda solo ingresando PIN o patrón sin enmascarar como otra aplicación. La forma más rápida de llegar a su bóveda, pero menos segura</string>
+    <string name="natural">Natural</string>
+    <string name="necessary_permissions">Aplicar permiso de escritura</string>
+    <string name="necessary_permissions_msg">Para garantizar el uso adecuado de la aplicación, otorgue el permiso necesario.</string>
+    <string name="necessary_permissions_msg2">"Para garantizar el uso adecuado de la aplicación, conceda el permiso necesario. 
+
+¿Por qué es necesario? 
+Las aplicaciones que requieren acceso al almacenamiento externo deben solicitar el acceso a todos los archivos a partir de Android 11. Dado que el destino de la última versión de la aplicación se cambió a Android 11."</string>
+    <string name="necessary_permissions_msg3">Autorice el permiso para acceder a todos los archivos; de lo contrario, la aplicación no funcionará correctamente.</string>
+    <string name="necessary_permissions_msg4">"Para garantizar el uso adecuado de la aplicación, conceda el permiso necesario. 
+
+¿Por qué es necesario? 
+Las aplicaciones que requieren acceso al almacenamiento externo deben solicitar el acceso a todos los archivos a partir de Android 11."</string>
+    <string name="need_blew_permissions">Locked necesita acceso a los siguientes permisos.</string>
+    <string name="need_login">La cuenta es anormal, ¡por favor inicia sesión otra vez!</string>
+    <string name="need_login_again">Necesitas reingresar tu cuenta</string>
+    <string name="need_login_click_already_payed">La cuenta es anormal, necesitas reiniciar sesión, luego toca \"¿Ya lo compraste?\".</string>
+    <string name="need_shortcut_permission">Atajo fue creado para %1$s, si no se creó exitosamente , por favor revisa que Locked haya sido otorgado con permisos para \"Crear Atajos en Inicio\".</string>
+    <string name="never">Nunca</string>
+    <string name="new_folder">Nueva carpeta</string>
+    <string name="new_password">Nueva contraseña</string>
+    <string name="new_password_same">La nueva contraseña es igual a la original</string>
+    <string name="next">SIGUIENTE</string>
+    <string name="no_action">Sin acción</string>
+    <string name="no_activited">Inactivado</string>
+    <string name="no_advertisement">Sin publicidad</string>
+    <string name="no_advertisement_explanation">Quita esa fea publicidad</string>
+    <string name="no_app">Sin aplicaciones</string>
+    <string name="no_book_mark">Sin favoritos</string>
+    <string name="no_camera">Sin Cámara</string>
+    <string name="no_file">Sin archivos</string>
+    <string name="no_fingerprinter_enrolled">Tu dispositivo no ha registrado aun la huella, o la huella ha sido cerrada.</string>
+    <string name="no_fingerprinter_hardware">Tu dispositivo no cuenta con un módulo de reconocimiento de huellas, o no se soporta tu dispositivo.</string>
+    <string name="no_found_hide_app">No hay aplicaciones ocultas.</string>
+    <string name="no_found_hide_app_fake">No hay necesidad de limpiar.</string>
+    <string name="no_found_lost_file">No se puede encontrar la carpeta LostFile.</string>
+    <string name="no_found_order">¡No fue encontrada una orden pendiente!</string>
+    <string name="no_good_advice">RETROALIMENTACION</string>
+    <string name="no_ignore_color">:no ignorar color de estética</string>
+    <string name="no_install_alipay">Alipay no está instalada aún.</string>
+    <string name="no_installed_qq">QQ no instalado o la versión instalada no es soportada.</string>
+    <string name="no_more_data">No mas datos</string>
+    <string name="no_more_than_3000_files_folder">No puede haber más de 3000 archivos en una carpeta.</string>
+    <string name="no_need">No</string>
+    <string name="no_need_backup">No se encontraron archivos encriptados, no se requiere respaldo.</string>
+    <string name="no_notes">Sin notas.</string>
+    <string name="no_open">APAGADO</string>
+    <string name="no_pay_record">No hay registros de pago</string>
+    <string name="no_record_fingerprinter_prompt_msg">Tu dispositivo no ha registrado la huella, el desbloqueo por huella puede ser habilitado después de registrar una huella, ¿Deseas registrar una?</string>
+    <string name="no_root_permission">Permisos insuficientes</string>
+    <string name="no_root_permission_msg">La característica Ocultar App solo es soportada en el modo Administrador de dispositivo o en dispositivos con acceso root. Si tu dispositivo no cuenta con acceso root, por favor selección el botón \"Ver Tutorial\" para configurar el Administrador de dispositivo. Si tu dispositivo cuenta con acceso root, por favor ve al administrador de permisos root para autorizar</string>
+    <string name="no_set_a_pin">Aún no has configurado un PIN.</string>
+    <string name="no_set_custom_wallpaper">Papel tapiz personalizado no configurado.</string>
+    <string name="no_slide">No hay elementos para reproducir la presentación.</string>
+    <string name="no_tip">NO MOSTRAR</string>
+    <string name="non_install_wechat">WeChat no está instalado.</string>
+    <string name="none">Ninguno</string>
+    <string name="not_activate_device_admin">No has activado el Administrador de dispositivo.</string>
+    <string name="not_fake_calculator">No has disfrazado el icono de la aplicación como una Calculadora.</string>
+    <string name="not_installed_wechat">No has instalado WeChat, por favor usar después de la instalación.</string>
+    <string name="not_login">Sesión no iniciada</string>
+    <string name="not_now">AHORA NO</string>
+    <string name="not_pay">No pagado</string>
+    <string name="not_set_successful">Acceso falló. Por favor selecciona el directorio raíz de la tarjeta SD.</string>
+    <string name="not_supported">No soportado. Próximamente…</string>
+    <string name="not_verify">No verificado</string>
+    <string name="not_yet_considered">AHORA NO</string>
+    <string name="note">Notas</string>
+    <string name="note_changed_msg">La nota ha cambiado. ¿Quieres guardar la nota y salir?</string>
+    <string name="note_content">Contenido</string>
+    <string name="note_default_content1">"Though there is much to be concerned about, there is far, far more for which to be thankful. Though life's goodness can at times be overshadowed, it is never outweighed."</string>
+    <string name="note_default_content2">"Life was like a box of chocolates, you never know what you're gonna get."</string>
+    <string name="note_default_label1">The Goodness of Life</string>
+    <string name="notification_error_ssl_cert_invalid">Certificado SSL Inválido</string>
+    <string name="notifications_permission_confirm">Permitir</string>
+    <string name="notifications_permission_decline">No permitir</string>
+    <string name="notifications_permission_title">¿Permitir que la aplicación te envíe notificaciones?</string>
+    <string name="number_large">El valor es muy grande, Por favor mantén presionado aquí para mostrar el resultado.</string>
+    <string name="number_password_and_mock_space_password_same">El PIN de desbloqueo es igual al PIN Falso</string>
+    <string name="number_password_has_link"><u>PIN</u></string>
+    <string name="number_unlock">PIN</string>
+    <string name="numeric_background_color">Color de fondo del área digital</string>
+    <string name="numeric_color">Color primario</string>
+    <string name="numeric_color_explanation">Establece el color de los números de la Calculadora</string>
+    <string name="numeric_text_color">Color del texto del área digital</string>
+    <string name="offline_notification_text">Toca para abrir el anuncio</string>
+    <string name="offline_notification_title">Mira el anuncio guardado cuando no tenías conexión</string>
+    <string name="offline_opt_in_confirm">Aceptar</string>
+    <string name="offline_opt_in_confirmation">Recibirás una notificación que incluirá el enlace cuando recuperes la conexión</string>
+    <string name="offline_opt_in_decline">No, gracias</string>
+    <string name="offline_opt_in_message">Te enviaremos una notificación que incluirá un enlace al sitio web del anunciante.</string>
+    <string name="offline_opt_in_title">Se abrirá el anuncio cuando recuperes la conexión.</string>
+    <string name="one_folder_hold_at_least">Mantén al menos una carpeta.</string>
+    <string name="one_key_fake_hide">Limpiar</string>
+    <string name="one_key_fake_hide_explanation">Toca para crear un atajo Ocultar todas disfrazado en la pantalla de inicio</string>
+    <string name="one_key_hide">Ocultar Todas</string>
+    <string name="one_key_hide_explanation">Toca para crear un atajo Ocultar todas en la pantalla de inicio</string>
+    <string name="one_key_unhide">Desocultar Todas</string>
+    <string name="one_key_unhide_apps_success">%1$d aplicación(es) han sido desocultadas.</string>
+    <string name="one_minute">1 minuto</string>
+    <string name="one_pass_introduce">"OnePass proveee un método de administración simple de contraseñas que cumple los dos siguientes requerimientos: 
+1.Asignar una contraseña diferente a cada cuenta; 
+2.Mantener tu contraseña en tu cabeza."</string>
+    <string name="one_time">Una vez</string>
+    <string name="only_digits_password">Solo se permiten dígitos para la contraseña.</string>
+    <string name="only_vip_support_encrypt_folder">Solo las cuentas premium pueden encriptar carpetas, mejora a una cuenta premium para encriptar carpetas y usar otras características premium.</string>
+    <string name="open_accessibility_introduce">Desliza la pantalla, encuentra Locked y habilítalo.</string>
+    <string name="open_accessibility_introduce_fake">Desliza la pantalla, encuentra Calculator y habilítalo.</string>
+    <string name="open_app_failed_msg">Esta aplicación no puede ser iniciada. El servicio y la aplicación desinstalada no puede ser abierta. Si no es el caso, por favor elimina la aplicación y re-agregala.</string>
+    <string name="open_failed">Fallo al abrir:%1$s</string>
+    <string name="open_fake_calculator_icon_explanation1">Disfrazar \"Locked\" como \"Calculator\".</string>
+    <string name="open_fake_calculator_icon_explanation2">"
+Método para abrir Locked： 
+1.Mantén presionado el título en la esquina superior izquierda. 
+2.Ingresa el PIN de desbloqueo en el modo decimal, y presionado el botón del convertidor (Este método requiere que hayas establecido el PIN de desbloqueo, o que el tipo de bloqueo sea PIN de tiempo). 
+3.Accesa mediante huella dactilar."</string>
+    <string name="open_fake_icon">Habilitar Disfraz de Ícono</string>
+    <string name="open_fake_icon_explanation1">Disfrazar \"Locked\" como \"Converter\".</string>
+    <string name="open_fake_icon_explanation2">"
+Método para abrir Locked： 
+1.Mantén presionado el título en la esquina superior izquierda. 
+2.Ingresa el PIN de desbloqueo en el modo decimal, y presionado el botón del convertidor (Este método requiere que hayas establecido el PIN de desbloqueo, o que el tipo de bloqueo sea PIN de tiempo). 
+3.Accesa mediante huella dactilar."</string>
+    <string name="open_fake_icon_msg">Disfraz de Icono habilitado exitosamente. El ícono de Locked será cambiado en unos segundos. Si el ícono no cambia, podrías necesitar reiniciar el dispositivo.</string>
+    <string name="open_fake_icon_premium_explanation1">"Disfrazar \"Locked\" como \"BlackHole\". El disfraz funciona como una aplicación normal para congelar aplicaciones para proteger tu privacidad. 
+※ Nota: La lista de aplicaciones ocultas está aislada dentro y fuera de la aplicación."</string>
+    <string name="open_fake_icon_premium_explanation2">"
+Método para abrir Locked： 
+1.Mantén presionado el título en la esquina superior izquierda. 
+2.Accesa mediante huella dactilar."</string>
+    <string name="open_file_app_no_exist">No hay aplicación para abrir este archivo.</string>
+    <string name="open_hide_app_icon">Ocultar icono de aplicación</string>
+    <string name="open_hide_app_icon_explanation">"1.Icono de aplicación ocultado exitosamente. El icono de Locked desaparecerá de la pantalla de inicio en unos pocos segundos. Si el ícono no desaparece, podrías necesitar reiniciar el dispositivo. 
+
+2.Para asegurar el uso estable, por favor agrega Locked a la lista blanca de limpieza de la pantalla de bloqueo y no limpies la aplicación y permite a la aplicación auto-iniciarse."</string>
+    <string name="open_hide_app_icon_explanation_xposed">Icono de aplicación ocultado exitosamente. El icono de Locked desaparecerá de la pantalla de inicio en unos pocos segundos. Si el ícono no desaparece, podrías necesitar reiniciar el dispositivo.</string>
+    <string name="open_intruder_shoot">Habilitar selfie de intruso</string>
+    <string name="open_intruder_shoot_explanation">Si la contraseña que desbloquea Locked es ingresada incorrectamente, una foto del intruso será tomada y guardada aquí.</string>
+    <string name="open_mock_space_explanation">Mostrar contenido falso cuando se desbloquee Locked usando la contraseña falsa.</string>
+    <string name="open_mock_space_gesture_password">Habilitar Patrón Falso</string>
+    <string name="open_mock_space_gesture_password_msg">Por favor establece el Patrón Falso primero.</string>
+    <string name="open_mock_space_number_password">Habilitar Pin Falso</string>
+    <string name="open_mock_space_number_password_msg">Por favor establece el PIN Falso primero.</string>
+    <string name="open_overlay_permission">Otorga permiso para mostrar ventanas sobre otras aplicaciones.</string>
+    <string name="open_way">Abrir con</string>
+    <string name="open_with">Abrir con</string>
+    <string name="open_with_browser">Abrir con el navegador</string>
+    <string name="open_with_google_play">Abrir con Google Play?</string>
+    <string name="open_xposed_failed">Fallo al abrir el instalador Xposed</string>
+    <string name="operator_background_color">Color de fondo del área de operación</string>
+    <string name="operator_color">Color de acento</string>
+    <string name="operator_color_explanation">Establece el color de los operadores de la Calculadora</string>
+    <string name="operator_text_color">Color del texto del área de operación</string>
+    <string name="order_abnormal">Orden anormal, ¡por favor contacta al desarrollador!</string>
+    <string name="order_id">Orden:%1$s</string>
+    <string name="order_not_pay">No pagado.</string>
+    <string name="origin_password">Contraseña original</string>
+    <string name="origin_path">Ruta origen：</string>
+    <string name="other">Todos los archivos</string>
+    <string name="other_pay">Transferir</string>
+    <string name="other_pay_ali">Alipay(Recommend)：3772304@qq.com(Toca para copiar)</string>
+    <string name="other_pay_email">Correo electrónico：support@secretvault.app(Toca para copiar)</string>
+    <string name="other_pay_explanation">Por favor usa la siguiente información de contacto para transferir a Locked (por favor agrega amigos después de transferir por Alipay), escribe el nombre de la aplicación y tu cuenta en el campo remark cuando pagues. Nosotros rápidamente (dentro de 1 día laboral) mejoraremos/recargaremos tu cuenta premium.</string>
+    <string name="other_pay_explanation2">"★ Información de descuento: Si elijes el plan De por vida, Puedes enviar una captura de pantalla de tu calificación de 5 estrellas cuando transfieras, y se te descontarán CN¥5 (Monto de la transferencia es CN¥%1$.1f, MAS monto de la transferencia CN¥%2$.1f). 
+
+•Si ya tienes cuneta De por vida de BlackHole, puedes enviar tu correo electrónico de la cuenta BlackHole De por vida cuando transfieras, para un descuento de CN¥5 (Monto de la transferencia es CN¥%3$.1f, MAS monto de la transferencia es CN¥%4$.1f), puede aplicarse junto con el descuento de calificación de 5 estrellas (Monto de la transferencia es CN¥%5$.1f, MAS monto de la transferencia es CN¥%6$.1f)."</string>
+    <string name="other_pay_qq">QQ：3772304(Toca para copiar)</string>
+    <string name="other_pay_wechat">Wechat：kaku2013(Toca para copiar)</string>
+    <string name="our_email">Correo electrónico: support@secretvault.app</string>
+    <string name="our_qq">QQ: 3772304</string>
+    <string name="our_qq_group">Grupo QQ: 303173272</string>
+    <string name="our_wechat">WeChat: kaku2013</string>
+    <string name="our_wechat_group">Grupo WeChat: Por favor agrega notas al agregar WeChat.</string>
+    <string name="pass">SALTAR</string>
+    <string name="password">Contraseña</string>
+    <string name="password_already_send">¡La contraseña ha sido enviada! Recibiás el correo electrónico en 5 minutos.</string>
+    <string name="password_already_sent">Por favor espera %1$s.</string>
+    <string name="password_alter_success">Contraseña actualizada exitosamente</string>
+    <string name="password_differ">La contraseña no coincide</string>
+    <string name="password_error">La contraseña es inválida</string>
+    <string name="password_length_six">La contraseña debe tener al menos 6 caracteres</string>
+    <string name="password_not_matched">La contraseña no coincide. Intenta otra vez.</string>
+    <string name="password_recovery">Recuperación de contraseña</string>
+    <string name="password_recovery2">Recuperación de contraseña</string>
+    <string name="password_unlock"><u>CONTRASEÑA</u></string>
+    <string name="pattern_differ">El patrón no coincide</string>
+    <string name="pattern_visible">Patrón visible</string>
+    <string name="pay">PAgar</string>
+    <string name="pay_cancel">El pago fue cancelado.</string>
+    <string name="pay_error">Error desconocido, por favor selecciona otro método de pago.</string>
+    <string name="pay_interrupt">El pago fue interrumpido.</string>
+    <string name="pay_money">Monto：</string>
+    <string name="pay_plan_180">CN¥%1$.1f / 180 Días</string>
+    <string name="pay_plan_180_us">US$%1$.2f / 180 Días</string>
+    <string name="pay_plan_30">CN¥%1$.1f / 30 Días</string>
+    <string name="pay_plan_360">CN¥%1$.1f / Un Año</string>
+    <string name="pay_plan_360_us">US$%1$.2f / Un año</string>
+    <string name="pay_plan_90">CN¥%1$.1f / 90 Días</string>
+    <string name="pay_plan_90_us">US$%1$.2f / 90 Días</string>
+    <string name="pay_plan_lifelong">CN¥%1$.1f / De por vida</string>
+    <string name="pay_plan_lifelong_plus">CN¥%1$.1f / De por vida PLUS</string>
+    <string name="pay_plan_lifelong_us">US$%1$.2f / De por vida</string>
+    <string name="pay_plan_lifelong_us_plus">US$%1$.2f / De por vida PLUS</string>
+    <string name="pay_price">CN¥%1$.1f</string>
+    <string name="pay_price_us">US$%1$.2f</string>
+    <string name="pay_record">Registros de pago</string>
+    <string name="pay_success">Pagado</string>
+    <string name="pay_title">Go Premium(%1$s)</string>
+    <string name="paying">Pagando</string>
+    <string name="permission_btn_next">SIGUIENTE</string>
+    <string name="permission_camera">Cámara</string>
+    <string name="permission_cancel">Cancelar</string>
+    <string name="permission_denied">Necesitamos acceso al permiso de almacenamiento para garantizar el uso del cifrado de datos. De lo contrario, no podrá utilizar %1$s.</string>
+    <string name="permission_denied_other">Necesitamos acceso a %1$s, de otro modo, no podrás usar %2$s.</string>
+    <string name="permission_denied_with_naac">"Como %1$s no tiene acceso a %2$s, no puede ejecutarse normalmente, por favor otorga los permisos antes de usar.
+
+Ruta de configuración: Aplicaciones->%3$s->Permisos."</string>
+    <string name="permission_dialog_msg">Para un uso normal de %s, necesitas los siguientes permisos.</string>
+    <string name="permission_dialog_title">Iniciar %s</string>
+    <string name="permission_ensure">Otorgar</string>
+    <string name="permission_go_to_setting">Ir a los ajustes</string>
+    <string name="permission_location">Ubicación</string>
+    <string name="permission_reject">Negar</string>
+    <string name="permission_storage">Almacenamiento</string>
+    <string name="permission_title">Aplicar</string>
+    <string name="phone_status">Teléfono</string>
+    <string name="phone_time_abnormal">La hora del dispositivo es anormal, ve a los ajustes de sistema para establecer la hora actual.</string>
+    <string name="picture">Imágene</string>
+    <string name="picture_encrypt_to_vault_success">La imagen ha sido encriptada exitosamente en la bóveda.</string>
+    <string name="picture_name_number">%1$s (%2$d)</string>
+    <string name="please_choose_a_mode">Por favor elige un modo</string>
+    <string name="please_open_app_and_set">Por favor abre la aplicación para configurarla primero.</string>
+    <string name="please_relogin">Lo sentimos, deberá volver a iniciar sesión en su cuenta después de actualizar a esta versión.</string>
+    <string name="please_specify_an_encryption_method_for_the_files">Por favor, especifique un método de cifrado para los archivos</string>
+    <string name="please_wait">Por favor espera…</string>
+    <string name="premium">Premium (De por vida)</string>
+    <string name="premium_key">Clave Premium</string>
+    <string name="premium_version">Versión premium</string>
+    <string name="press_again_exit">Presiona otra vez para salir</string>
+    <string name="primary_color">Color Primario</string>
+    <string name="primary_color_explanation">Establece el color primario de tu tema personalizado</string>
+    <string name="primary_color_premium">Color Primario (gratis)</string>
+    <string name="privacy_browser">Navegador de privacidad</string>
+    <string name="privacy_policy">Política de Privacidad</string>
+    <string name="privacy_policy_has_link"><u>Política de Privacidad</u></string>
+    <string name="probation_account">De prueba</string>
+    <string name="probation_account_about_to_expired_msg">Tu periodo de prueba está por expirar. ¿Mejorar a una cuenta premium ahora?</string>
+    <string name="probation_account_expired">Prueba Expirada</string>
+    <string name="probation_account_expired_msg">Tu cuenta de prueba ha expirado, ¿Mejorar a premium?</string>
+    <string name="process_lost_file_auto_success_msg">Procesamiento completado, la ruta de recuperación es: carpeta Locked/LostFileRestore en el directorio raíz del dispositivo.</string>
+    <string name="process_lost_file_success_msg">"Procesamiento completado, la ruta de recuperación es: carpeta Locked/LostFileRestore en el directorio raíz del dispositivo. 
+
+※ Ya que la aplicación no puede saber la extensión antes de que el archivo es encriptado, por favor modifica la extensión por tu cuenta. Por ejemplo, cambia la extensión de imagen a algo como .jpg, y cambia la extensión de video a un formato como .mp4."</string>
+    <string name="processing">Procesando…</string>
+    <string name="prohibit_long_press_tile_unlock">Prohibir desbloqueo mediante pulsación larga en el menú</string>
+    <string name="prohibit_long_press_tile_unlock_explanation">Prohibir desbloquear Locked mediante una pulsación larga en el menú del calculadora (Será invalido si no está configurado otro método de ingreso)</string>
+    <string name="prohibit_long_press_tile_unlock_msg">Una vez habilitado, no podrás entrar a Locked manteniendo presionado el menú de la interfaz del disfraz. ¿Estás seguro de habilitarlo?</string>
+    <string name="query_failed_retry_later">La consulta falló, por favor intenta otra vez más tarde.</string>
+    <string name="query_order_failed">La consulta de la orden falló. Por favor intenta otra vez mas tarde.</string>
+    <string name="querying_order">La orden está siendo consultada…</string>
+    <string name="question">Pregunta </string>
+    <string name="quick_unlock">Igual para desbloquear</string>
+    <string name="quick_unlock_explanation">Requiere el signo de igual después de la contraseña para desbloquear la Calculadora</string>
+    <string name="random">Aleatorio</string>
+    <string name="random_keyboard">Teclado de contraseña aleatorio</string>
+    <string name="random_keyboard_explanation">El teclado para ingresar la contraseña será diferente cada vez</string>
+    <string name="random_keyboard_premium">Teclado de contraseña aleatorio (Premium)</string>
+    <string name="random_skin">Tema aleatorio</string>
+    <string name="random_skin_explanation">Establecer el color aleatorio al inicio</string>
+    <string name="rate_5">Califica 5★</string>
+    <string name="rate_pivacysafe">Califícanos</string>
+    <string name="rate_us_msg">Esperamos que esta aplicación sea útil para ti. Si lo es, ¿Nos darías por favor 5 estrellas?, ¡Muchas gracias!</string>
+    <string name="read_now">LEER AHORA</string>
+    <string name="recent">Recientes</string>
+    <string name="record_video">Tomar Video</string>
+    <string name="recovery_email">Email de recuperación</string>
+    <string name="recovery_email_explanation">En caso de que olvides tu contraseña, la enviaremos al correo electrónico de abajo.</string>
+    <string name="recovery_send_email_msg">"Querido usuario, 
+%1$s 
+
+Si tienes algún problema, por favor envía un correo electrónico a support@secretvault.app"</string>
+    <string name="recycle_bin">Papelera</string>
+    <string name="recycle_bin_delete_file_prompt">Los archivos en la papelera serán eliminados automáticamente después de 60 días.</string>
+    <string name="recycler_bin_explanation">Después de que el archivo es eliminado, es enviado a la papelera automáticamente</string>
+    <string name="recycler_bin_no_more_than_3000">No puede haber más de 3000 archivos en la papelera de reciclaje. ¿Seguro que quieres eliminar los archivos de forma permanente?</string>
+    <string name="register">REGISTRAR</string>
+    <string name="register_account">Registrar</string>
+    <string name="register_represent_agree">Al continuar aceptas haber leído nuestros</string>
+    <string name="release_finger_when_finished">Retira tu dedo al terminar</string>
+    <string name="remember_encrypt_type">Recordar mi elección</string>
+    <string name="remember_password_msg">Para asegurar la privacidad, tienes que recordar tu contraseña para acceder a tu bóveda!</string>
+    <string name="remove_black_hole">No mostrar más aplicaciones</string>
+    <string name="remove_black_hole_explanation">Ocultar la opción Más aplicaciones gratuitas en la barra lateral</string>
+    <string name="rename">Renombrar</string>
+    <string name="rename_locked_vault_failed">"El directorio original falló al ser renombrado a .locked_vault.old el archivo puede estar siendo usado. Por favor reinicia tu teléfono e intenta otra vez. Si continuas encontrando este error, por favor restáuralo manualmente. El método de recuperación es el siguiente: 
+1.Cambia el nombre del archivo de respaldo a LockedBackup.zip. 
+2.Descomprimelo. 
+3.Copia y reemplaza todos los archivos dentro del archivo descomprimido LockedBackup a la carpeta .locked_vault en el directorio raíz del dispositivo (Es una carpeta oculta, para verla necesitas activar la opción para mostrar archivos ocultos), y respalda la carpeta .locked_vault original antes de reemplazar, prevé mal uso que cause pérdida de los archivos. 
+4.Después de que la operación está completa, por favor toca \"Borrar caché\" en los ajustes de la aplicación, o reinicia el dispositivo."</string>
+    <string name="request_authorize">Aplicar</string>
+    <string name="request_usage_access_detail">Esta característica requiere acceso a \"Accesibilidad\" para funcionar, por favor toca \"OK\" para configurar.</string>
+    <string name="reset">Restablecer</string>
+    <string name="reset_password">Resetear contraseña</string>
+    <string name="reset_password_desc">Ingresa tu correo electrónico para solicitar una nueva contraseña.</string>
+    <string name="reset_password_success">Solicitud exitosa, por favor busca en tu dirección de correo registrada un correo de restablecimiento de contraseña y sigue el enlace proporcionado para restablecer tu contraseña.</string>
+    <string name="restore_and_export">Restaurar y Exportar</string>
+    <string name="restore_backup">Restaurar el respaldo</string>
+    <string name="restore_backup_detail">El archivo de respaldo será leído desde la ruta Locked/Backups/LockedBackup.db en el directorio raíz del dispositivo.</string>
+    <string name="restore_backup_msg">Usaremos tu archivo de respaldo para restaurar tus datos. El directorio .locked_vault original será renombrado a .locked_vault.old. Luego usaremos el archivo de respaldo para crear un nuevo directorio .locked_vault y sus datos encriptados. ¿Restaurar respaldos ahora?</string>
+    <string name="restore_backup_success">Se restauró el respaldo exitosamente , se reiniciará la aplicación.</string>
+    <string name="restore_file">Restaurar archivos</string>
+    <string name="restore_file_prompt">Restaura los archivos de tu bóveda a su ubicación original o ejecuta otras operaciones</string>
+    <string name="restore_locked_vault_failed">"
+
+Por favor reinicia tu dispositivo e intenta otra vez. Si aún encuentras este error, por favor restaura manualmente. El método de recuperación es el siguiente: 
+1.Cambia el nombre del archivo de respaldo a LockedBackup.zip. 
+2.Descomprimelo. 
+3.Copia y reemplaza todos los archivos dentro del archivo descomprimido LockedBackup a la carpeta .locked_vault en el directorio raíz del dispositivo (Es una carpeta oculta, para verla necesitas activar la opción para mostrar archivos ocultos), y respalda la carpeta .locked_vault original antes de reemplazar, prevé mal uso que cause pérdida de los archivos. 
+4.Después de que la operación está completa, porf avor toca \"Borrar caché\" en los ajustes de la aplicación, o reinicia el dispositivo."</string>
+    <string name="restore_multi_file_success">%1$d archivos fueron restaurados desde la papelera.</string>
+    <string name="restore_now">ARREGLAR AHORA</string>
+    <string name="restore_one_file_success">Un archivo fue restaurado desde la papelera.</string>
+    <string name="restore_to">Restaurar en</string>
+    <string name="restoring">Restaurando…</string>
+    <string name="result_background_color">Color de fondo del área de cálculo</string>
+    <string name="result_second_text_color">Color de acento del texto del área de cálculo</string>
+    <string name="result_text_color">Color de primario del texto del área de cálculo</string>
+    <string name="retrieved_files">Recuperado exitosamente %1$d archivo (s)</string>
+    <string name="retry">Por favor intenta de nuevo.</string>
+    <string name="retry_later">Por favor intenta más tarde.</string>
+    <string name="return_desktop">Regresar a la pantalla de inicio</string>
+    <string name="reverse_password">Contraseña invertida</string>
+    <string name="reverse_password_explanation">Si la hora actual es 12:34, la contraseña será 4321</string>
+    <string name="reward_author">Donar</string>
+    <string name="right">Derecha</string>
+    <string name="rock_close">Agitar para cerrar</string>
+    <string name="rock_close_explanation">Agitar el dispositivo para ir a la pantalla de inicio</string>
+    <string name="rock_close_premium">Agitar para cerrar (Premium)</string>
+    <string name="roger">LO TENGO</string>
+    <string name="rotate">Girar</string>
+    <string name="s1">Guardar imagen</string>
+    <string name="s2">¿Permitir que el anuncio almacene imágenes en la galería de imágenes?</string>
+    <string name="s3">Aceptar</string>
+    <string name="s4">Rechazar</string>
+    <string name="s5">Crear evento de calendario</string>
+    <string name="s6">¿Permitir que el anuncio cree un evento de calendario?</string>
+    <string name="s7">Anuncio de prueba</string>
+    <string name="safe_box">Bóveda</string>
+    <string name="safe_box2">Bóveda</string>
+    <string name="safe_setting">Seguridad</string>
+    <string name="same_account_activate_only_once_monthly">La misma cuenta puede ser activada sólo una vez de manera gratuita dentro de 7 días, por favor intenta otra vez en %1$d día(s).</string>
+    <string name="same_device_activate_only_once_monthly">El mismo dispositivo puede ser activado sólo una vez de manera gratuita dentro de 7 días, por favor intenta otra vez en %1$d día(s).</string>
+    <string name="save">Guardar</string>
+    <string name="save_picture">Guardar Imagen</string>
+    <string name="save_success">Guardado existosamente.</string>
+    <string name="screen_monitor">Ojo Oculto</string>
+    <string name="screen_monitor_intruduce">Ojo oculto te permite fácilmente ver quien ha tratado de desbloquear tu dispositivo sin autorización.</string>
+    <string name="screen_off_action">Acción al apagar pantalla</string>
+    <string name="screen_off_action_explanation">El estado de Locked después de que la pantalla es bloqueada</string>
+    <string name="screen_off_after">Después de apagar la pantalla</string>
+    <string name="screen_off_apps_lock_prompt">La aplicación será re-bloqueada, después de que la pantalla sea bloqueada.</string>
+    <string name="screen_off_rehide_app">La aplicación será re-ocultada, después de apagar la pantalla.</string>
+    <string name="screen_shoot_forbid">Prohibir capturas de pantalla</string>
+    <string name="screen_shoot_forbid_explanation">Bloquea capturas de pantalla de todas las interfaces en la aplicación</string>
+    <string name="screen_shoot_forbid_premium">Prohibir capturas de pantalla (Premium)</string>
+    <string name="screen_short">Capturas de pantalla</string>
+    <string name="screenshot_and_scan">Captura la pantalla y escanea el código</string>
+    <string name="sd_card">Tarjeta SD</string>
+    <string name="search">Buscar</string>
+    <string name="search_menu_title">Buscar</string>
+    <string name="second_space_xposed">Locked Xposed</string>
+    <string name="secret_album">Álbum secreto</string>
+    <string name="secret_camera">Cámara Privada</string>
+    <string name="secret_camera_explanation">Toca para crear un atajo en el escritorio para la Cámara Privada, que puede tomar fotos y automaticamente encriptarlos en la bóveda</string>
+    <string name="secret_camera_setting">Cámara Privada</string>
+    <string name="secret_notes">Notas secretas</string>
+    <string name="security_question_set">Protección de contraseña</string>
+    <string name="seleck_no_more_than_one">Seleccione no más de una.</string>
+    <string name="select_all">Seleccionar Todo</string>
+    <string name="select_an_account">elige una cuenta</string>
+    <string name="select_browse_file_way">Seleccionar archivos desde</string>
+    <string name="select_folder">Elige una carpeta</string>
+    <string name="select_none">Deseleccionar Todo</string>
+    <string name="select_open_duration">Elige un Plan</string>
+    <string name="select_pay_way">Selecciona un método de pago</string>
+    <string name="select_picture">Seleccionar Imagen</string>
+    <string name="select_theme">Seleccionar tema</string>
+    <string name="select_validate_way">Selecciona un método de verificación</string>
+    <string name="send">ENVIAR</string>
+    <string name="send_email_to">Por favor envía retroalimentación a support@secretvault.app.</string>
+    <string name="sending">Enviando…</string>
+    <string name="sent_verification_mail_successfully">Correo de verificación enviado exitosamente</string>
+    <string name="server_maintaining">El servidor está en mantenimiento…</string>
+    <string name="set">Establecer</string>
+    <string name="set_calculator_password_msg">"Por favor configura una contraseña de 4–8 dígitps en la Calculadora y presiona el botón '=' Para confirmar."</string>
+    <string name="set_calculator_password_title">Establecer Contraseña de Aplicación</string>
+    <string name="set_cover">Establecer como portada</string>
+    <string name="set_cover_success">Portada establecida exitosamente.</string>
+    <string name="set_gesture_password_msg">Por favor establece el Patrón de desbloqueo primero.</string>
+    <string name="set_mock_space_password">Elije el PIN Falso</string>
+    <string name="set_number_password_msg">Por favor establece el PIN de desbloqueo primero.</string>
+    <string name="set_password_explanation">Por favor establece tu contraseña de desbloqueo, y toca el botón \"SIGUIENTE\" para continuar.</string>
+    <string name="set_password_explanation2">La contraseña de desbloqueo es la única manera de ver los datos encriptados antes de registrar una cuenta. Si accidentalmente desinstalas Locked, necesitas reinstalar Locked, luego ingresar la misma contraseña de desbloqueo para continuar viendo los datos previamente encriptados.</string>
+    <string name="set_password_explanation2_vault">La contraseña de desbloqueo es la única manera de ver los datos encriptados. Si accidentalmente desinstalas Locked, necesitas reinstalar Locked, luego ingresar la misma contraseña de desbloqueo para continuar viendo los datos previamente encriptados.</string>
+    <string name="set_password_explanation_vault">Por favor establece tu protección de contraseña, y toca el botón \"SIGUIENTE\" para continuar.</string>
+    <string name="set_security_question_confirm_msg">¿Estás seguro de establecer esta pregunta de seguridad? Si olvidas la respuesta a la pregunta, tus datos encriptados se perderán.</string>
+    <string name="set_your_password">Elige tu contraseña para desbloquear</string>
+    <string name="setting">Opciones</string>
+    <string name="share">Compartir</string>
+    <string name="share_text">¡Estoy usando Locked, puede ocultar tus imágenes y videos y mucho más, es grandioso! Te la recomiendo. Url: https://www.coolapk.com/apk/160076</string>
+    <string name="share_text_gp">¡Estoy usando Locked, puede ocultar tus imágenes y videos y mucho más, es grandioso! Te la recomiendo. Url: https://play.google.com/store/apps/details?id=com.hld.anzenbokusufake</string>
+    <string name="share_text_gp_fake2">¡Estoy usando Locked, puede ocultar tus imágenes y videos y mucho más, es grandioso! Te la recomiendo. Url: https://play.google.com/store/apps/details?id=com.itsnilith.locked</string>
+    <string name="share_text_gp_lite">¡Estoy usando Locked, puede ocultar tus imágenes y videos y mucho más, es grandioso! Te la recomiendo. https://play.google.com/store/apps/details?id=com.hld.anzenbokusufakelite</string>
+    <string name="share_text_gp_vault">¡Estoy usando Locked, puede ocultar tus imágenes y videos y mucho más, es grandioso! Te la recomiendo. Url: https://play.google.com/store/apps/details?id=com.hld.anzenbokusucal</string>
+    <string name="share_text_gp_vault_hiraton">¡Estoy usando Locked, puede ocultar tus imágenes y videos y mucho más, es grandioso! Te la recomiendo. Url: https://play.google.com/store/apps/details?id=com.hiraton.calculatorvault</string>
+    <string name="share_tip_msg">Al compartir desde la galería o el navegador de archivos, puedes seleccionar fotos, videos y otros archivos y encriptarlos en Locked.</string>
+    <string name="shift_out">Mover fuera de</string>
+    <string name="shortcut_mark">Atajo</string>
+    <string name="shortcut_mark_detail">Agregar la marca de Locked en la esquina inferior derecha del atajo</string>
+    <string name="size">Tamaño de texto       </string>
+    <string name="skip_security_question_warning">Restablece la contraseña si la olvidaste, mediante una pregunta. Por favor establece una pregunta que puedas recordar fácilmente. Si olvidas la respuesta a la pregunta, tus datos encriptados se perderán.</string>
+    <string name="slide">Diapositivas</string>
+    <string name="slideshow_interval">Intervalo de diapositivas</string>
+    <string name="slideshow_interval_value">%1$d segundo(s)</string>
+    <string name="slideshow_random_play">Reproducción aleatoria de diapositivas</string>
+    <string name="slideshow_transition">Transición de diapositivas</string>
+    <string name="slogan">Mantén tus secretos a salvo</string>
+    <string name="slogan_bold">" "<b>> Hide Photos &amp; Videos</b>" "</string>
+    <string name="sort">Ordenar</string>
+    <string name="sort_by_character">Alfabeticamente</string>
+    <string name="sort_by_create_time">fecha de creación</string>
+    <string name="sort_by_update_time">fecha de actualización</string>
+    <string name="sort_mode">Ordenar por</string>
+    <string name="sort_mode_explanation">Disposición de los iconos de la pantalla Ocultar Aplicaciones</string>
+    <string name="sougou_picture">Imagenes Sogou</string>
+    <string name="spare_start_number">El numero para iniciar es *#*#1397#*#*</string>
+    <string name="staggered">Cuadrícula escalonada</string>
+    <string name="start_app">Aplicar</string>
+    <string name="start_app_failed">Aplicación falló al iniciar:%1$s</string>
+    <string name="start_backup">Respaldar ahora</string>
+    <string name="start_backup_detail">El archivo de respaldo será guardado en la ruta Locked/Backups/LockedBackup.db en el directorio raíz del dispositivo.</string>
+    <string name="start_backup_msg">Debido a factores como el tamaño de los datos encriptados, el tiempo de procesamiento puede ser ligeramente más largo. ¿Respaldar ahora?</string>
+    <string name="start_download_picture">Iniciando descarga de imagen…</string>
+    <string name="start_trial">Pruébalo gratis</string>
+    <string name="start_way">Metodos de inicio</string>
+    <string name="start_way_of_browser">Iniciar desde el navegador</string>
+    <string name="start_way_of_browser_explanation">"1)Visita file:///sdcard/.locked_vault/locked_vault.html en el navegador web 
+2)Presiona el botón OPEN"</string>
+    <string name="start_way_of_browser_url">file:///sdcard/.locked_vault/locked_vault.html</string>
+    <string name="start_way_of_dial">Iniciar desde el marcador de teléfono (Galaxy es inválido)</string>
+    <string name="start_way_of_dial_explanation">"1)Dial abierto 
+2)Ingresa el numero para iniciar 
+3)Presiona la tecla marcar"</string>
+    <string name="start_way_of_manager_cloud">Iniciar mediante el botón Administrar Almacenamiento</string>
+    <string name="start_way_of_manager_cloud_explanation">"1) > Abre Ajustes 
+2) > Busca Aplicaciones 
+3) > Busca Locked 
+4) > Toca Almacenamiento 
+5) > Toca el botón Administrar Almacenamiento"</string>
+    <string name="status_bar_background_color">Color de fondo de la barra de estado</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="step">Paso</string>
+    <string name="step_wechat_reward_msg">"1.Toca el botón menú.
+2.Selecciona el código QR desde el álbum.
+3.Selecciona la primer imagen QR."</string>
+    <string name="stop_operate">Detener la operación</string>
+    <string name="storage_not_available_msg">¡El almacenamiento del dispositivo no está disponible! Por favor revisa el almacenamiento de tu dispositivo e inicia Locked otra vez.</string>
+    <string name="storage_space">Almacenamiento</string>
+    <string name="subscribe_already_copy">Las cuentas faqoficiales de WeChat han sido copiadas al portapapeles.</string>
+    <string name="subscribe_number">Cuentas oficiales de WeChat</string>
+    <string name="success">Éxito</string>
+    <string name="suggestion_feedback">Retroalimentación</string>
+    <string name="support_three_devices">Soporta el uso simultáneo de 3 dispositivos</string>
+    <string name="sure">OK</string>
+    <string name="sure_alter">Hecho</string>
+    <string name="sure_cancel_decrypt_files">¿Estás seguro de cancelar?</string>
+    <string name="sure_cancel_encrypt_files">¿Estás seguro de cancelar?</string>
+    <string name="sure_cancel_export_files">¿Estás seguro de cancelar?</string>
+    <string name="sure_cancel_restore_files">¿Estás seguro de cancelar?</string>
+    <string name="sure_clear_up_selected_file_no_restore">Vaciar la papelera es permanente. ¿Estás segura de vaciarla?</string>
+    <string name="sure_delete_selected_file">¿Estás seguro de eliminar estos archivos?</string>
+    <string name="sure_delete_selected_file_no_restore">La eliminación de archivos desde la papelera es permanente. ¿Estás seguro de eliminar?</string>
+    <string name="sure_delete_selected_folder">Loas archivos en esta carpeta serán eliminados. ¿Estás seguro de eliminar ésta carpeta?</string>
+    <string name="sure_delete_selected_one_file">¿Estás seguro de eliminar éste archivo?</string>
+    <string name="sure_export_selected_file">¿Estás seguro de exportar estos archivos?</string>
+    <string name="sure_export_selected_folder">¿Exportar todos los archivos en esta carpeta?</string>
+    <string name="sure_export_selected_one_file">¿Estás seguro de exportar éste archivo?</string>
+    <string name="sure_restore_selected_file">¿Estás seguro de restaurar estos archivos?</string>
+    <string name="sure_restore_selected_folder">¿Restaurar todos los archivos en esta carpeta?</string>
+    <string name="sure_restore_selected_one_file">¿Estás seguro de restaurar éste archivo?</string>
+    <string name="sure_second">OK(%1$d)</string>
+    <string name="system_app">Aplicaciones de Sistema</string>
+    <string name="taobao">Taobao</string>
+    <string name="tap">Pulsación corta</string>
+    <string name="tell_us_bad_places">¿Puedes pasar un tiempo precioso diciéndonos dónde no estás satisfecho?</string>
+    <string name="temp_file_delete_mechanism">Tiempo de borrado de archivos temporales</string>
+    <string name="temp_file_delete_mechanism_msg">Por tu privacidad, el archivo desencriptado temporal será eliminado automáticamente después de que la aplicación sea bloqueada.</string>
+    <string name="tencent_video">Video Tencent</string>
+    <string name="thank_feedback">Gracias por tu retroalimentación.</string>
+    <string name="thanks_five_star">Realmente apreciamos si nos das 5 estrellas en Google Play.</string>
+    <string name="theme">Tema</string>
+    <string name="theme_change">Gestor de temas</string>
+    <string name="theme_change_explanation">Personaliza la interfaz de usuario a tu gusto</string>
+    <string name="theme_manager">Gestor de temas (Premium)</string>
+    <string name="theme_manager_cal">Gestor de temas</string>
+    <string name="three60_picture">Imagenes 360</string>
+    <string name="three_minute">3 minutos</string>
+    <string name="three_time">3 Veces</string>
+    <string name="time_password">PIN de hora</string>
+    <string name="time_password_explanation">La contraseña de desbloqueo será la hora actual del sistema. Si la hora actual es 12:34, la contraseña será 1234</string>
+    <string name="time_password_is">Tu PIN de hora actual es %1$s</string>
+    <string name="timer_pin_notice">Por favor ten en cuenta que el PIN de hora es un formato de 24 horas. Por ejemplo, si la hora actual es 1:30 pm, entonces la contraseña de desbloqueo es 1330.</string>
+    <string name="tip">Tips</string>
+    <string name="tip_me_how_open_msg">Has encontrado correctamente cómo ingresar a tu Bóveda. ¿Debemos desactivar la sugerencia de recordar?</string>
+    <string name="title">Título</string>
+    <string name="to_rate">CALIFICA</string>
+    <string name="toolbar_dark_theme">Tema oscuro de la barra de menús</string>
+    <string name="top">Parte superior</string>
+    <string name="translate_msg">Agradecemos su ayuda traduciendo la aplicación a diferentes idiomas</string>
+    <string name="transport_list">Lista de transferencia</string>
+    <string name="trash">Papelera</string>
+    <string name="try_again">Inténtalo de nuevo</string>
+    <string name="try_it">PROBAR</string>
+    <string name="turn_off">Si</string>
+    <string name="tutorial">Tutorial</string>
+    <string name="tutorial_reminder">Recordatorio Tutorial</string>
+    <string name="unbind">Desvincular</string>
+    <string name="unbind_account_msg">Después de desvincular, tu cuenta cerrará sesión, ¿Estás seguro de desvincular?</string>
+    <string name="unbind_advanced_account_msg">Después de desvincular, tu cuenta cerrará sesión y todas las características premium serán desactivadas. ¿Estás seguro de desvincular?</string>
+    <string name="unbind_explanation">La misma cuenta solo puede estar registrada en el dispositivo una vez. Por favor desvincula antes de restaurar el dispositivo o iniciar sesión en otro dispositivo.</string>
+    <string name="unbind_explanation_plus">La misma cuenta soporta iniciar sesión en 3 dispositivos al mismo tiempo. Por favor desvincula antes de restaurar el dispositivo.</string>
+    <string name="unbind_simple">DESVINCULAR</string>
+    <string name="unbind_success">Desvinculación exitosa.</string>
+    <string name="unfound_backup_file">No se encontró un archivo de respaldo.</string>
+    <string name="unhide_all">Quitar todas</string>
+    <string name="unhide_all_msg">¿Estás seguro de desocultar todas las aplicaciones y quitarlas de la lista?</string>
+    <string name="unhide_app_failed">Desocultar aplicación falló, por favor asegúrate de haber configurado exitosamente el modo Dueño del dispositivo o que tu dispositivo esta rooteado y ve al gestor de permisos root para autorizar.</string>
+    <string name="unhide_apps_success">%1$d aplicación(es) han sido desocultadas exitosamente y quitadas de la lista.</string>
+    <string name="unhide_first">Por favor desoculta primero.</string>
+    <string name="unhiding">Desocultando…</string>
+    <string name="unhiding_and_removing">Quitando de la lista de ocultas…</string>
+    <string name="unhiding_and_starting">Desocultando e iniciando…</string>
+    <string name="uninstall_app_find_encrypt_file">• Despúes de desinstalar Locked, recupera los archivos encriptados.</string>
+    <string name="uninstall_app_find_encrypt_file_explanation">Mientras no elimines la carpeta que guarda los archivos encriptados (por favor ver la pregunta de arriba \"La ubicación de los archivos encriptados\"), cuando reinstalas Locked, podrás verlos.</string>
+    <string name="uninstall_me">Desinstalar Locked</string>
+    <string name="uninstall_me_msg">Por favor desoculta todas las aplicaciones antes de desinstalar Locked o podrías perderlas.</string>
+    <string name="uninstall_reinstall_retry">"
+Si este error ocurre continuamente, por favor desinstala y reinstala e intenta de nuevo."</string>
+    <string name="unknown_error">Error desconocido.</string>
+    <string name="unlock_mode">Tipo de bloqueo</string>
+    <string name="unlock_mode_gesture">Patrón</string>
+    <string name="unlock_mode_number">PIN</string>
+    <string name="unlock_mode_setting">Tipo de bloqueo</string>
+    <string name="unlock_mode_time">PIN de hora</string>
+    <string name="unlock_mode_time_premium">PIN de hora (Premium)</string>
+    <string name="unlock_wallpaper">Fondo de pantalla de bloqueo</string>
+    <string name="unregister_email">Dirección de correo electrónico no registrada.</string>
+    <string name="update">MEJORAR</string>
+    <string name="update_account">Hazte Premium</string>
+    <string name="update_and_restore_account">Hazte Premium / Restaurar Compras</string>
+    <string name="update_app">Actualizar</string>
+    <string name="update_content">Cambios:</string>
+    <string name="update_now">MEJORAR AHORA</string>
+    <string name="update_to_advanced_account">Hazte Premium</string>
+    <string name="updating_account_info">Actualizando información de la cuenta…</string>
+    <string name="upgrading_database">Actualizando la base de datos…</string>
+    <string name="use_fingerprint_unlock">Usa la huella dactilar para desbloquear</string>
+    <string name="use_fingerprint_unlock_spp">Usa la huella dactilar para desbloquear \"%1$s\"</string>
+    <string name="user_agreement">Términos de Servicio</string>
+    <string name="user_agreement_has_link"><u>Términos de Servicio</u></string>
+    <string name="username_already_exist">El nombre de usuario ya existe.</string>
+    <string name="valid_period">Fecha de expiración：%1$s</string>
+    <string name="validate_by_security_question">Confirmar protección de contraseña</string>
+    <string name="validate_by_security_question2">Confirmar protección de contraseña</string>
+    <string name="validate_security_question">Confirmar protección de contraseña</string>
+    <string name="validate_success_msg">El proceso de validación fue exitoso, la contraseña de desbloqueo ha sido limpiada. Por favor restablécela.</string>
+    <string name="validating">Validando…</string>
+    <string name="verify_email">Enviar correo de verificación</string>
+    <string name="verify_email_msg">"Envía un correo de verificación a la dirección de correo registrada ligada a esta cuenta y toca en el enlace enviado en el correo para verificar tu cuenta.
+
+Después de verificar, toca aquí para actualizar el estatus de verificación."</string>
+    <string name="verify_email_prompt">"Para la seguridad de tu cuenta, hemos enviado un correo de verificación a la cuenta de correo registrada ligada a esta cuenta, toca el enlace enviado en el correo para verificar tu cuenta.
+
+※ Puedes restablecer tu contraseña por correo."</string>
+    <string name="verify_email_success">Correo de verificación enviado exitosamente.</string>
+    <string name="verify_success">Verificación exitosa</string>
+    <string name="verify_success_draw_pattern">Verificación exitosa, por favor dibuja éste patron.</string>
+    <string name="version_update">Buscar Actualizaciones</string>
+    <string name="vibrate_feedback">Retroalimentación táctil</string>
+    <string name="video">Video</string>
+    <string name="video_play_method">Modo de reproducción de video</string>
+    <string name="video_play_method_explanation">Usar el reproductor de video integrado para abrir y reproducir el video</string>
+    <string name="view_app_version">Ver la versión de la aplicación</string>
+    <string name="view_detail">VER DETALLE</string>
+    <string name="view_note">Ver Nota</string>
+    <string name="view_now">VER AHORA</string>
+    <string name="view_tutorial">View Tutorial</string>
+    <string name="vip_function_explanation">Sin publicidad, Características poderosas, ¡Más seguro!</string>
+    <string name="visit_site">VISITE EL SITIO</string>
+    <string name="volunteers">Voluntarios</string>
+    <string name="wait_operation_complete">Por favor espera a que se complete la operación actual.</string>
+    <string name="waring">Tips</string>
+    <string name="warm_tip">Tips</string>
+    <string name="warm_tips_msg">Para asegurar el uso estable de la característica \"%1$s\", por favor agrega Locked a la lista blanca de limpieza de la pantalla de bloqueo y no limpies la aplicación y permite que la aplicación auto inicie.</string>
+    <string name="watermark_label_prefix">AdMob -</string>
+    <string name="we_chat">WeChat</string>
+    <string name="wechat__reward">Vía WeChat</string>
+    <string name="welcome_aboard">¡Bienvenido a bordo!</string>
+    <string name="welcome_to_privacysafe">Bienvenido a Locked</string>
+    <string name="why_not_app_direct_pay">¿Por que no se puede pagar directamente en la aplicación?</string>
+    <string name="why_not_app_direct_pay_explanation">As Alipay and some of the provisions of the policy, use Alipay in the app, must be registered enterprises and provide a year of commercial leasing contract (office). And Locked are adhere to the small and beautiful studio form of operation from the beginning of the establishment, there is no other burden of other costs. So we use the form of transfer for users to upgrade account. You can rest assured, please confirm our official alipay, see below:</string>
+    <string name="with"> y </string>
+    <string name="word_count">Conteo:%1$d</string>
+    <string name="xposed_abnormal">Inactivado</string>
+    <string name="xposed_abnormal_msg">"El módulo \"One Vision\" no está activado y las siguientes características no funcionarán normalmente： 
+
+\"Bloqueo de aplicación\"、\"Defensa de Instalación/Desinstalación\" 
+
+ Por favor activa el módulo One Vision en el instalador Xposed y reinicia el dispositivo. Si no funciona, asegúrate de no tener alguna restricción en el instalador Xposed e intenta volver marcar activo y reiniciar. 
+※ Desactiva el interruptor de la característica correspondiente, este mensaje no volverá a aparecer."</string>
+    <string name="yes">Si</string>
+    <string name="youku">Youku</string>
+    <string name="your_email_already_verified">Tu cuenta ha sido verificada.</string>
+    <string name="your_password_is">Tu contraseña es %1$s</string>
+    <string name="your_password_will_be_send">"Tu contraseña será enviada a la siguiente dirección de correo electrónico.
+
+%1$s"</string>
+    <string name="your_pattern">"Tu contraseña es %1$s.
+
+Tips: Los puntos del patrón están ordenados de %2$d a %3$d."</string>
+    <string name="your_timer_password">"Tu contraseña es la hora actual del sistema. 
+Tips： Por favor ten en cuenta que PIN de hora es en formato de 24 horas. Por ejemplo, si la hora actual es 1:30 pm, entonces la contraseña de desbloqueo es 1330."</string>
+    <string name="your_timer_password_reverse">"Tu contraseña es la hora actual del sistema invertida (Si la hora actual es 12:34, la contraseña es 4321). 
+Nota: Por favor ten en cuenta que PIN de hora es en formato de 24 horas. Por ejemplo, si la hora actual es 1:30 pm, entonces la contraseña de desbloqueo es 1330."</string>
+    <string name="zoom">Enfocar</string>
+</resources>

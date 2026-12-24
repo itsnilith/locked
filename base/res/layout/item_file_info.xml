@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/background" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:padding="15.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+      xmlns:android="http://schemas.android.com/apk/res/android">
+        <FrameLayout android:id="@id/file_iv_flyt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_alignParentStart="true">
+            <ImageView android:id="@id/file_iv" android:layout_width="50.0dip" android:layout_height="50.0dip" android:scaleType="centerCrop" />
+            <ImageView android:layout_gravity="center" android:id="@id/video_icon_iv" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_video_large" />
+            <View android:background="@color/night_mask" android:layout_width="50.0dip" android:layout_height="50.0dip" />
+            <ImageView android:id="@id/file_selected_iv" android:visibility="gone" android:layout_width="50.0dip" android:layout_height="50.0dip" />
+        </FrameLayout>
+        <TextView android:textSize="@dimen/small2" android:textColor="@color/primary_text" android:layout_gravity="end" android:id="@id/file_size_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_marginStart="@dimen/item_margin" android:layout_marginEnd="@dimen/item_margin" android:layout_alignParentEnd="true" />
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_marginStart="15.0dip" android:layout_marginEnd="38.0dip" android:layout_toStartOf="@id/file_size_tv" android:layout_toEndOf="@id/file_iv_flyt">
+            <TextView android:textSize="@dimen/big_small2" android:textColor="@color/primary_text" android:ellipsize="middle" android:id="@id/file_name_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+            <TextView android:textSize="@dimen/micro" android:textColor="@color/secondary_text" android:ellipsize="end" android:id="@id/file_create_time_tv" android:paddingTop="2.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" />
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

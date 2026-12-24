@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:text="第" style="@style/welcome_title" />
+    <TextView android:text="二" style="@style/welcome_title" />
+    <TextView android:text="空" style="@style/welcome_title" />
+    <TextView android:text="间" style="@style/welcome_title" />
+</merge>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingTop="10.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingStart="20.0dip" android:paddingEnd="20.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:layout_marginBottom="5.0dip" android:layout_marginStart="5.0dip" android:layout_marginEnd="5.0dip">
+        <TextView android:textSize="@dimen/small" android:textColor="@color/secondary_text" android:id="@id/size_title_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/size" />
+        <SeekBar android:id="@id/size_sb" android:layout_width="0.0dip" android:layout_height="wrap_content" android:max="24" android:layout_weight="1.0" android:layout_marginStart="5.0dip" android:layout_marginEnd="5.0dip" />
+        <TextView android:textSize="@dimen/small" android:textColor="@color/secondary_text" android:id="@id/size_tv" android:layout_width="40.0dip" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dip" android:layout_marginBottom="5.0dip" android:layout_marginStart="5.0dip" android:layout_marginEnd="5.0dip">
+        <TextView android:textSize="@dimen/small" android:textColor="@color/secondary_text" android:id="@id/line_space_title_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/line_space" />
+        <SeekBar android:id="@id/line_space_sb" android:layout_width="0.0dip" android:layout_height="wrap_content" android:max="98" android:layout_weight="1.0" android:layout_marginStart="5.0dip" android:layout_marginEnd="5.0dip" />
+        <TextView android:textSize="@dimen/small" android:textColor="@color/secondary_text" android:id="@id/line_space_tv" android:layout_width="40.0dip" android:layout_height="wrap_content" />
+    </LinearLayout>
+</LinearLayout>

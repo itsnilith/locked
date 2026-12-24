@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableRow>
+    <Button style="@style/number_password_tv" />
+    <Space style="@style/number_password_space" />
+    <Button style="@style/number_password_tv" />
+    <Space style="@style/number_password_space" />
+    <Button style="@style/number_password_tv" />
+</TableRow>

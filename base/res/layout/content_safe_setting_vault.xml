@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/unlock_mode_setting_group" style="@style/common_setting_rlyt">
+        <ImageView style="@style/common_setting_extend_iv" />
+        <TextView android:text="@string/unlock_mode_setting" style="@style/common_setting_single_title_tv" />
+    </RelativeLayout>
+    <View style="@style/common_setting_divider" />
+    <RelativeLayout android:id="@id/security_question_setting_group" style="@style/common_setting_rlyt">
+        <ImageView style="@style/common_setting_extend_iv" />
+        <TextView android:text="@string/security_question_set" style="@style/common_setting_single_title_tv" />
+    </RelativeLayout>
+    <View style="@style/common_setting_divider" />
+    <RelativeLayout android:id="@id/recovery_email_setting_group" style="@style/common_setting_rlyt">
+        <ImageView style="@style/common_setting_extend_iv" />
+        <TextView android:text="@string/password_recovery" style="@style/common_setting_single_title_tv" />
+    </RelativeLayout>
+    <View style="@style/common_setting_divider" />
+    <RelativeLayout android:id="@id/screen_off_action_group" style="@style/common_setting_rlyt">
+        <ImageView style="@style/common_setting_extend_iv" />
+        <TextView android:text="@string/screen_off_action" style="@style/common_setting_title_tv" />
+        <TextView android:id="@id/current_screen_off_action_tv" style="@style/common_setting_detail_right_tv" />
+        <TextView android:text="@string/screen_off_action_explanation" android:layout_toStartOf="@id/current_screen_off_action_tv" style="@style/common_setting_detail_tv" />
+    </RelativeLayout>
+    <View style="@style/common_setting_divider" />
+    <RelativeLayout android:id="@id/temp_file_delete_mechanism_group" style="@style/common_setting_rlyt">
+        <ImageView android:id="@id/common_setting_extension_iv" style="@style/common_setting_extend_iv" />
+        <TextView android:text="@string/temp_file_delete_mechanism" style="@style/common_setting_title_tv" />
+        <TextView android:id="@id/temp_file_delete_mechanism_tv" android:layout_toStartOf="@id/common_setting_extension_iv" style="@style/common_setting_detail_tv" />
+    </RelativeLayout>
+    <View style="@style/common_setting_divider" />
+</LinearLayout>

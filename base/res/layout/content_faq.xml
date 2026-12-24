@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@id/dial_open_fail_group" style="@style/faq_rlyt">
+            <ImageView android:id="@id/dial_open_fail_iv" style="@style/faq_iv" />
+            <TextView android:id="@id/dial_open_fail_tv" android:text="@string/dial_open_fail" android:layout_toStartOf="@id/dial_open_fail_iv" style="@style/faq_tv" />
+        </RelativeLayout>
+        <include layout="@layout/divider_my" />
+        <LinearLayout android:id="@id/dial_open_fail_explanation_group" style="@style/faq_explanation_llyt">
+            <TextView android:id="@id/dial_open_fail_explanation_tv" android:text="@string/faq_dial_open_fail_explanation" style="@style/faq_explanation_tv" />
+            <include layout="@layout/divider_my" />
+        </LinearLayout>
+        <RelativeLayout android:id="@id/app_lock_fail_group" style="@style/faq_rlyt">
+            <ImageView android:id="@id/app_lock_fail_iv" style="@style/faq_iv" />
+            <TextView android:id="@id/app_lock_fail_tv" android:text="@string/app_lock_fail" android:layout_toStartOf="@id/app_lock_fail_iv" style="@style/faq_tv" />
+        </RelativeLayout>
+        <include layout="@layout/divider_my" />
+        <LinearLayout android:id="@id/app_lock_fail_explanation_group" style="@style/faq_explanation_llyt">
+            <TextView android:id="@id/app_lock_fail_explanation_tv" android:text="@string/app_lock_fail_explanation" style="@style/faq_explanation_tv" />
+            <include layout="@layout/divider_my" />
+        </LinearLayout>
+        <RelativeLayout android:id="@id/intruder_shoot_not_capture_group" style="@style/faq_rlyt">
+            <ImageView android:id="@id/intruder_shoot_not_capture_iv" style="@style/faq_iv" />
+            <TextView android:id="@id/intruder_shoot_not_capture_tv" android:text="@string/intruder_shoot_not_capture" android:layout_toStartOf="@id/intruder_shoot_not_capture_iv" style="@style/faq_tv" />
+        </RelativeLayout>
+        <include layout="@layout/divider_my" />
+        <LinearLayout android:id="@id/intruder_shoot_not_capture_explanation_group" style="@style/faq_explanation_llyt">
+            <TextView android:id="@id/intruder_shoot_not_capture_explanation_tv" android:text="@string/intruder_shoot_not_capture_explanation" style="@style/faq_explanation_tv" />
+            <include layout="@layout/divider_my" />
+        </LinearLayout>
+        <RelativeLayout android:id="@id/app_unable_uninstall_group" style="@style/faq_rlyt">
+            <ImageView android:id="@id/app_unable_uninstall_iv" style="@style/faq_iv" />
+            <TextView android:id="@id/app_unable_uninstall_tv" android:text="@string/app_unable_uninstall" android:layout_toStartOf="@id/app_unable_uninstall_iv" style="@style/faq_tv" />
+        </RelativeLayout>
+        <include layout="@layout/divider_my" />
+        <LinearLayout android:id="@id/app_unable_uninstall_explanation_group" style="@style/faq_explanation_llyt">
+            <TextView android:id="@id/app_unable_uninstall_explanation_tv" android:text="@string/app_unable_uninstall_explanation" style="@style/faq_explanation_tv" />
+            <include layout="@layout/divider_my" />
+        </LinearLayout>
+        <RelativeLayout android:id="@id/encrypt_file_storage_path_group" style="@style/faq_rlyt">
+            <ImageView android:id="@id/encrypt_file_storage_path_iv" style="@style/faq_iv" />
+            <TextView android:id="@id/encrypt_file_storage_path_tv" android:text="@string/encrypt_file_storage_path" android:layout_toStartOf="@id/encrypt_file_storage_path_iv" style="@style/faq_tv" />
+        </RelativeLayout>
+        <include layout="@layout/divider_my" />
+        <LinearLayout android:id="@id/encrypt_file_storage_path_explanation_group" style="@style/faq_explanation_llyt">
+            <TextView android:id="@id/encrypt_file_storage_path_explanation_tv" android:text="@string/encrypt_file_storage_path_explanation" style="@style/faq_explanation_tv" />
+            <include layout="@layout/divider_my" />
+        </LinearLayout>
+        <RelativeLayout android:id="@id/change_mobile_group" style="@style/faq_rlyt">
+            <ImageView android:id="@id/change_mobile_iv" style="@style/faq_iv" />
+            <TextView android:id="@id/change_mobile_tv" android:text="@string/change_mobile" android:layout_toStartOf="@id/change_mobile_iv" style="@style/faq_tv" />
+        </RelativeLayout>
+        <include layout="@layout/divider_my" />
+        <LinearLayout android:id="@id/change_mobile_explanation_group" style="@style/faq_explanation_llyt">
+            <TextView android:id="@id/change_mobile_explanation_tv" android:text="@string/change_mobile_explanation" style="@style/faq_explanation_tv" />
+            <include layout="@layout/divider_my" />
+        </LinearLayout>
+        <RelativeLayout android:id="@id/uninstall_app_find_encrypt_file_group" style="@style/faq_rlyt">
+            <ImageView android:id="@id/uninstall_app_find_encrypt_file_iv" style="@style/faq_iv" />
+            <TextView android:id="@id/uninstall_app_find_encrypt_file_tv" android:text="@string/uninstall_app_find_encrypt_file" android:layout_toStartOf="@id/uninstall_app_find_encrypt_file_iv" style="@style/faq_tv" />
+        </RelativeLayout>
+        <include layout="@layout/divider_my" />
+        <LinearLayout android:id="@id/uninstall_app_find_encrypt_file_explanation_group" style="@style/faq_explanation_llyt">
+            <TextView android:id="@id/uninstall_app_find_encrypt_file_explanation_tv" android:text="@string/uninstall_app_find_encrypt_file_explanation" style="@style/faq_explanation_tv" />
+            <include layout="@layout/divider_my" />
+        </LinearLayout>
+        <RelativeLayout android:id="@id/file_prevent_lose_way_group" style="@style/faq_rlyt">
+            <ImageView android:id="@id/file_prevent_lose_way_iv" style="@style/faq_iv" />
+            <TextView android:id="@id/file_prevent_lose_way_tv" android:text="@string/file_prevent_lose_way" android:layout_toStartOf="@id/file_prevent_lose_way_iv" style="@style/faq_tv" />
+        </RelativeLayout>
+        <include layout="@layout/divider_my" />
+        <LinearLayout android:id="@id/file_prevent_lose_way_explanation_group" style="@style/faq_explanation_llyt">
+            <TextView android:id="@id/file_prevent_lose_way_explanation_tv" android:text="@string/file_prevent_lose_way_explanation" style="@style/faq_explanation_tv" />
+            <include layout="@layout/divider_my" />
+        </LinearLayout>
+        <RelativeLayout android:id="@id/encrypt_decrypt_time_slow_group" style="@style/faq_rlyt">
+            <ImageView android:id="@id/encrypt_decrypt_time_slow_iv" style="@style/faq_iv" />
+            <TextView android:id="@id/encrypt_decrypt_time_slow_tv" android:text="@string/encrypt_decrypt_time_slow" android:layout_toStartOf="@id/encrypt_decrypt_time_slow_iv" style="@style/faq_tv" />
+        </RelativeLayout>
+        <include layout="@layout/divider_my" />
+        <LinearLayout android:id="@id/encrypt_decrypt_time_slow_explanation_group" style="@style/faq_explanation_llyt">
+            <TextView android:id="@id/encrypt_decrypt_time_slow_explanation_tv" android:text="@string/encrypt_decrypt_time_slow_explanation" style="@style/faq_explanation_tv" />
+            <include layout="@layout/divider_my" />
+        </LinearLayout>
+        <RelativeLayout android:id="@id/account_info_can_not_update_group" style="@style/faq_rlyt">
+            <ImageView android:id="@id/account_info_can_not_update_iv" style="@style/faq_iv" />
+            <TextView android:id="@id/account_info_can_not_update_tv" android:text="@string/account_info_can_not_update" android:layout_toStartOf="@id/account_info_can_not_update_iv" style="@style/faq_tv" />
+        </RelativeLayout>
+        <include layout="@layout/divider_my" />
+        <LinearLayout android:id="@id/account_info_can_not_update_explanation_group" style="@style/faq_explanation_llyt">
+            <TextView android:id="@id/account_info_can_not_update_explanation_tv" android:text="@string/account_info_can_not_update_explanation" style="@style/faq_explanation_tv" />
+            <include layout="@layout/divider_my" />
+        </LinearLayout>
+        <RelativeLayout android:id="@id/accessibility_switch_close_group" style="@style/faq_rlyt">
+            <ImageView android:id="@id/accessibility_switch_close_iv" style="@style/faq_iv" />
+            <TextView android:id="@id/accessibility_switch_close_tv" android:text="@string/accessibility_switch_close" android:layout_toStartOf="@id/accessibility_switch_close_iv" style="@style/faq_tv" />
+        </RelativeLayout>
+        <include layout="@layout/divider_my" />
+        <LinearLayout android:id="@id/accessibility_switch_close_explanation_group" style="@style/faq_explanation_llyt">
+            <TextView android:id="@id/accessibility_switch_close_explanation_tv" android:text="@string/accessibility_switch_close_explanation" style="@style/faq_explanation_tv" />
+            <include layout="@layout/divider_my" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

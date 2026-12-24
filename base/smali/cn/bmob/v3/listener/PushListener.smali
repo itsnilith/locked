@@ -1,0 +1,48 @@
+.class public abstract Lcn/bmob/v3/listener/PushListener;
+.super Lcn/bmob/v3/listener/BmobCallback1;
+.source "Proguard"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcn/bmob/v3/listener/BmobCallback1<",
+        "Lcn/bmob/v3/exception/BmobException;",
+        ">;"
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lcn/bmob/v3/listener/BmobCallback1;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public abstract done(Lcn/bmob/v3/exception/BmobException;)V
+.end method
+
+.method public bridge synthetic done(Ljava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    check-cast p1, Lcn/bmob/v3/exception/BmobException;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1}, Lcn/bmob/v3/listener/PushListener;->done(Lcn/bmob/v3/exception/BmobException;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method

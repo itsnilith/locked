@@ -1,0 +1,40 @@
+.class public final synthetic Le72;
+.super Ljava/lang/Object;
+.source "Proguard"
+
+# interfaces
+.implements Ljava/util/Comparator;
+
+
+# instance fields
+.field public final synthetic Wwwwwwwwwwwwwwwwwwww:Lnet/pubnative/lite/sdk/vpaid/models/vpaid/AdSpotDimensions;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lnet/pubnative/lite/sdk/vpaid/models/vpaid/AdSpotDimensions;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Le72;->Wwwwwwwwwwwwwwwwwwww:Lnet/pubnative/lite/sdk/vpaid/models/vpaid/AdSpotDimensions;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
+    .locals 1
+
+    iget-object v0, p0, Le72;->Wwwwwwwwwwwwwwwwwwww:Lnet/pubnative/lite/sdk/vpaid/models/vpaid/AdSpotDimensions;
+
+    check-cast p1, Lnet/pubnative/lite/sdk/vpaid/models/vast/MediaFile;
+
+    check-cast p2, Lnet/pubnative/lite/sdk/vpaid/models/vast/MediaFile;
+
+    invoke-static {v0, p1, p2}, Lnet/pubnative/lite/sdk/vpaid/response/VastProcessor;->Wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww(Lnet/pubnative/lite/sdk/vpaid/models/vpaid/AdSpotDimensions;Lnet/pubnative/lite/sdk/vpaid/models/vast/MediaFile;Lnet/pubnative/lite/sdk/vpaid/models/vast/MediaFile;)I
+
+    move-result p1
+
+    return p1
+.end method

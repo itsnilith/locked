@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="operate_folder">
+        <item>إعادة تسمية</item>
+        <item>حذف</item>
+        <item>إستعادة</item>
+        <item>نقل</item>
+        <item>تصدير</item>
+        <item>وضع غطاء</item>
+    </string-array>
+    <string-array name="operate_folder_child_empty">
+        <item>إعادة تسمية</item>
+        <item>حذف</item>
+    </string-array>
+    <string-array name="operate_hide_app">
+        <item>تشغيل</item>
+        <item>إخفاء</item>
+        <item>حذف من القائمة</item>
+        <item>إنشاء إختصار على سطح المكتب</item>
+        <item>أضف إلى المشترك</item>
+        <item>معلومات التطبيق</item>
+    </string-array>
+    <string-array name="operate_hide_app_sort_mode">
+        <item>تشغيل</item>
+        <item>إخفاء</item>
+        <item>حذف من القائمة</item>
+        <item>إنشاء إختصار على سطح المكتب</item>
+        <item>معلومات التطبيق</item>
+    </string-array>
+    <string-array name="operate_hide_app_unlove">
+        <item>تشغيل</item>
+        <item>إخفاء</item>
+        <item>حذف من القائمة</item>
+        <item>إنشاء إختصار على سطح المكتب</item>
+        <item>إلغاء من المشترك</item>
+        <item>معلومات التطبيق</item>
+    </string-array>
+    <string-array name="operate_unhide_app">
+        <item>تشغيل</item>
+        <item>إظهار</item>
+        <item>حذف من القائمة</item>
+        <item>إنشاء إختصار على سطح المكتب</item>
+        <item>أضف إلى المشترك</item>
+        <item>معلومات التطبيق</item>
+    </string-array>
+    <string-array name="operate_unhide_app_sort_mode">
+        <item>تشغيل</item>
+        <item>إظهار</item>
+        <item>حذف من القائمة</item>
+        <item>إنشاء إختصار على سطح المكتب</item>
+        <item>معلومات التطبيق</item>
+    </string-array>
+    <string-array name="operate_unhide_app_unlove">
+        <item>تشغيل</item>
+        <item>إظهار</item>
+        <item>حذف من القائمة</item>
+        <item>إنشاء إختصار على سطح المكتب</item>
+        <item>إلغاء من المشترك</item>
+        <item>معلومات التطبيق</item>
+    </string-array>
+</resources>

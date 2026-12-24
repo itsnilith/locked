@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/root_layout"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/appbar_layout" />
+    <RelativeLayout android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:layout_marginBottom="20.0dip" android:layout_marginStart="30.0dip" android:layout_marginEnd="30.0dip">
+        <ImageView android:id="@id/account_avatar_iv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="16.0dip" android:src="@mipmap/ic_logo_vip" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="@dimen/big_small" android:textColor="@color/secondary_text" android:id="@id/account_name_tv" android:tag="@string/ignore_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/vip_function_explanation" android:layout_below="@id/account_avatar_iv" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="@dimen/small" android:textColor="@color/colorAccent" android:id="@id/free_update_tv" android:tag="@string/no_ignore_color" android:padding="10.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/free_trial" android:layout_below="@id/account_name_tv" android:layout_centerHorizontal="true" android:paddingStart="@dimen/item_margin" android:paddingEnd="@dimen/item_margin" />
+    </RelativeLayout>
+    <include layout="@layout/fragment_update_advanced_account" />
+</LinearLayout>

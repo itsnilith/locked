@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" style="@style/root_layout">
+    <include layout="@layout/appbar_layout" />
+    <ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:paddingTop="24dp" android:paddingBottom="26dp" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_behavior="@string/appbar_scrolling_view_behavior" android:paddingStart="20dp" android:paddingEnd="20dp">
+            <RelativeLayout android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:background="@drawable/locked_surface_card" android:padding="18dp" android:layout_marginTop="12dp">
+                <TextView android:textSize="14sp" android:textColor="@color/secondary_text" android:id="@id/question_title_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/question" app:fontFamily="@font/inter_semibold" android:fontFamily="@font/inter_semibold" />
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dip" android:layout_below="@id/question_title_tv">
+                    <RelativeLayout android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="16sp" android:textColor="@color/primary_text" android:id="@id/question_content_tv" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/my_birthday" app:fontFamily="@font/inter_medium" android:fontFamily="@font/inter_medium" android:minHeight="48dp" android:gravity="center_vertical" android:layout_toStartOf="@id/question_select_iv" />
+                        <ImageView android:id="@id/question_select_iv" android:layout_width="48dp" android:layout_height="48dp" android:src="@mipmap/ic_action_back" android:layout_centerInParent="true" android:layout_alignParentEnd="true" android:padding="13dp" android:tint="@color/primary_text" android:contentDescription="@string/question" />
+                    </RelativeLayout>
+                    <EditText android:textSize="16sp" android:textColor="@color/primary_text" android:id="@id/question_et" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:hint="@string/enter_question" android:maxLength="50" android:inputType="text" android:textCursorDrawable="@drawable/cursor_et" app:fontFamily="@font/inter_medium" android:fontFamily="@font/inter_medium" android:minHeight="48dp" android:gravity="center_vertical" />
+                </LinearLayout>
+            </RelativeLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:background="@drawable/locked_surface_card" android:padding="18dp">
+                <TextView android:textSize="14sp" android:textColor="@color/secondary_text" android:id="@id/answer_title_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/answer" app:fontFamily="@font/inter_semibold" android:fontFamily="@font/inter_semibold" />
+                <EditText android:textSize="16sp" android:textColor="@color/primary_text" android:id="@id/answer_et" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/less_character50" android:maxLength="50" android:inputType="text" android:textCursorDrawable="@drawable/cursor_et" app:fontFamily="@font/inter_medium" android:fontFamily="@font/inter_medium" android:minHeight="48dp" android:gravity="center_vertical" />
+            </LinearLayout>
+            <TextView android:textSize="14sp" android:textColor="@color/secondary_text" android:gravity="start" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:text="@string/locked_skip_notice" app:fontFamily="@font/inter_regular" android:fontFamily="@font/inter_regular" android:lineSpacingExtra="4dp" android:paddingStart="6dp" android:paddingEnd="6dp" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:baselineAligned="false">
+                <com.google.android.material.button.MaterialButton android:id="@id/pass_btn" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" android:layout_marginStart="6dp" android:layout_marginEnd="6dp" android:text="@string/pass" android:layout_weight="1" android:enabled="true" style="@style/skip_button" android:minHeight="56dp" />
+                <com.google.android.material.button.MaterialButton android:id="@id/next_btn" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" android:layout_marginStart="6dp" android:layout_marginEnd="6dp" android:text="@string/next" android:layout_weight="1" style="@style/common_button2" android:minHeight="56dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

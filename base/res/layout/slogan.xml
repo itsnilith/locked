@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:text="P" style="@style/welcome_title" />
+    <TextView android:text="r" style="@style/welcome_title" />
+    <TextView android:text="i" style="@style/welcome_title" />
+    <TextView android:text="v" style="@style/welcome_title" />
+    <TextView android:text="a" style="@style/welcome_title" />
+    <TextView android:text="c" style="@style/welcome_title" />
+    <TextView android:text="y" style="@style/welcome_title" />
+    <TextView android:text="S" style="@style/welcome_title" />
+    <TextView android:text="a" style="@style/welcome_title" />
+    <TextView android:text="f" style="@style/welcome_title" />
+    <TextView android:text="e" style="@style/welcome_title" />
+</merge>

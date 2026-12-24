@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RadioGroup android:orientation="horizontal" android:id="@id/group_camera" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RadioButton android:id="@id/rb_camera_back" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="后置" />
+        <RadioButton android:id="@id/rb_camera_front" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:text="前置" />
+    </RadioGroup>
+    <RadioGroup android:orientation="horizontal" android:id="@id/group_quality" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RadioButton android:id="@id/rb_quality_high" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="高清" />
+        <RadioButton android:id="@id/rb_quality_normal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:text="普通" />
+    </RadioGroup>
+    <Button android:id="@id/start" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="开始录像" />
+    <Button android:id="@id/end" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="结束录像" />
+    <Button android:id="@id/takephoto" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="拍照" />
+</LinearLayout>

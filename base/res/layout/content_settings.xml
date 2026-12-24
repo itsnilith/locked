@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:padding="16dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="4dp" android:background="@drawable/locked_surface_card" android:layout_marginBottom="14dp" android:elevation="1dp">
+            <TextView android:id="@id/account_info_tv" android:text="@string/account_info" android:drawableStart="@mipmap/ic_settings_account_info" style="@style/settings_single_tv" android:drawableTint="@color/secondary_text" android:drawablePadding="16dp" android:visibility="gone" android:layout_width="0dp" android:layout_height="0dp" />
+            <TextView android:id="@id/common_setting_tv" android:text="@string/common_setting" android:drawableStart="@mipmap/ic_settings_common_setting" style="@style/settings_single_tv" android:drawableTint="@color/secondary_text" android:drawablePadding="16dp" />
+            <TextView android:id="@id/safe_setting_tv" android:text="@string/safe_setting" android:drawableStart="@mipmap/ic_settings_safe_setting" style="@style/settings_single_tv" android:drawableTint="@color/secondary_text" android:drawablePadding="16dp" />
+            <TextView android:id="@id/fake_icon_setting_tv" android:text="@string/fake_icon_setting" android:drawableStart="@mipmap/ic_settings_fake" style="@style/settings_single_tv" android:drawableTint="@color/secondary_text" android:drawablePadding="16dp" android:visibility="gone" android:layout_width="0dp" android:layout_height="0dp" />
+            <TextView android:id="@id/secret_camera_setting_tv" android:text="@string/secret_camera_setting" android:drawableStart="@mipmap/ic_settings_secret_camera" style="@style/settings_single_tv" android:drawableTint="@color/secondary_text" android:drawablePadding="16dp" />
+            <TextView android:id="@id/intruder_tv" android:text="@string/intruder_shoot" android:drawableStart="@mipmap/ic_settings_intruder" style="@style/settings_single_tv" android:drawableTint="@color/secondary_text" android:drawablePadding="16dp" />
+            <TextView android:id="@id/fake_vault_tv" android:text="@string/fake_vault" android:drawableStart="@mipmap/ic_settings_fake_vault" style="@style/settings_single_tv" android:drawableTint="@color/secondary_text" android:drawablePadding="16dp" />
+            <TextView android:id="@id/app_lock_setting_tv" android:text="@string/app_lock_setting" android:drawableStart="@mipmap/ic_settings_app_lock_setting" style="@style/settings_single_tv" android:drawableTint="@color/secondary_text" android:drawablePadding="16dp" />
+            <TextView android:id="@id/app_hide_setting_tv" android:text="@string/app_hide_setting" android:drawableStart="@mipmap/ic_settings_app_hide" style="@style/settings_single_tv" android:drawableTint="@color/secondary_text" android:drawablePadding="16dp" />
+            <TextView android:id="@id/advanced_setting_tv" android:text="@string/advanced_setting" android:drawableStart="@mipmap/ic_settings_advanced_setting" style="@style/settings_single_tv" android:drawableTint="@color/secondary_text" android:drawablePadding="16dp" />
+            <TextView android:id="@id/help_translate_tv" android:visibility="gone" android:text="@string/help_translate_explanation" style="@style/settings_single_tv" android:drawableTint="@color/secondary_text" android:drawablePadding="16dp" android:layout_width="0dp" android:layout_height="0dp" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="4dp" android:background="@drawable/locked_surface_card" android:layout_marginBottom="14dp" android:elevation="1dp">
+            <TextView android:id="@id/restore_and_export_tv" android:visibility="gone" android:text="@string/restore_and_export" android:drawableStart="@mipmap/ic_settings_restore_and_export" style="@style/settings_single_tv" android:drawableTint="@color/secondary_text" android:drawablePadding="16dp" />
+            <TextView android:id="@id/find_lost_file_tv" android:text="@string/find_lost_file" android:drawableStart="@mipmap/ic_settings_find_lost_file" style="@style/settings_single_tv" android:drawableTint="@color/secondary_text" android:drawablePadding="16dp" />
+            <TextView android:id="@id/backup_tv" android:text="@string/backup" android:drawableStart="@mipmap/ic_settings_backup" style="@style/settings_single_tv" android:drawableTint="@color/secondary_text" android:drawablePadding="16dp" />
+            <TextView android:id="@id/change_device_tv" android:text="@string/change_device" android:drawableStart="@mipmap/ic_settings_change_device" style="@style/settings_single_tv" android:drawableTint="@color/secondary_text" android:drawablePadding="16dp" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="4dp" android:background="@drawable/locked_surface_card" android:layout_marginBottom="14dp" android:elevation="1dp">
+            <TextView android:id="@id/change_language_tv" android:text="@string/change_language_contact_us" android:drawableStart="@mipmap/ic_settings_change_language" style="@style/settings_single_tv" android:drawableTint="@color/secondary_text" android:drawablePadding="16dp" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="4dp" android:background="@drawable/locked_surface_card" android:layout_marginBottom="14dp" android:elevation="1dp">
+            <TextView android:id="@id/friend_share_tv" android:text="@string/friend_share" android:drawableStart="@mipmap/ic_settings_friend_share" style="@style/settings_single_tv" android:drawableTint="@color/secondary_text" android:drawablePadding="16dp" />
+            <RelativeLayout android:id="@id/clear_cash_group" style="@style/common_setting_rlyt">
+                <TextView android:text="@string/clear_cash" android:drawablePadding="16dp" android:drawableStart="@mipmap/ic_settings_clear_up" style="@style/common_setting_single_title_tv" />
+                <TextView style="@style/common_setting_detail_right_tv" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/clear_memory_group" style="@style/common_setting_rlyt">
+                <TextView android:text="@string/clear_memory" android:drawablePadding="16dp" android:drawableStart="@mipmap/ic_settings_clear_memory" style="@style/common_setting_single_title_tv" />
+                <TextView android:id="@id/used_memory_tv" style="@style/common_setting_detail_right_tv" />
+            </RelativeLayout>
+            <TextView android:id="@id/file_prevent_lose_tv" android:text="@string/file_prevent_lose" android:drawableStart="@mipmap/ic_settings_file_prevent_lose" style="@style/settings_single_tv" android:drawableTint="@color/secondary_text" android:drawablePadding="16dp" />
+            <TextView android:id="@id/faq_tv" android:text="@string/faq" android:drawableStart="@mipmap/ic_settings_faq" style="@style/settings_single_tv" android:drawableTint="@color/secondary_text" android:drawablePadding="16dp" />
+            <TextView android:id="@id/uninstall_tv" android:text="@string/a_uninstall" android:drawableStart="@mipmap/ic_settings_uninstall" style="@style/settings_single_tv" android:drawableTint="@color/secondary_text" android:drawablePadding="16dp" />
+        </LinearLayout>
+        <TextView android:layout_width="0dp" android:layout_height="0dp" android:id="@id/choose_mode_tv" android:visibility="gone" />
+    </LinearLayout>
+</ScrollView>

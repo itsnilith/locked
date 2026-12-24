@@ -1,0 +1,1256 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="Answer">الجواب</string>
+    <string name="Immediately">لحظة</string>
+    <string name="Information">مهم جدا</string>
+    <string name="_0">0</string>
+    <string name="a_cancel">إلغاء</string>
+    <string name="a_install">تثبيت التطبيق</string>
+    <string name="a_new_user">مستخدم جديد؟</string>
+    <string name="a_no">لا</string>
+    <string name="a_sure">موافق</string>
+    <string name="a_uninstall">إلغاء تثبيت التطبيق</string>
+    <string name="a_yes">نعم</string>
+    <string name="abc_action_bar_home_description">التوجه إلى المنزل</string>
+    <string name="abc_action_bar_up_description">التنقل إلى أعلى</string>
+    <string name="abc_action_menu_overflow_description">خيارات أكثر</string>
+    <string name="abc_action_mode_done">تم</string>
+    <string name="abc_activity_chooser_view_see_all">عرض الكل</string>
+    <string name="abc_activitychooserview_choose_application">اختيار تطبيق</string>
+    <string name="abc_capital_off">إيقاف</string>
+    <string name="abc_capital_on">تفعيل</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">حذف</string>
+    <string name="abc_menu_enter_shortcut_label">enter</string>
+    <string name="abc_menu_function_shortcut_label">Function+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">فضاء</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">القائمة+</string>
+    <string name="abc_search_hint">بحث…</string>
+    <string name="abc_searchview_description_clear">محو طلب البحث</string>
+    <string name="abc_searchview_description_query">طلب بحث</string>
+    <string name="abc_searchview_description_search">البحث</string>
+    <string name="abc_searchview_description_submit">إرسال طلب البحث</string>
+    <string name="abc_searchview_description_voice">بحث صوتي</string>
+    <string name="abc_shareactionprovider_share_with">مشاركة مع</string>
+    <string name="abc_shareactionprovider_share_with_application">مشاركة مع %s</string>
+    <string name="abc_toolbar_collapse_description">تصغير</string>
+    <string name="about">حول</string>
+    <string name="accent_color">اللون البارز</string>
+    <string name="accent_color_explanation">قم بتعيين اللون البارز للثيم المخصص الخاص بك</string>
+    <string name="accent_color_premium">اللون البارز</string>
+    <string name="accessibility_abnormal">إمكانية الوصول غير مفعلة</string>
+    <string name="accessibility_abnormal_msg">"وجدت أن مفتاح إمكانية الوصول قد تم إيقاف تشغيله عن طريق الخطأ ، فقد لا تعمل الميزات التالية بشكل طبيعي： 
+
+\"قفل التطبيق\"、\"حظر التثبيت وإلغاء التثبيت\" 
+
+يرجى تشغيل مفتاح إمكانية الوصول و إضافة التطبيق إلى القائمة البيضاء أثناء تنظيف قفل الشاشة وعدم تنظيف التطبيق والسماح بتشغيل التطبيق تلقائيًا. 
+※قم بإيقاف تشغيل مفتاح الإعداد للميزة المقابلة ، لن تظهر هذه المطالبة بعد الآن."</string>
+    <string name="accessibility_service_description">"الرجاء تمكين الزر في أعلى اليمين. 
+
+بعد تفعيل الخدمة, يمكنك: 
+1.يمكنك إستخدام \"قفل التطبيق\" بشكل طبيعي. 
+2.راقب سلوك تثبيت أو إلغاء تثبيت التطبيق المشكوك فيه. 
+3.سيكون إطلاق Locked من المتصل أكثر استقراراً. 
+لا نستخدمها أبدًا لجمع أي معلومات شخصية! 
+ 
+لضمان استقرار التطبيق، الرجاء إضافة مجلد Locked إلى القائمة البيضاء في تطبيقات التنظيف لضمان عدم حذف المجلد والسماح بتشغيل التطبيق تلقائياً."</string>
+    <string name="account_abnormal">حساب غير طبيعي</string>
+    <string name="account_already_bind">تم ربط الحساب بجهاز آخر ، يرجى إلغاء الربط أولاً.</string>
+    <string name="account_email">رابط البريد الالكتروني</string>
+    <string name="account_expenses_success">تم إعادة شحن حسابك بنجاح.</string>
+    <string name="account_info">معلومات الحساب</string>
+    <string name="account_invalid">تم اكتشاف خلل في حسابك. تم تخفيض هذا الحساب إلى حساب عادي. إذا كان لديك أي اعتراض يرجى الاتصال بنا!</string>
+    <string name="account_or_password_incorrect">الحساب أو الرقم السري غير صالحين</string>
+    <string name="account_password">الرقم السري للحساب</string>
+    <string name="account_status">حالة حسابك</string>
+    <string name="account_update_success">لقد قمت بالترقية إلى النسخة الكاملة بنجاح.</string>
+    <string name="add_app">إضافة تطبيق</string>
+    <string name="add_bookmark">إضافة للمفضلة</string>
+    <string name="add_files_by_share">إضافة الملفات عن طريق المشاركة</string>
+    <string name="add_files_by_share_msg">يمكن إضافة الملفات إلى التطبيق على دفعات من خلال المشاركة في المعرض أو متصفح الملفات.</string>
+    <string name="add_note">ملاحظة جديدة</string>
+    <string name="add_picture">إضافة الصور</string>
+    <string name="add_time">وقت الاضافة:</string>
+    <string name="added_a_bookmark">مفضلة مضافة</string>
+    <string name="address_already_copied">تم نسخ رابط الموقع إلى الحافظة.</string>
+    <string name="advanced_account">النسخة الكاملة</string>
+    <string name="advanced_account_about_to_expired_msg">فترة الصلاحية لمدة %1$d يوم المتبقية, إعادة الشحن الآن؟</string>
+    <string name="advanced_account_expired">النسخة الكاملة منتهية</string>
+    <string name="advanced_account_expired_msg">انتهت مدة صلاحية حسابك المميز ، قم بإعادة الشحن الآن؟</string>
+    <string name="advanced_account_function">هذه النسخة الكاملة المميزة</string>
+    <string name="advanced_account_function_msg">قم بالترقية إلى النسخة الكاملة لاستخدام هذه الميزة وغيرها من المزايا.</string>
+    <string name="advanced_setting">متقدم</string>
+    <string name="advice">الاقتراحات</string>
+    <string name="after_exit_app">بعد الخروج من التطبيق</string>
+    <string name="after_lock">لقد تم حظرك من فتح التطبيق. يرجى المحاولة مرة أخرى في غضون %1$s دقائق.</string>
+    <string name="after_lock_one_minute">لقد تم حظرك من فتح التطبيق. يرجى المحاولة مرة أخرى بعد دقيقة واحدة.</string>
+    <string name="after_lock_one_second">لقد تم حظرك من فتح التطبيق. يرجى المحاولة مرة أخرى بعد ثانية واحدة.</string>
+    <string name="after_lock_second">لقد تم حظرك من فتح التطبيق. يرجى المحاولة مرة أخرى في غضون %1$s ثواني.</string>
+    <string name="after_unlock_update_account">نظرًا لعدم إلغاء تأمين التطبيق ، يرجى إلغاء قفل الحساب ثم ترقيته.</string>
+    <string name="alipay">Alipay</string>
+    <string name="all_encrypted_files_export">سيتم فك تشفير جميع الملفات المشفرة (باستثناء الملفات الموجودة في المحذوفات) وتصديرها إلى المسار Locked/Export في دليل جذر الجهاز. هل أنت متأكد من التصدير؟</string>
+    <string name="all_encrypted_files_restore">سيتم فك تشفير جميع الملفات المشفرة (باستثناء الملفات الموجودة في المحذوفات) واستعادتها إلى المسار الأصلي. هل أنت متأكد من استعادة؟</string>
+    <string name="allow_fingerprint_unlock_fake">السماح بالدخول عن طريق بصمة الإصبع (النسخة الكاملة)</string>
+    <string name="allow_fingerprint_unlock_fake_explanation">يُسمح لبصمات الأصابع بالدخول على التطبيق من الحاسبة</string>
+    <string name="already_copy_result">نسخ نتائج العملية</string>
+    <string name="already_expired">منتهي</string>
+    <string name="already_lifelong_account">أنت بالفعل حسابك \"غير محدود\" !</string>
+    <string name="already_new_version">جارٍ التحقق ، يرجى الانتظار …</string>
+    <string name="already_open">لا</string>
+    <string name="already_pay"><u>هل سبق الشراء؟</u></string>
+    <string name="already_pay_this_produce">لقد اشتريت هذا العنصر بالفعل دون الحاجة إلى شرائه مرة أخرى.</string>
+    <string name="already_register">هل لديك حساب؟</string>
+    <string name="already_verify">التحقق</string>
+    <string name="alter_gesture_password">تغيير نمط إلغاء القفل</string>
+    <string name="alter_login_password">تغيير الرقم السري لتسجيل الدخول</string>
+    <string name="alter_mock_space_number_password">تغيير الكود الوهمي</string>
+    <string name="alter_mock_space_pattern_password">تغيير النمط الوهمي</string>
+    <string name="alter_note">تحرير الملاحظة</string>
+    <string name="alter_number_password">تغيير رمز PIN</string>
+    <string name="alter_open_number">تغيير رقم فتح التطبيق</string>
+    <string name="alter_success">تم تحديث الإعدادات بنجاح</string>
+    <string name="always_use_first">دائما استخدام أول واحد</string>
+    <string name="answer"><b>الجواب:   </b></string>
+    <string name="answer_error">إجابة خاطئة.</string>
+    <string name="anti_lost_notes_msg">للتأكد من عدم فقد ملفاتك أبدًا ، يرجى قراءة \"ملاحظات عدم خسارة الملفات\".</string>
+    <string name="app_already_stop">للإسف, \"%1$s\" توقف.</string>
+    <string name="app_already_stop_mock">للإسف, \"xxx\" توقف.</string>
+    <string name="app_hide">إخفاء تطبيق</string>
+    <string name="app_hide_setting">إخفاء التطبيق</string>
+    <string name="app_intro_done_button">إنهاء</string>
+    <string name="app_intro_skip_button">تخطي</string>
+    <string name="app_list">قائمة التطبيقات</string>
+    <string name="app_lock">قفل التطبيق</string>
+    <string name="app_lock_fake">إخفاء القفل</string>
+    <string name="app_lock_fake_explanation">عرض مربع حوار إيقاف جبري مزيف لمنع الآخرين من محاولة الدخول</string>
+    <string name="app_lock_fake_introduce">إضغط مطولاً على زر \"موافق\"</string>
+    <string name="app_lock_fake_premium">إخفاء القفل (النسخة الكاملة)</string>
+    <string name="app_lock_help_part1">\"قفل التطبيق\" من خلال إمكانية الوصول إلى قفل التطبيقات ، تحتاج إلى التأكد من تشغيل مفتاح إمكانية الوصول والحفاظ على الخلفية قيد التشغيل.</string>
+    <string name="app_lock_help_part2">"قد يتم إيقاف تشغيل مفتاح ميزة إمكانية الوصول بشكل غير متوقع ، يرجى تشغيل مفتاح ميزة إمكانية الوصول. 
+إذا قمت بإعادة فتح مفتاح الوصول ، فلا يزال لا يعمل ، حاول الخروج من التطبيق وإعادة تشغيله. إذا جربت الطريقة أعلاه ، ما زلت لم تحل المشكلة ، فأنت بحاجة إلى إعادة تشغيل جهازك. 
+
+لكي تكون ميزة \"قفل التطبيق\" مستقرة, من المستحسن القيام بما يلي:"</string>
+    <string name="app_lock_help_part3">EMUI：</string>
+    <string name="app_lock_help_part4">"
+『التطبيقات المحمية』 
+1.افتح الإعدادات 
+2.أفتح البطارية 
+3.اضغط قفل تنظيف الشاشة 
+4.ابحث عن التطبيق ، لا تقم بإغلاقه"</string>
+    <string name="app_lock_help_part5">"
+『التشغيل التلقائي للتطبيق』 
+1.افتح الإعدادات 
+2.أفتح التطبيقات 
+3.أبحث عن التطبيق 
+4.انقر فوق الأذونات 
+5.انقر فوق تعيين أذونات فردية 
+6.أفتح التشغيل التلقائي للتطبيق"</string>
+    <string name="app_lock_mechanism">خيار مدة القفل</string>
+    <string name="app_lock_mechanism_10seconds">قفل بعد 10 ثواني</string>
+    <string name="app_lock_mechanism_1minute">قفل بعد دقيقة واحدة</string>
+    <string name="app_lock_mechanism_30seconds">قفل بعد 30 ثانية</string>
+    <string name="app_lock_mechanism_always">قفل في كل مرة عند بدء تشغيل التطبيق</string>
+    <string name="app_lock_mechanism_explanation">بعد قفل الشاشة</string>
+    <string name="app_lock_mechanism_screen_off">بعد قفل الشاشة</string>
+    <string name="app_lock_open_success">تم تمكين تأمين القفل.</string>
+    <string name="app_lock_setting">قفل التطبيق</string>
+    <string name="app_package_name">اسم حزمة التطبيق</string>
+    <string name="app_privacy_policy"><b>سياسة الخصوصية</b></string>
+    <string name="app_restore_path">دليل الجذر بجهازك /Locked/Restore</string>
+    <string name="app_user_agreement"><b>شروط الخدمة</b></string>
+    <string name="app_version">v%1$s</string>
+    <string name="audio">أصوات</string>
+    <string name="authenticate_fingerprinter_abnormal">التعرف على بصمات الأصابع غير طبيعي!</string>
+    <string name="authenticate_fingerprinter_disabled">البصمة لا تستجيب. حاول مرة أخرى في وقت لاحق.</string>
+    <string name="auto">تلقائي</string>
+    <string name="auto_hide_condition">شرط الإخفاء التلقائي</string>
+    <string name="auto_hide_condition_extension">بعد الإخفاء ، توقيت الإخفاء تلقائي</string>
+    <string name="auto_unbind_msg">بالنظر إلى أنه قد تم نسيان الجهاز قبل أن يكون الجهاز الوامض أو تلف الهاتف أو فقده ، إلخ ، يمكن أن يكون كل حساب غير مرتبط 3 مرات دون قيد أو شرط. بعد هذا العدد من المرات ، لن توفر خدمات إلغاء الربط. عدد المتبقي قابلة للحل: %1$d</string>
+    <string name="auto_unbind_msg_downgrade">تم استخدام رقم إلغاء الحجز غير المشروط (3 مرات). الرجاء إلغاء ربط الجهاز القديم أولاً. إذا تابعت إلغاء الربط ، فسيتم تخفيض حسابك إلى حساب عادي. هل أنت متأكد من إلغاء الربط؟</string>
+    <string name="back">رجوع</string>
+    <string name="back_directory">المجلد الأصل</string>
+    <string name="back_directory_c">..</string>
+    <string name="backup">النسخ الاحتياطي</string>
+    <string name="backup_files_regular">• يرجى عمل نسخة احتياطية من بياناتك المشفرة بانتظام لتجنب فقدان البيانات بسبب فقدان الهاتف أو الملفات المشفرة التي يتم حذفها بواسطة تطبيق التنظيف.</string>
+    <string name="backup_more_than_2gb">النسخ الاحتياطي التلقائي يدعم فقط الملفات المشفرة ذات حجم أقل من 2GB. عندما يزيد عن 2 جيجابايت ، يرجى النسخ الاحتياطي يدويا. للحصول على طريقة النسخ الاحتياطي ، يرجى الرجوع إلى ترحيل الأجهزة.</string>
+    <string name="backup_success">تم إجراء النسخ الاحتياطي بنجاح ، يوصى بتحميل ملف النسخ الاحتياطي على قرص الشبكة للمزامنة.</string>
+    <string name="backuping">"معالجة… 
+
+قد يستغرق هذا بضع دقائق. يرجى عدم إيقاف تشغيل الهاتف أو استخدام تطبيقات أخرى."</string>
+    <string name="bargain_sale_content_text">الآن قم بالترقية إلى النسخة الكاملة ، للبيع …</string>
+    <string name="bargain_sale_msg">عرض مدى الحياة معروضة للبيع ، سينتهي العرض قريبًا !!</string>
+    <string name="bargain_sale_title">خصم</string>
+    <string name="before_day">"%d  يوم مضى"</string>
+    <string name="before_half_hour">نصف ساعة مضت</string>
+    <string name="before_hour">"%d  ساعة مضت"</string>
+    <string name="before_month">"%d  شهر مضى"</string>
+    <string name="before_year">"%d  سنة مضت"</string>
+    <string name="binary_system">ثنائي</string>
+    <string name="black_hole_intruduce">يمكن لـ بلاك هول تجميد التطبيقات التي نادراً ما تستخدمها وإخفاء التطبيقات التي لا تريد أن يراها الآخرون.</string>
+    <string name="bottom">أسفل</string>
+    <string name="browser">المتصفح</string>
+    <string name="busy_retry_later">المحاولة مرة أخرى.</string>
+    <string name="camera">كاميرا</string>
+    <string name="can_not_find_file_path">غير قادر على الحصول على مسار الملف.</string>
+    <string name="can_not_open">خطأ ، لا يمكن فتح الإعدادات.</string>
+    <string name="can_not_open_need_manually">لا يمكن فتح الإعدادات ، يرجى فتحه يدويا.</string>
+    <string name="can_not_reset_password_in_future">لا يمكنك إعادة تعيين كلمة المرور إذا تخطيت ذلك. هل أنت متأكد من التخطي؟</string>
+    <string name="can_not_reset_security_question">لا يمكنك إعادة تعيين كلمة المرور لأنك لم تقم بتعيين سؤال الأمان.</string>
+    <string name="can_not_use_function_msg">عذرًا ، هذه الميزة لا تدعم اندرويد6 أو أقل.</string>
+    <string name="can_success">الغاء ناجح</string>
+    <string name="cancel">إلغاء</string>
+    <string name="cancel_device_admin">إلغاء مسؤول الجهاز</string>
+    <string name="cancel_device_admin_msg">بعد ضفطك على \"موافق\", سيتم الافراج عن مسؤول الجهاز تلقائيا. يرجى التأكد من أن جميع التطبيقات غير مخفية قبل الإلغاء.</string>
+    <string name="cancel_grant_request_sd_msg">إلغاء منح التطبيق لتشغيل الملفات في بطاقة الذاكرة ، عندما يتم تشفير الملف ، لن يتم حذف الملف الأصلي تلقائيًا ، تحتاج إلى حذف الملف الأصلي يدويًا.</string>
+    <string name="capture">أخذ صورة</string>
+    <string name="capture_encrypt_to_vault_success">تم تشفير الصورة بنجاح إلى المخزن.</string>
+    <string name="change_application_icon">تغيير أيقونة الحاسبة</string>
+    <string name="change_application_icon_explanation">اختر أيقونة الحاسبة</string>
+    <string name="change_data_completed_msg">اكتمل ترحيل البيانات المشفرة. إذا لم يتم عرض أي بيانات ، يرجى تسجيل الخروج وتسجيل الدخول مرة أخرى.</string>
+    <string name="change_device">ترحيل الجهاز</string>
+    <string name="change_device_msg">"ترحيل الملفات من الجهاز القديم إلى الجهاز الجديد. 
+
+خيار 1 (مستحسن): 
+نسخة احتياطية: 
+انسخ المجلد .locked_vault في دليل جذر الجهاز (إنه مجلد مخفي ، فأنت بحاجة إلى تمكين الخيار لرؤية الملفات المخفية حتى تتمكن من رؤيته ، يرجى ملاحظة أنه يختلف عن مجلد Locked.) إلى جهاز الكمبيوتر الخاص بك أو غيره من وسائط التخزين. 
+استعادة: 
+1.إذا كان جهازك الجديد قد قام بتثبيت Locked ، فيرجى استعادة جميع الملفات أو تصديرها لتجنب فقدها. 
+2.انسخ المجلد .locked_vault إلى الدليل الجذر لجهازك الجديد. 
+3.أعد تشغيل التطبيق. 
+تنطبق الطريقة أعلاه أيضًا على النسخ الاحتياطي واستعادة الجهاز نفسه. 
+
+خيار 2 (يدعم فقط الملفات المشفرة بحجم 2جيجا): 
+نسخ احتياطي: 
+استخدم خيار \"نسخ احتياطي\" في إعدادات التطبيق لإجراء نسخ احتياطي ونسخ ملف النسخ الاحتياطي إلى جهاز الكمبيوتر الخاص بك أو وسائط التخزين الأخرى. 
+استعادة: 
+1.إذا كان جهازك الجديد قد قام بتثبيت Locked ، فيرجى استعادة جميع الملفات أو تصديرها لتجنب فقدها. 
+2.انسخ ملف النسخ الاحتياطي إلى الدليل المطابق للجهاز الجديد. 
+3.استخدم خيار \"استعادة النسخة\" في إعدادات التطبيق لاستعادته."</string>
+    <string name="change_encrypted_files_info_msg">"سيتم تشفير جميع بياناتك المشفرة في هذا الحساب.
+
+قد يستغرق هذا بضع دقائق ، خاصة إذا كان لديك العديد من الملفات الخاصة في هاتفك."</string>
+    <string name="change_icon_success">تم تغيير الايقونة بنجاح</string>
+    <string name="change_icon_success_msg">"1.قد يستغرق استبدال رمز التطبيق لحظات قليلة اعتمادًا على مشغل الهاتف. إذا لم يظهر رمز جديد ، فسيتم إعادة تشغيل الهاتف. 
+
+2.يمكنك بدء هذا التطبيق بدون رمز من إعدادات هاتفك/تطبيقات/الالة الحاسبة/إدارة مساحة التخزين."</string>
+    <string name="change_language">تغيير اللغة</string>
+    <string name="change_language_contact_us">تغيير اللغة</string>
+    <string name="change_name">تغيير اسم المستخدم</string>
+    <string name="change_password_encrypted_files_info_msg">"هل تريد تغيير كلمة المرور وإعادة تشفير جميع البيانات الخاصة بك؟
+
+قد يستغرق هذا بضع دقائق ، خاصةً إذا كان لديك العديد من الملفات الخاصة في هاتفك."</string>
+    <string name="change_restart_apply">ستحدث التغييرات بعد إعادة تشغيل التطبيق.</string>
+    <string name="changing_password_encrypted_files_info_msg">"إعادة تشفير جميع البيانات الخاصة بك.
+
+قد يستغرق هذا بضع دقائق. يرجى عدم إيقاف تشغيل الهاتف أو استخدام تطبيقات أخرى."</string>
+    <string name="cheap_percent_20">حفظ 20%!</string>
+    <string name="cheap_percent_40">حفظ 40%!</string>
+    <string name="cheap_percent_99">حفظ 99%!</string>
+    <string name="check_again">الفحص مجددا</string>
+    <string name="check_google_store_is_open">يرجى التحقق من اتصال الشبكة للتأكد من تثبيت متجر جوجل بلاي وفتحه.</string>
+    <string name="checked_unhandled_order">إذا وجدت أن طلبك لم تتم معالجته ، فالرجاء الانتقال إلى واجهة الدفع ، انقر فوق \"تم الشراء بالفعل؟\".</string>
+    <string name="checking">جارٍ التحقق ، يرجى الانتظار …</string>
+    <string name="clear_cash">حذف الملفات المؤقتة</string>
+    <string name="clear_memory">مسح الذاكرة</string>
+    <string name="clear_up">فارغ</string>
+    <string name="clear_up_intruder">صور المتطفلين فارغ</string>
+    <string name="clear_up_intruder_msg">هل أنت متأكد من مسح جميع صور المتطفلين؟</string>
+    <string name="click_header_login">اضغط على الصورة الرمزية لتسجيل الدخول</string>
+    <string name="click_home">اضغط على زر الصفحة الرئيسية</string>
+    <string name="click_represent_agree">بالضغط على \"التالي\" , انت توافق على</string>
+    <string name="close">إغلاق</string>
+    <string name="close_fake_icon">تعطيل أيقونة التمويه</string>
+    <string name="close_fake_icon_msg">تم تعطيل أيقونة التمويه بنجاح. سيتم تغيير رمز التطبيق في بضع ثوانٍ. إذا لم يتغير الرمز ، فقد تحتاج إلى إعادة تشغيل الجهاز.</string>
+    <string name="close_hide_app_icon">إلغاء إخفاء أيقونة التطبيق</string>
+    <string name="close_hide_app_icon_explanation">تم إلغاء إخفاء رمز التطبيق بنجاح. سيظهر رمز التطبيق على الشاشة الرئيسية في بضع ثوانٍ. إذا لم يظهر الرمز ، فقد تحتاج إلى إعادة تشغيل الجهاز.</string>
+    <string name="close_mock_space_gesture_password">تعطيل النمط الوهمي</string>
+    <string name="close_mock_space_number_password">تعطيل الكود الوهمي</string>
+    <string name="cold">تبريد</string>
+    <string name="color_theme_msg">اختر ثيمات جديدة ، واستمتع بتجربة جديدة تمامًا.</string>
+    <string name="colored_navigation_bar">شريط التنقل الملون</string>
+    <string name="colored_navigation_bar_explanation">سواء كان شريط التنقل في النظام ملونًا أم لا</string>
+    <string name="colorful_theme">ثيم ملون</string>
+    <string name="colors">الألوان</string>
+    <string name="common_google_play_services_enable_button">تفعيل</string>
+    <string name="common_google_play_services_enable_text">‏لن يعمل %1$s ما لم يتم تفعيل خدمات Google Play.</string>
+    <string name="common_google_play_services_enable_title">‏تفعيل خدمات Google Play</string>
+    <string name="common_google_play_services_install_button">تثبيت</string>
+    <string name="common_google_play_services_install_text">‏لن يتم تشغيل %1$s بدون خدمات Google Play، والتي لا تتوفر على جهازك.</string>
+    <string name="common_google_play_services_install_title">‏الحصول على خدمات Google Play</string>
+    <string name="common_google_play_services_notification_channel_name">‏مدى توفّر خدمات Google Play</string>
+    <string name="common_google_play_services_notification_ticker">‏خطأ في خدمات Google Play</string>
+    <string name="common_google_play_services_unknown_issue">‏لدى %1$s مشكلة في خدمات Google Play. يُرجى إعادة المحاولة.</string>
+    <string name="common_google_play_services_unsupported_text">‏لن يتم تشغيل %1$s بدون خدمات Google Play التي لا يوفرها جهازك.</string>
+    <string name="common_google_play_services_update_button">تحديث</string>
+    <string name="common_google_play_services_update_text">‏لن يتم تشغيل %1$s ما لم يتم تحديث خدمات Google Play.</string>
+    <string name="common_google_play_services_update_title">‏تحديث خدمات Google Play</string>
+    <string name="common_google_play_services_updating_text">‏لن يتم تشغيل %1$s بدون خدمات Google Play، والتي يتم تحديثها حاليًا.</string>
+    <string name="common_google_play_services_wear_update_text">‏يجب توفر إصدار جديد من خدمات Google Play. سيتم تحديثها تلقائيًا قريبًا.</string>
+    <string name="common_open_on_phone">فتح على الهاتف</string>
+    <string name="common_setting">عام</string>
+    <string name="common_signin_button_text">تسجل الدخول</string>
+    <string name="common_signin_button_text_long">‏تسجيل الدخول عبر Google</string>
+    <string name="confirm_admin_administrator">يرجى تأكيد ما إذا كان مسؤول الجهاز قد تم تعيينه.</string>
+    <string name="confirm_new_password">إعادة الرقم السري</string>
+    <string name="confirm_new_password_differ">"Confirm password don't match"</string>
+    <string name="confirm_old_pattern">تاكيد النمط المحفوظ</string>
+    <string name="confirm_password">تأكيد كلمة المرور</string>
+    <string name="confirm_password_msg">"أدخل كلمة المرور مرة أخرى واضغط على '=' للتأكيد والدخول في Locked."</string>
+    <string name="confirm_your_password">أكد الرقم السري</string>
+    <string name="confirm_your_pattern">ارسم النمط الخاص بك مرة أخرى للتأكيد</string>
+    <string name="confirming_root">تأكيد ترخيص الرووت …</string>
+    <string name="connect_at_least_4_points">قم بتوصيل 4 نقاط على الأقل</string>
+    <string name="constant">الثوابت</string>
+    <string name="contact_us">اتصل بنا</string>
+    <string name="continue_to">استمر</string>
+    <string name="continue_to_pay">جارَ إعادة الشحن</string>
+    <string name="copy_adb_cmd">نسخ ADB الأوامر</string>
+    <string name="copy_success">تم النسخ بنجاح.</string>
+    <string name="copy_toast_msg">تم نسخ الرابط إلى الحافظة.</string>
+    <string name="create_folder_limit">ملفات مشفرة غير محدودة</string>
+    <string name="create_folder_limit_explanation">لا يوجد حد لعدد الملفات المشفرة التي لديك في نفس الوقت</string>
+    <string name="create_new_folder">مجلد جديد</string>
+    <string name="create_time">وقت الانشاء:</string>
+    <string name="create_time2">أنشئت في：%1$s</string>
+    <string name="create_update_time">"آخر تحديث: %1$s
+أنشئت في: %2$s"</string>
+    <string name="current_encrypt_mode_explanation">تشفير: يقوم بتشفير كل بتات الملف وهو مناسب للملفات الصغيرة عالية الأمان. مخفي: يعالج أسماء الملفات فقط وهو مناسب للملفات الكبيرة منخفضة الأمان.</string>
+    <string name="current_open_number">رقم اللنشر الحالي هو %1$s, أنقر هنا للتغيير.</string>
+    <string name="custom_app_hide_wallpaper">خلفيات مخصصة (النسخة الكاملة)</string>
+    <string name="custom_color">تخصيص لون</string>
+    <string name="custom_define">تخصيص</string>
+    <string name="custom_picture">تخصيص صورة (النسخة الكاملة)</string>
+    <string name="custom_picture_out_of_memory">يتأثر حجم الصورة ، قد يحدث بسهولة تجاوز سعة الذاكرة على الهواتف منخفضة الذاكرة أو عند عدم وجود ذاكرة كافية على الجهاز ، مما يؤدي إلى تعطل التطبيق.</string>
+    <string name="custom_question">تخصيص السؤال</string>
+    <string name="custom_wallpaper">خلفيات مخصصة</string>
+    <string name="custom_wallpaper_explanation">قم بتعيين أي صورة كخلفية لشاشة القفل أو كخلفية لشاشة إخفاء التطبيق</string>
+    <string name="custom_wallpaper_explanation2">تعيين أي صورة كخلفية لشاشة القفل</string>
+    <string name="dark_color">اللون الداكن</string>
+    <string name="dark_theme">الثيم الداكن</string>
+    <string name="day">يوم</string>
+    <string name="day_hour">%1$d يوم %2$d ساعة</string>
+    <string name="days_180">180 يوم</string>
+    <string name="days_30">30 يوم</string>
+    <string name="days_360">سنة واحدة</string>
+    <string name="days_90">90 يوم</string>
+    <string name="days_lifelong">غير محدود</string>
+    <string name="days_lifelong_plus">غير محدود بلس</string>
+    <string name="days_lifelong_update_plus">الترقية إلى النسخة الغير محدودة بلس</string>
+    <string name="decimal_system">عشري</string>
+    <string name="decrypt_file">فك تشفير ملف</string>
+    <string name="decrypt_file_success">%1$d ملفات تم استعادتها بنجاح.</string>
+    <string name="decrypt_one_file_success">تم استعادة ملف واحد بنجاح.</string>
+    <string name="decrypt_restore">إستعادة</string>
+    <string name="decrypt_restore_file_failed">فشل في استعادة الملف! قد يكون المسار الذي يوجد به الملف المصدر للقراءة فقط.</string>
+    <string name="decrypting">جارِ فك التشفير…</string>
+    <string name="default_fragment">التبويب الافتراضي</string>
+    <string name="default_fragment_explanation">تبويب العرض الافتراضي بعد بدء تشغيل التطبيق</string>
+    <string name="default_wallpaper">الخلفية الافتراضية</string>
+    <string name="degrade_to_free_account">تخفيض</string>
+    <string name="degrade_to_free_account_success">لقد تم تخفيض تصنيفك إلى حساب مجاني ، تمت إعادة تعيين جميع المزايا!</string>
+    <string name="delete">حذف</string>
+    <string name="delete_bookmark">حذف مفضلة</string>
+    <string name="delete_bookmark_msg">هل أنت متأكد من حذف هذه المفضلة؟</string>
+    <string name="delete_file">حذف ملف</string>
+    <string name="delete_file_time_day">حذف بعد %1$d أيام</string>
+    <string name="delete_file_time_hour">حذف بعد %1$d ساعات</string>
+    <string name="delete_file_time_minute">حذف بعد %1$d دقائق</string>
+    <string name="delete_file_time_one_day">حذف بعد يوم واحد</string>
+    <string name="delete_file_time_one_hour">حذف بعد ساعة واحدة</string>
+    <string name="delete_file_time_one_minute">حذف بعد دقيقة واحدة</string>
+    <string name="delete_intruder">حذف صور المتطفلين</string>
+    <string name="delete_intruder_msg">هل أنت متأكد من حذف جميع صور المتطفلين؟</string>
+    <string name="delete_multi_file_success">%1$d ملفات تم حذفها بنجاح.</string>
+    <string name="delete_note">حذف الملاحظة</string>
+    <string name="delete_note_msg">هل أنت متأكد من حذف الملاحظات المحددة؟</string>
+    <string name="delete_one_file_success">ملف واحد تم حذفه بنجاح.</string>
+    <string name="delete_origin_file_failed">فشل في حذف الملف \"%1$s\", قد يكون الملف للقراءة فقط</string>
+    <string name="detail">التفاصيل</string>
+    <string name="detection_untreated_order">وجدت أن لديك طلبًا لم تتم معالجته ، يرجى النقر فوق \"تم الشراء بالفعل؟\"</string>
+    <string name="device_available_storage_not_enough">لا توجد مساحة تخزين كافية!</string>
+    <string name="device_no_crop_picture">لا يمكن لجهازك فعل ذلك.</string>
+    <string name="dial_need_unlock">تحتاج إلى فتح بعد الطلب</string>
+    <string name="dial_need_unlock_explanation">تحتاج إلى فتح مرة أخرى بعد بدء تشغيل التطبيق من المسجل</string>
+    <string name="dial_open_request_usage_access_detail">للتأكد من أن بدء التطبيق بدون مشاكل ، يحتاج للوصول إلى إمكانية الوصول ، يرجى النقر فوق موافق للتعيين.</string>
+    <string name="disable_intruder_shoot">تعطيل إلتقاط صورة للمتطفل</string>
+    <string name="divide_by_0">لا يمكن القسمة على 0</string>
+    <string name="do_not_clear_file_use_clear_app">• لا تقم بتنظيف أي ملفات في التطبيق عند استخدام أدوات التنظيف.</string>
+    <string name="do_not_delete_warning">_الملفات الموجودة في هذا الدليل مهمة للغاية من فضلك لا تحذفها!</string>
+    <string name="do_you_like_this_app">هل مثل هذا التطبيق؟</string>
+    <string name="document">مستندات</string>
+    <string name="donate">تبرع</string>
+    <string name="donate_detail">إذا أردت ، يمكنك شراء كوب من القهوة للمطورين~</string>
+    <string name="done">تم</string>
+    <string name="double_click_home">اضغط مزدوجاً على زر الصفحة الرئيسية</string>
+    <string name="double_click_open_app">اضغط مطولاً على العنوان لفتح التطبيق.</string>
+    <string name="download">تنزيل</string>
+    <string name="download_now">تنزيل</string>
+    <string name="download_to_phone">تنزيل إلى الجهاز</string>
+    <string name="draggable">سحب</string>
+    <string name="draw_mock_space_pattern">رسم النمط الوهمي</string>
+    <string name="draw_pattern">ارسم النمط الخاص بك</string>
+    <string name="draw_pattern_unlock_app">ارسم النمط للإلغاء القفل \"%1$s\"</string>
+    <string name="draw_your_pattern">ارسم النمط للإلغاء القفل</string>
+    <string name="edit">تعديل</string>
+    <string name="email">عنوان البريد الإلكتروني</string>
+    <string name="email_already_exist">البريد الإلكتروني مسجل من قبل</string>
+    <string name="email_illegal">عنوان البريد الإلكتروني غير صالح</string>
+    <string name="email_retrieve">بالبريد الالكتروني</string>
+    <string name="email_use">يستخدم البريد الإلكتروني لإعادة تعيين الرقم السري إذا نسيته.</string>
+    <string name="enable_now">تمكين الآن</string>
+    <string name="encrpt_files_prompt">اضغط على الزر لتشفير الصور ومقاطع الفيديو والملفات</string>
+    <string name="encrypt">تشفير</string>
+    <string name="encrypt_file">تشفير ملف</string>
+    <string name="encrypt_file_failed">الملف المشفر مفقود.</string>
+    <string name="encrypt_file_no_exist">لم يتم العثور على ملفات مشفرة.</string>
+    <string name="encrypt_file_storage_path_explanation">يوجد مسار التخزين للملف المشفر في المجلد .locked_vault بدليل جذر جهازك (به مجلد مخفي ، تحتاج إلى تمكين الخيار لرؤية الملفات المخفية حتى تتمكن من رؤيته ، يرجى ملاحظة أنه مختلفة عن مجلد Locked.) ، لا تقم بحذف أي ملفات ضمن هذا المجلد.</string>
+    <string name="encrypt_file_success">%1$d ملفات تم تشفيرها بنجاح.</string>
+    <string name="encrypt_folder">تشفير المجلد</string>
+    <string name="encrypt_folder_explanation">يمكن تشفير المجلد مباشرة</string>
+    <string name="encrypt_mode">حدد وضع التشفير</string>
+    <string name="encrypt_mode_detail">وضع التشفير：</string>
+    <string name="encrypt_one_file_success">ملف واحد تم تشفيره بنجاح.</string>
+    <string name="encrypt_picture_folder">تشفير المجلد</string>
+    <string name="encrypt_picture_folder_msg">سيتم تشفير الصور في هذا المجلد. هل أنت متأكد من تشفير هذه الصور؟</string>
+    <string name="encrypt_sd_files">تشفير الملفات في بطاقة الذاكرة</string>
+    <string name="encrypt_sd_files_msg">يرجى اختيار الدليل الجذر لبطاقة الذاكرة لمنح التطبيق لتشغيل الملفات في بطاقة الذاكرة.</string>
+    <string name="encrypt_to_vault">تشفير إلى المخزن</string>
+    <string name="encrypting">جارِ التشفير…</string>
+    <string name="enquiry_every_time">السؤال دوماً</string>
+    <string name="enter_4digit_password">الرجاء إدخال كلمة المرور من 4 إلى 8 أرقام.</string>
+    <string name="enter_edit_mode_prompt">الضغط مطولا للدخول في وضع التحرير</string>
+    <string name="enter_question">يرجى إدخال سؤالك</string>
+    <string name="enter_select_file_mode_prompt">اضغط لفترة طويلة أو اضغط على الأيقونة لتحديد الملف</string>
+    <string name="error">خطأ!</string>
+    <string name="error_click_already_pay">خطأ ، يرجى النقر فوق \"تم الشراء بالفعل؟\" لاحقًا.</string>
+    <string name="error_msg">خطأ: %1$s</string>
+    <string name="error_password">PIN:%1$s</string>
+    <string name="error_password_input_time">رقم سري غير صحيح</string>
+    <string name="error_pattern">نمط غير صحيح</string>
+    <string name="error_retry_later">خطأ, الرجاء المحاولة لاحقاً.</string>
+    <string name="error_title">خطأ</string>
+    <string name="exit">خروج</string>
+    <string name="exit_app">هل أنت متأكد من الخروج من التطبيق؟</string>
+    <string name="exit_app_delete">احذف الملفات المؤقتة للتشفير ، بعد الخروج من التطبيق</string>
+    <string name="exit_ask">تأكيد الخروج من التطبيق</string>
+    <string name="exit_ask_explanation">أكد بالضغط على الزر السابق للخروج من التطبيق</string>
+    <string name="exit_browser_msg">هل أنت متأكد من الخروج من المتصفح؟</string>
+    <string name="exiting">إنهاء …</string>
+    <string name="export">تصدير</string>
+    <string name="export_file">تصدير ملف</string>
+    <string name="export_file_before_change_mobile">• تذكر أن تقوم بنسخ ملفاتك احتياطيًا قبل إعادة ضبط المصنع أو التغيير إلى جهاز جديد.</string>
+    <string name="export_file_failed">فشل في التصدير.</string>
+    <string name="export_file_success">%1$d ملفات تم فك تشفيرها وتصديرها إلى المسار Locked/Export في الدليل الجذري للجهاز.</string>
+    <string name="export_one_file_success">ملف واحد تم فك تشفيره وتصديره إلى المسار Locked/Export في الدليل الجذري للجهاز.</string>
+    <string name="fade">تلاشي</string>
+    <string name="fake_calculator">آلة حاسبة</string>
+    <string name="fake_calculator_icon_explanation">تبديل \"Locked\" كـ a \"Calculator\"</string>
+    <string name="fake_icon">أيقونة التمويه</string>
+    <string name="fake_icon_explanation">تبديل \"Locked\" كـ a \"Converter\"</string>
+    <string name="fake_icon_premium">أيقونة التمويه (النسخة الكاملة)</string>
+    <string name="fake_icon_premium_explanation">تبديل \"Locked\" كـ a \"BlackHole\"</string>
+    <string name="fake_icon_setting">أيقونة مزيفه</string>
+    <string name="fake_lock_unlock">اقفال زر الاقفال المزيف</string>
+    <string name="fake_lock_unlock_explanation">تحتاج إلى الفتح مرة أخرى بعد فتح القفل المزيف</string>
+    <string name="fallback_menu_item_copy_link">نسخ الرابط</string>
+    <string name="fallback_menu_item_open_in_browser">فتح في المتصفح</string>
+    <string name="fallback_menu_item_share_link">مشاركة الرابط</string>
+    <string name="faq">التعليمات</string>
+    <string name="file_count">%1$d</string>
+    <string name="file_detail">تفاصيل الملف</string>
+    <string name="file_export">تصدير ملف</string>
+    <string name="file_name">الأسم:</string>
+    <string name="file_name2">اسم الملف</string>
+    <string name="file_name_empty">اسم الملف إلزامي</string>
+    <string name="file_name_exist">اسم الملف موجود سابقاً</string>
+    <string name="file_no_exist_confirm">لا يمكن العثور على ملف (%1$s).</string>
+    <string name="file_path">مسار الملف:</string>
+    <string name="file_prevent_lose">ملاحظات لعدم فقدان الملفات</string>
+    <string name="file_restore">استعادة ملف</string>
+    <string name="file_saved_to">تم حفظ الملف في: %1$s</string>
+    <string name="file_size">حجم الملف:</string>
+    <string name="find_intruder">وجود صورة للمتطفل</string>
+    <string name="find_intruder_msg">هذا الشخص يحاول فتح قفل التطبيق.</string>
+    <string name="find_lost_app">استرداد التطبيق</string>
+    <string name="find_lost_app_failed">أخفق استردادها ، يرجى تأكيد صحة اسم حزمة التطبيق أو ان التطبيق لم يتم إخفائه.</string>
+    <string name="find_lost_app_failed_list">أخفق الاسترداد ، تأكد من إعداد وضع مالك الجهاز بنجاح أو أن جهازك هو رووت وانتقل إلى إدارة تفويض الرووت للتخويل ، أو أن التطبيق غير مخفي.</string>
+    <string name="find_lost_app_success">تم الاسترداد بنجاح ، لم يتم إخفاء التطبيق ، انتقل إلى سطح المكتب أو قائمة تطبيقات الجهاز للتأكيد.</string>
+    <string name="find_lost_app_success_count">تم الاسترداد بنجاح ، لم يتم إخفاء %1$d من التطبيقات ، انتقل إلى سطح المكتب أو قائمة تطبيقات الجهاز للتأكيد.</string>
+    <string name="find_lost_file">استرداد الملفات المفقودة</string>
+    <string name="find_lost_file_auto">استرجاع تلقائي</string>
+    <string name="find_lost_file_auto_msg">"استخدم هذا الخيار إذا كان الملف المشفر مشفرًا باستخدام الإصدار 1.2 أو الأحدث. 
+ مسار الاسترداد هو: Locked/LostFileRestore في المسار الجذري للجهاز."</string>
+    <string name="find_lost_file_manual">الاسترجاع اليدوي</string>
+    <string name="find_lost_file_method_msg">ضع الملفات المشفرة في مجلد LostFile في الدليل الجذر للجهاز. هل أنت جاهز؟</string>
+    <string name="find_lost_file_notice_msg">"سيتم تشفير الملفات المشفرة.          
+
+※ مهم: إذا كان وضع التشفير للملف مخفيًا ، فلن تتمكن من استخدام هذه الطريقة للاسترداد. تحتاج إلى تعديل امتداد الملف المشفر. على سبيل المثال ، قم بتغيير امتداد الصورة إلى تنسيق مثل jpg ، وقم بتغيير امتداد الفيديو إلى تنسيق مثل .mp4. يوجد مسار التخزين للملف المشفر في المجلد .locked_vault بدليل جذر جهازك (به مجلد مخفي ، تحتاج إلى تمكين الخيار لرؤية الملفات المخفية حتى تتمكن من رؤيته ، يرجى ملاحظة أنه مختلفة عن مجلد Locked.)."</string>
+    <string name="find_way">طرق الاسترداد</string>
+    <string name="finger_identification_failed">غير قادر على التعرف على بصمات الأصابع ، لديك %1$d محاولات إضافية.</string>
+    <string name="finger_identification_failed_one">غير قادر على التعرف على بصمات الأصابع ، لديك محاولة واحدة فقط.</string>
+    <string name="fingerprint_lock">إلغاء القفل بالبصمة (النسخة الكاملة)</string>
+    <string name="fingerprint_lock_explanation">إلغاء قفل التطبيق من خلال بصمة مسجلة</string>
+    <string name="fingerprint_show">عرض بصمة القفل</string>
+    <string name="fingerprint_show_explanation">فتح واجهة يعرض نمط الرقم السري</string>
+    <string name="fingerprint_unlock">إلغاء القفل بالبصمة</string>
+    <string name="fingerprint_unlock_explanation">إلغاء القفل بواسطة بصمة مسجلة</string>
+    <string name="fingerprinter_hardware_not_supported_android6">مؤقتًا لا يدعم التعرف على بصمات الأصابع لنظام اندرويد6 أو إصدار أحدث.</string>
+    <string name="five_minute">خمس دقائق</string>
+    <string name="five_time">خمس مرات</string>
+    <string name="folder_already_exist">إسم المجلد موجود من قبل</string>
+    <string name="folder_file_detail">%1$s صور • %2$s فيديو • %3$s ملف</string>
+    <string name="folder_file_detail_default">0 صور • 0 فيديو • 0 ملفات</string>
+    <string name="folder_name">أسم المجلد</string>
+    <string name="folder_name_with_file_count">%1$s (%2$d)</string>
+    <string name="follow_theme">تبديل الثيم</string>
+    <string name="font">الخط</string>
+    <string name="forget_password">نسيت الرقم السري</string>
+    <string name="forget_password_has_link"><u>نسيت الرقم السري؟</u></string>
+    <string name="found_db_was_deleted">ربما تم حذف ملف قاعدة البيانات الذي يخزن معلومات الملف المشفر بواسطة تطبيق التنظيف ، مما أدى إلى عدم القدرة على عرض الملفات المشفرة. يرجى محاولة استرداد الملفات المشفرة باستخدام ميزة \"استرداد الملفات المفقودة\".</string>
+    <string name="found_new_version">تحديث جديد %1$s متوفر.</string>
+    <string name="found_old_encrypted_files_msg">وجدت أن لديك ملفات مشفرة مع إصدار قبل V1.2 ، يرجى استخدام الخيار \"الاسترجاع اليدوي\".</string>
+    <string name="found_order">العثور على أمر غير مكتمل：%1$s</string>
+    <string name="free_account">مجاني</string>
+    <string name="free_account_encrypt_file_count_msg">يمكن للحساب المجاني فقط إخفاء ما يصل إلى 100 ملف في نفس الوقت ، يمكنك الترقية إلى حساب ممتاز لإخفاء ملفات غير محدودة واستخدام ميزات أخرى.</string>
+    <string name="free_account_hide_app_count_msg">يمكن للحساب المجاني فقط إخفاء ما يصل إلى 10 تطبيقات في نفس الوقت ، قم بالترقية إلى حساب ممتاز لإخفاء تطبيقات غير محدودة واستخدام ميزات أخرى.</string>
+    <string name="free_trial">التجربة المجانية</string>
+    <string name="free_trial_msg">احصل على النسخة الكاملة لمدة 3 أيام مجانًا ، واستمتع بجميع المزايا!</string>
+    <string name="free_update_account">الحصول على النسخة الكاملة مجانا</string>
+    <string name="free_update_account_msg">احصل على النسخة الكاملة لمدة 3 أيام مجانًا ، واستمتع بالمزايا!</string>
+    <string name="free_update_advanced_account">احصل على النسخة الكاملة مجانا</string>
+    <string name="free_update_success">لقد قمت بالترقية إلى النسخة الكاملة مجانًا (صالح لمدة 3 أيام).</string>
+    <string name="freeze">تجميد</string>
+    <string name="friend_share">مشاركة</string>
+    <string name="from_browser">من المتصفح</string>
+    <string name="from_camera">من الكاميرا</string>
+    <string name="function">المهام</string>
+    <string name="function_background_color">لون خلفية ازرة الوظائف</string>
+    <string name="function_color">لون إضافي</string>
+    <string name="function_color_explanation">ضبط لون وظيفة الحاسبة</string>
+    <string name="function_text_color">لون نص ازرة الوظائف</string>
+    <string name="gesture_password_and_mock_space_password_same">نمط الفتح هو نفس النمط الوهمي</string>
+    <string name="gesture_password_has_link"><u>النمط</u></string>
+    <string name="getting_order">الحصول على الطلب …</string>
+    <string name="give_five_star">إرسال إعجاب</string>
+    <string name="give_reputation">قييمنا</string>
+    <string name="go_record_finger_failed_msg">فشل الانتقال ، يرجى فتح إعدادات بصمات الأصابع للتسجيل.</string>
+    <string name="go_to_setting">الذهاب للإعدادات</string>
+    <string name="google_play">جوجل بلاي</string>
+    <string name="grade">الإعجاب بنا</string>
+    <string name="grant">منحة</string>
+    <string name="grant_failed">لقد تم منح الوصول.</string>
+    <string name="grant_failed_msg">لم يتم تحديد الدليل الجذر لبطاقة SD ، يرجى المحاولة مرة أخرى.</string>
+    <string name="grant_permission_on_settings">الرجاء منح الأذونات في إدارة التطبيق.</string>
+    <string name="grant_phone_permission">نحن بحاجة إلى الحصول على معلومات الجهاز ، يرجى منح أذونات الهاتف.</string>
+    <string name="grid">شبكة</string>
+    <string name="has_no_front_camera">هذه الميزة تحتاج إلى كاميرا أمامية.</string>
+    <string name="help">المساعدة</string>
+    <string name="help_translate_explanation">ساعد في الترجمة</string>
+    <string name="hide">مخفي</string>
+    <string name="hide_Icon_last_set_msg">في بعض الحالات الخاصة ، قد لا يعمل المشغل من واجهة التطبيق. يرجى تجربة أي طريقة أخرى كطريقة احتياطية لبدء التطبيق.</string>
+    <string name="hide_app">إخفاء التطبيق</string>
+    <string name="hide_app_failed">فشل إخفاء التطبيق ، تأكد من إعداد وضع مالك الجهاز بنجاح أو أن جهازك هو رووت وانتقل إلى إدارة تفويض الرووت للتخويل.</string>
+    <string name="hide_app_icon">إخفاء أيقونة التطبيق</string>
+    <string name="hide_app_icon_before_needs_prompt">يرجى تجربة الطرق التالية أولاً.</string>
+    <string name="hide_app_icon_msg">بإستخدام ميزة \"إخفاء أيقونة التطبيق\" , يجب التأكد من عدم قتل التطبيق. في بعض الحالات الخاصة اللانشرات المثبته قد تكون غير صالحة ، الاستمرار في تشغيله؟</string>
+    <string name="hide_app_icon_premium">إخفاء أيقونة التطبيق (النسخة الكاملة)</string>
+    <string name="hide_app_success">%1$d تطبيقات تم إخفاءها بنجاح.</string>
+    <string name="hide_app_unlimited">إخفاء تطبيقات غير محدود</string>
+    <string name="hide_app_unlimited_explanation">لا توجد قيود على عدد التطبيقات المخفية في نفس الوقت</string>
+    <string name="hide_apps_fake_success">%1$d تطبيقات تم تنظيفها بنجاح.</string>
+    <string name="hide_apps_success">%1$d تطبيقات تم إخفائها بنجاح.</string>
+    <string name="hide_icon_closed">\"تمويه الأيقون\" غير مفعلة</string>
+    <string name="hide_icon_closed_msg">\"تمويه الأيقونة\" سيتم تعطيلها بعد تفعيل \"إخفاء أيقونة التطبيق\".</string>
+    <string name="hide_mode">وضع الاخفاء(للرووت)</string>
+    <string name="hide_mode_explanation">التبريد: تعطيل التطبيق. التجميد: يشبه تقريبًا حالة إلغاء التثبيت ، لكنه لا يزيل البيانات</string>
+    <string name="hide_one_app_success">تم إخفاء تطبيق واحد بنجاح.</string>
+    <string name="hide_system_app_notice">إخفاء تطبيقات النظام قد يضر جهازك. هل انت متأكد؟</string>
+    <string name="hiding_app">جارِ الإخفاء…</string>
+    <string name="hour_minute">%1$d ساعة %2$d دقيقة</string>
+    <string name="how_open_security_question_msg">"في حال نسيت كلمة مرورك ، ما عليك سوى إدخال رقم '11223344' في الحاسبة واضغط '=' , ثم استرجع كلمة مرورك عن طريق إدخال إجابة لسؤالك الأمني."</string>
+    <string name="how_to_use">كيفية الاستخدام</string>
+    <string name="how_to_use_private_camera_msg">"1.التقط صورة أو فيديو. 
+2.تأكد من النقر فوق زر الرجوع للتشفير إلى الخزينة بعد التصوير."</string>
+    <string name="ignore">تجاهل</string>
+    <string name="ignore_color">:aesthetic_ignore</string>
+    <string name="image_size">حجم الصورة:</string>
+    <string name="import_tips">تلميحات مهمه</string>
+    <string name="important_tips">تلميحات مهمه</string>
+    <string name="incorrect_fingerprint_go_home">فشل البصمة الذهاب إلى الشاشة الرئيسية</string>
+    <string name="incorrect_fingerprint_go_home_explanation">انتقل إلى الشاشة الرئيسية عندما يفشل التعرف على بصمات الأصابع من واجهة المزيفه</string>
+    <string name="info">معلومات</string>
+    <string name="info_msg">"1.إذا قمت بإلغاء تثبيت التطبيق بطريق الخطأ ، فأنت بحاجة إلى إعادة تثبيته ، إذا لم تكن قد سجلت حسابًا ، فقم بإدخال نفس كلمة مرور إلغاء القفل لمتابعة عرض البيانات المشفرة السابقة. 
+
+2.يوجد مسار التخزين للملف المشفر في المجلد .locked_vault بدليل جذر جهازك (به مجلد مخفي ، تحتاج إلى تمكين الخيار لرؤية الملفات المخفية حتى تتمكن من رؤيته ، يرجى ملاحظة أنه مختلفة عن مجلد Locked.) ، لا تقم بحذف أي ملفات ضمن هذا المجلد. 
+
+3.تذكر أن تقوم بنسخ ملفاتك احتياطيًا قبل إعادة ضبط المصنع أو التغيير إلى جهاز جديد. 
+
+4.لا تقم بتنظيف أي ملفات في مجلد Locked عند استخدام تطبيقات التنظيف."</string>
+    <string name="info_msg_vault">"1.في حال نسيان كلمة مرورك ، يمكنك استرجاعها عن طريق ادخال '11223344' في الحاسبة واضغط '=' , ثم استرجع كلمة مرورك عن طريق إدخال إجابة لسؤالك الأمني. 
+
+2.إذا قمت بإلغاء تثبيت التطبيق بطريق الخطأ ، فأنت بحاجة إلى إعادة تثبيته ، ثم أدخل نفس كلمة مرور إلغاء القفل لمتابعة عرض البيانات المشفرة السابقة. 
+
+3.يقع مسار التخزين للملف المشفر في مجلد .locked_vault في دليل الجذر الخاص بجهازك (إنه مجلد مخفي ، تحتاج إلى تمكين الخيار لرؤية الملفات المخفية حتى تتمكن من رؤيته ، يرجى ملاحظة أنه يختلف عن مجلد Locked.) ، لا تحذف أي ملفات تحت هذا المجلد. 
+
+4.تذكر أن تقوم بنسخ ملفاتك احتياطيًا قبل إعادة ضبط المصنع أو التغيير إلى جهاز جديد. 
+
+5.لا تقم بتنظيف أي ملفات في مجلد Locked عند استخدام تطبيقات التنظيف."</string>
+    <string name="inner_storage">التخزين الداخلي</string>
+    <string name="input_app_package_name">اسم الحزمة إلزامي</string>
+    <string name="input_email">البريد الإلكتروني إلزامي</string>
+    <string name="input_folder_name">إسم المجلد إلزامي</string>
+    <string name="input_name">اسم المستخدم إلزامي</string>
+    <string name="input_new_password_please">الرقم السري إلزامي</string>
+    <string name="input_number4_8">الرجاء إدخال 4 ~ 8 أرقام</string>
+    <string name="input_number_fourth">الرقم السري إلزامي</string>
+    <string name="input_number_sign">الرجاء إدخال أول # مفتاح</string>
+    <string name="input_open_number">رقم فتح التطبيق إلزامي</string>
+    <string name="input_open_number_hint">الرجاء إدخال 4 ~ 8 خانات, # , * زر</string>
+    <string name="input_package_name">اسم الحزمة</string>
+    <string name="input_password">الرقم السري إلزامي</string>
+    <string name="input_password_please">الرقم السري إلزامي</string>
+    <string name="input_password_unlock">ادخل الرقم السري</string>
+    <string name="input_password_unlock_app">أدخل الرقم السري للإلغاء القفل \"%1$s\"</string>
+    <string name="input_security_answer">الجواب إلزامي</string>
+    <string name="install_defend">حماية التثبيت/وإلغاء التثبيت</string>
+    <string name="install_defend_explanation">يجب إلغاء قفل التطبيق للتثبيت أو إلغاء التثبيت ، ويمكنك فعل ذلك بحرية في غضون ثلاث دقائق بعد إلغاء القفل.</string>
+    <string name="internet_error">شبكتك غير متوفرة ، يرجى التحقق من إعدادات الشبكة.</string>
+    <string name="intruder_not_found">لم يتم إلتقاط صورة للمتطفل</string>
+    <string name="intruder_shoot">أخذ صورة للمتسلل</string>
+    <string name="intruder_shoot_explanation">إذا تم إدخال الرقم السري بشكل غير صحيح ، فسيتم التقاط صورة للمتسلل</string>
+    <string name="intruder_shoot_premium">أخذ صورة للمتسلل (النسخة الكاملة)</string>
+    <string name="invalid_account">تم اكتشاف حسابك بشكل غير طبيعي. يرجى ترقية حسابك. إذا كان لديك أي اعتراض ، فيرجى الاتصال بالمطور لمعالجته!</string>
+    <string name="just_now">هذه اللحظة</string>
+    <string name="key_password3">CnUI</string>
+    <string name="kitcat_can_not_write_sd_msg">في اندرويد4.4 وأحدث، لم تعد بطاقة الذاكرة قابلة للكتابة للتطبيقات التي لا تتعلق بالنظام. بعد اكتمال التشفير ، تحتاج إلى حذف الملف الأصلي يدويًا.</string>
+    <string name="last_set">آخر خطوة</string>
+    <string name="launch_market_fail">لا يمكن فتح متجر التطبيق!</string>
+    <string name="least_select_one_app">الرجاء اختيار تطبيق واحد على الأقل.</string>
+    <string name="least_select_one_file">الرجاء أختيار ملف واحد على الأقل.</string>
+    <string name="least_select_one_file2">يرجى تحديد ملف.</string>
+    <string name="left">يسار</string>
+    <string name="left_lock">قفل عند ترك التطبيق</string>
+    <string name="left_lock_explanation">أعد القفل عند الضغط على زر السابق أو زر الهوم لمغادرة التطبيق</string>
+    <string name="less_character50">اقل من 50 حرف</string>
+    <string name="lifelong">غير محدود</string>
+    <string name="lifelong_super">مدى الحياة بلس</string>
+    <string name="light_color">اللون الفاتح</string>
+    <string name="light_theme">الثيم الفاتح</string>
+    <string name="line_space">تباعد الأسطر</string>
+    <string name="linear">قائمة</string>
+    <string name="list">قائمة</string>
+    <string name="load_more_failed">فشل تحميل أكثر</string>
+    <string name="loading">جار التحميل…</string>
+    <string name="lock_again">قفل مرة أخرى</string>
+    <string name="lock_delay">تأخير إيقاف الشاشة</string>
+    <string name="lock_delay_explanation">تحتاج إلى الحفاظ على التطبيق يعمل دائمًا في الخلفية حتى يسري مفعوله</string>
+    <string name="lock_delete">احذف الملفات المؤقتة للتشفير ، بعد قفل التطبيق</string>
+    <string name="locked_vault_intruduce">إخفاء الصور ومقاطع الفيديو والتطبيقات</string>
+    <string name="login"><u>تسجيل الدخول</u></string>
+    <string name="login2">تسجيل الدخول</string>
+    <string name="login_first">الرجاء تسجيل الدخول أولا.</string>
+    <string name="login_retry">الرجاد تسجيل الدخول على الحساب من جديد.</string>
+    <string name="login_to_validate">تسجيل الدخول للتحقق.</string>
+    <string name="login_validate">تسجيل الدخول للتحقق.</string>
+    <string name="logoff">تسجيل الخروج</string>
+    <string name="logoff_msg">هل أنت متأكد من تسجيل الخروج من حسابك؟</string>
+    <string name="logoff_msg_premium">بعد تسجيل الخروج ، ستتم إعادة تعيين جميع إعدادات المزايا. هل أنت متأكد من تسجيل الخروج من حسابك؟</string>
+    <string name="manage_subscriptions">إدارة الاشتراكات</string>
+    <string name="meet_pay_problem_contact_us">إذا كان لديك مشكلة في الدفع ، يرجى الاتصال بنا في الوقت المناسب.</string>
+    <string name="minute">%1$d دقيقة</string>
+    <string name="mock_space_gesture_password_and_gesture_password_same">النمط الوهمي هو نفس نمط فتح القفل</string>
+    <string name="mock_space_password">رقم سري مزيف</string>
+    <string name="mock_space_password_and_password_same">الكود الوهمي هو نفس كود فتح القفل</string>
+    <string name="mock_space_password_explanation">إظهار محتوى مزيف عند إلغاء التأمين باستخدام الرقم السري المزيف</string>
+    <string name="mock_space_password_premium">رقم سري مزيف (النسخة الكاملة)</string>
+    <string name="mock_space_password_set_success">تم الضبط بنجاح</string>
+    <string name="more_detail">تفاصيل اكثر</string>
+    <string name="move">نقل</string>
+    <string name="move_file_to_recycler_bin_success">%1$d ملفات تم نقلها إلى المحذوفات.</string>
+    <string name="move_one_file_to_recycler_bin_success">ملف واحد تم نقله إلى المحذوفات.</string>
+    <string name="move_to">نقل إلى</string>
+    <string name="multi_devices_bind">تم ربط هذا الحساب بثلاثة أجهزة أخرى. يرجى فكها أولاً.</string>
+    <string name="my_app">التطبيقات المثبتة</string>
+    <string name="my_apps">التطبيقات التي طورناها</string>
+    <string name="my_birthday">متى عيد ميلادي؟</string>
+    <string name="my_birthplace">أين مكان ميلادي؟</string>
+    <string name="my_camera">كاميرا</string>
+    <string name="my_father_birthday">متى عيد ميلاد والدي؟</string>
+    <string name="my_file">ملفات</string>
+    <string name="my_mother_birthday">متى عيد ميلاد أمي؟</string>
+    <string name="my_picture">صور</string>
+    <string name="my_video">فيديوهات</string>
+    <string name="name_unchanged">اسم المستخدم غير معدّل</string>
+    <string name="native_body">النص</string>
+    <string name="native_headline">العنوان</string>
+    <string name="native_media_view">عرض الوسائط</string>
+    <string name="natural">عادي</string>
+    <string name="necessary_permissions">تطبيق إذن الكتابة</string>
+    <string name="necessary_permissions_msg">لضمان الاستخدام السليم للتطبيق ، يرجى منح الإذن اللازم.</string>
+    <string name="necessary_permissions_msg2">"لضمان الاستخدام السليم للتطبيق ، يرجى منح الإذن اللازم. 
+
+ لماذا هذا مطلوب؟ 
+التطبيقات التي تتطلب الوصول إلى وحدة التخزين الخارجية مطلوبة للمطالبة بوصول جميع الملفات بدءًا من Android 11. منذ أن تم تغيير هدف أحدث إصدار من التطبيق إلى Android 11."</string>
+    <string name="necessary_permissions_msg3">يُرجى تفويض الإذن بالوصول إلى جميع الملفات ، وإلا فلن يعمل التطبيق بشكل صحيح.</string>
+    <string name="necessary_permissions_msg4">"لضمان الاستخدام السليم للتطبيق ، يرجى منح الإذن اللازم. 
+
+ لماذا هذا مطلوب؟ 
+التطبيقات التي تتطلب الوصول إلى وحدة التخزين الخارجية مطلوبة للمطالبة بوصول جميع الملفات بدءًا من Android 11."</string>
+    <string name="need_blew_permissions">Locked يحتاج للوصول إلى الأذونات التالية.</string>
+    <string name="need_login">الحساب غير طبيعي ، يرجى إعادة تسجيل الدخول!</string>
+    <string name="need_login_again">تحتاج إلى إعادة تسجيل الدخول للحساب</string>
+    <string name="need_login_click_already_payed">الحساب غير طبيعي ، تحتاج إلى إعادة تسجيل الدخول ، ثم انقر فوق \"تم الشراء بالفعل؟\".</string>
+    <string name="need_shortcut_permission">تم إنشاء اختصار ل %1$s, وإذا لم يتم إنشاؤه بنجاح ، فالرجاء التحقق من منح التطبيق أذونات \"إنشاء اختصارات سطح المكتب\" .</string>
+    <string name="never">مطلقاً</string>
+    <string name="new_app_release">لدينا تطبيق جديد صدر~</string>
+    <string name="new_folder">مجلد جديد</string>
+    <string name="new_password">الرقم السري الجديد</string>
+    <string name="new_password_same">الرقم السري الجديد هو نفس الرقم السري الحالي</string>
+    <string name="next">التالي</string>
+    <string name="no_action">بدون تأثير</string>
+    <string name="no_advertisement">بدون إعلانات</string>
+    <string name="no_advertisement_explanation">تخلص من الإعلانات المزعجة</string>
+    <string name="no_app">لا توجد تطبيقات</string>
+    <string name="no_book_mark">لا توجد مفضلة</string>
+    <string name="no_camera">لا توجد كاميرا</string>
+    <string name="no_file">لا توجد ملفات</string>
+    <string name="no_fingerprinter_enrolled">لم يسجل جهازك البصمة بعد ، أو تم إغلاق البصمة.</string>
+    <string name="no_fingerprinter_hardware">لا يحتوي جهازك على وحدة التعرف على بصمات الأصابع ، أو أن جهازك لم يدعمه بعد.</string>
+    <string name="no_found_hide_app">لا يوجد تطبيق مخفي.</string>
+    <string name="no_found_hide_app_fake">لا حاجة للتنظيف.</string>
+    <string name="no_found_lost_file">لا يمكن العثور على مجلد LostFile.</string>
+    <string name="no_found_order">لم يتم العثور على طلب معلق!</string>
+    <string name="no_ignore_color">:aesthetic_no_ignore</string>
+    <string name="no_more_data">لا مزيد من البيانات</string>
+    <string name="no_more_than_3000_files_folder">لا يمكن أن يكون هناك أكثر من 3000 ملف في مجلد.</string>
+    <string name="no_need">لا</string>
+    <string name="no_need_backup">لم يتم العثور على ملفات مشفرة ، لا يلزم النسخ الاحتياطي.</string>
+    <string name="no_notes">لا توجد ملاحظة.</string>
+    <string name="no_open">إيقاف</string>
+    <string name="no_pay_record">لا توجد سجلات دفع</string>
+    <string name="no_record_fingerprinter_prompt_msg">لم يسجل جهازك بعد بصمة الإصبع ، يمكنك تمكين الفتح بالبصمة بعد تسجيل البصمة ، انتقل إلى التسجيل؟</string>
+    <string name="no_root_permission">أذونات غير كافية</string>
+    <string name="no_root_permission_msg">تدعم ميزة إخفاء التطبيق فقط وضع مالك الجهاز أو الأجهزة الجذر. إذا لم يكن جهازك جذرًا ، فالرجاء النقر فوق \"عرض البرنامج التعليمي\" الزر لتعيين مسؤول الجهاز. إذا كان جهازك هو الجذر ، يرجى الذهاب إلى الجذر إذن إدارة للحصول على إذن.</string>
+    <string name="no_set_a_pin">لم تقم بتعيين رقم البن حتى الآن.</string>
+    <string name="no_set_custom_wallpaper">لا توجد خلفية مخصصة.</string>
+    <string name="no_slide">لا توجد عناصر لتشغيل عرض الشرائح.</string>
+    <string name="no_tip">عدم العرض مره أخرى</string>
+    <string name="none">لا شئ</string>
+    <string name="not_activate_device_admin">لم تقم بتنشيط مسؤول الجهاز.</string>
+    <string name="not_fake_calculator">لم تخفي أيقونة التطبيق كآلة حاسبة.</string>
+    <string name="not_login">لم تقم بتسجيل الدخول</string>
+    <string name="not_now">ليس الآن</string>
+    <string name="not_pay">غير مدفوع</string>
+    <string name="not_set_successful">فشل في المنح. يرجى اختيار الدليل الجذر لبطاقة الذاكرة.</string>
+    <string name="not_supported">غير معتمد. قريبا…</string>
+    <string name="not_verify">لم يتم التحقق</string>
+    <string name="not_yet_considered">ليس الآن</string>
+    <string name="note">الملاحظات</string>
+    <string name="note_changed_msg">لقد تغيرت الملاحظة. هل تريد حفظ الملاحظة والخروج؟</string>
+    <string name="note_content">المحتوى</string>
+    <string name="notification_error_ssl_cert_invalid">شهادة SSL غير صالحة</string>
+    <string name="notifications_permission_confirm">السماح</string>
+    <string name="notifications_permission_decline">عدم السماح</string>
+    <string name="notifications_permission_title">هل تريد السماح للتطبيق بإرسال إشعارات إليك؟</string>
+    <string name="number_large">القيمة كبيرة جدًا ، يرجى الضغط هنا لفترة طويلة لعرض النتيجة.</string>
+    <string name="number_password_and_mock_space_password_same">كود الفتح هو نفس الكود الوهمي</string>
+    <string name="number_password_has_link"><u>الكود</u></string>
+    <string name="number_unlock">PIN</string>
+    <string name="numeric_background_color">لون خلفية المنطقة الرقمية</string>
+    <string name="numeric_color">اللون الأصلي</string>
+    <string name="numeric_color_explanation">تعيين اللون الرقمي للحاسبة</string>
+    <string name="numeric_text_color">لون نص المنطقة الرقمية</string>
+    <string name="offline_notification_text">انقر لفتح الإعلان</string>
+    <string name="offline_notification_title">عرض الإعلان الذي حفظته عند عدم الاتصال بالإنترنت</string>
+    <string name="offline_opt_in_confirm">حسنًا</string>
+    <string name="offline_opt_in_confirmation">ستتلقّى إشعارًا يحتوي على الرابط عند إعادة الاتصال بالإنترنت.</string>
+    <string name="offline_opt_in_decline">لا، شكرًا</string>
+    <string name="offline_opt_in_message">سنرسل إليك إشعارًا يحتوي على رابط إلى الموقع الإلكتروني للمعلِن.</string>
+    <string name="offline_opt_in_title">فتح العنوان عند إعادة الاتصال بالإنترنت</string>
+    <string name="one_folder_hold_at_least">احتفظ بمجلد واحد على الأقل.</string>
+    <string name="one_key_fake_hide">تنظيف</string>
+    <string name="one_key_fake_hide_explanation">انقر لإنشاء إخفاء جميع اختصارات سطح المكتب المزيفه</string>
+    <string name="one_key_hide">إخفاء الكل</string>
+    <string name="one_key_hide_explanation">انقر لإنشاء إخفاء جميع اختصارات سطح المكتب</string>
+    <string name="one_key_unhide">إظهار الكل</string>
+    <string name="one_key_unhide_apps_success">%1$d تطبيقات تم إظهارها بنجاح.</string>
+    <string name="one_minute">دقيقة واحدة</string>
+    <string name="one_pass_introduce">"يوفر OnePass طريقة بسيطة لإدارة كلمة المرور تلبي كل من المتطلبات التالية: 
+1.قم بتعيين كلمة مرور مختلفة لكل حساب; 
+2.احتفظ بكلمة المرور في رأسك."</string>
+    <string name="one_time">مره واحدة</string>
+    <string name="only_digits_password">يُسمح فقط بالأرقام لكلمة المرور.</string>
+    <string name="only_vip_support_encrypt_folder">يمكن فقط للحساب المتميز تشفير المجلدات والترقية إلى حساب ممتاز لتشفير المجلدات واستخدام ميزات أخرى.</string>
+    <string name="open_accessibility_introduce">مرر الشاشة. وابحث عن ايقونة التطبيق وقم بتمكينه.</string>
+    <string name="open_accessibility_introduce_fake">مرر الشاشة. وأبحث عن الآلة الحاسبة وقم بتمكينها.</string>
+    <string name="open_app_failed_msg">لا يمكن إطلاق هذا التطبيق. لا يمكن فتح تطبيق الخدمة والتطبيق الذي تم إلغاء تثبيته. إذا لم تكن هناك مشكلة من هذا القبيل ، يرجى إزالة التطبيق وإعادة إضافته.</string>
+    <string name="open_fake_calculator_icon_explanation1">تبديل \"Locked\" كـ a \"Calculator\".</string>
+    <string name="open_fake_calculator_icon_explanation2">"
+طرق فتح التطبيق： 
+1.اضغط لفترة طويلة على العنوان في أعلى اليسار. 
+2.أدخل رقم البن لإلغاء القفل ، واضغط على زر '=' (تتطلب هذه الطريقة ضبط البن لإلغاء القفل ، أو أن يكون نوع القفل هو البن الزمني). 
+3.دعم الوصول عبر بصمة."</string>
+    <string name="open_fake_icon">تمكين أيقونة التمويه</string>
+    <string name="open_fake_icon_explanation1">تبديل \"Locked\" كـ a \"Converter\".</string>
+    <string name="open_fake_icon_explanation2">"
+طرق فتح التطبيق： 
+1.اضغط لفترة طويلة على العنوان في أعلى اليسار. 
+2.أدخل رقم البن لإلغاء القفل في الوضع العشري ، واضغط على زر المحول (تتطلب هذه الطريقة أن تكون قد قمت بتعيين رمز بن لإلغاء القفل ، أو أن يكون نوع القفل هو رقم البن الزمني). 
+3.دعم الوصول عبر بصمة."</string>
+    <string name="open_fake_icon_msg">تم تمكين أيقونة التمويه بنجاح. سيتم تغيير رمز التطبيق في بضع ثوانٍ. إذا لم يتغير الرمز ، فقد تحتاج إلى إعادة تشغيل الجهاز.</string>
+    <string name="open_fake_icon_premium_explanation1">"تبديل \"Locked\" كـ a \"BlackHole\". يمكن استخدام التمويه كتطبيق تجميد عادي لحماية الخصوصية ، مع تعزيز راحة التطبيقات المخفية. 
+※ ملاحظة: قائمة التطبيقات المخفية معزولة من الداخل والخارج."</string>
+    <string name="open_fake_icon_premium_explanation2">"
+طريقة فتح التطبيق： 
+1.اضغط لفترة طويلة على العنوان في أعلى اليسار. 
+2.أو دعم الوصول عبر البصمة."</string>
+    <string name="open_file_app_no_exist">لا يوجد تطبيق لفتح هذا الملف.</string>
+    <string name="open_hide_app_icon">إخفاء أيقونة التطبيق</string>
+    <string name="open_hide_app_icon_explanation">"1. تم إخفاء أيقونة التطبيق بنجاح. سوف تختفي أيقونة التطبيق من الشاشة الرئيسية في بضع ثوانٍ. إذا لم تختف الأيقونة ، فقد تحتاج إلى إعادة تشغيل الجهاز. 
+
+2.لضمان استخدامك المستقر ، يرجى إضافة Locked إلى القائمة البيضاء لتنظيف قفل الشاشة وعدم تنظيف التطبيق والسماح بتشغيل التطبيق تلقائيًا."</string>
+    <string name="open_hide_app_icon_explanation_xposed">تم إخفاء رمز التطبيق بنجاح. سوف تختفي أيقونة التطبيق على الشاشة الرئيسية في بضع ثوانٍ. إذا لم تختف الأيقونة ، فقد تحتاج إلى إعادة تشغيل الجهاز.</string>
+    <string name="open_intruder_shoot">تمكين إلتقاط صورة للمتطفل</string>
+    <string name="open_intruder_shoot_explanation">ذا تم إدخال كلمة مرور إلغاء تأمين التطبيق بشكل غير صحيح ، فسيتم التقاط صورة للمتطفل وحفظها هنا.</string>
+    <string name="open_mock_space_explanation">إظهار محتوى مزيف عند إلغاء تأمين التطبيق باستخدام رقم سري مزيف.</string>
+    <string name="open_mock_space_gesture_password">تمكين النمط الوهمي</string>
+    <string name="open_mock_space_gesture_password_msg">يرجى ضبط النمط الوهمي أولاً.</string>
+    <string name="open_mock_space_number_password">تمكين الكود الوهمي</string>
+    <string name="open_mock_space_number_password_msg">يرجى ضبط الكود الوهمي أولاً.</string>
+    <string name="open_overlay_permission">السماح بإظهار النافذة على التطبيقات الأخرى.</string>
+    <string name="open_with">فتح بواسطة</string>
+    <string name="open_with_browser">الفتح بواسطة المتصفح</string>
+    <string name="operator_background_color">لون خلفية منطقة الشاشة</string>
+    <string name="operator_color">لهجة اللون</string>
+    <string name="operator_color_explanation">ضبط لون مشغل الحاسبة</string>
+    <string name="operator_text_color">لون نص منطقة الشاشة</string>
+    <string name="order_abnormal">امر طلب غير صحيح ، يرجى الاتصال بالمطور!</string>
+    <string name="order_id">أمر شراء:%1$s</string>
+    <string name="order_not_pay">لم يتم الدفع.</string>
+    <string name="origin_password">الرقم السري الحالي</string>
+    <string name="origin_path">المسار الأصلي:</string>
+    <string name="other">كل الملفات</string>
+    <string name="our_email">Email: support@secretvault.app</string>
+    <string name="pass">تخطي</string>
+    <string name="password">الرقم السري</string>
+    <string name="password_already_send">تم ارسال كلمة المرور قد تتلقى البريد الخاص بك خلال 5 دقائق.</string>
+    <string name="password_already_sent">الرجاء الانتظار %1$s.</string>
+    <string name="password_alter_success">تم تحديث الإعدادات بنجاح</string>
+    <string name="password_differ">الرقم السري غير متطابق</string>
+    <string name="password_error">الرقم السري غير صالح</string>
+    <string name="password_length_six">يجب أن يكون الرقم السري 6 خانات على الأقل</string>
+    <string name="password_not_matched">كلمة المرور غير متطابقة. حاول مرة أخري.</string>
+    <string name="password_recovery">استرداد الرقم السري</string>
+    <string name="password_recovery2">استرداد الرقم السري</string>
+    <string name="password_unlock"><u>الرقم السري</u></string>
+    <string name="pattern_differ">النمط غير متطابق</string>
+    <string name="pattern_visible">نمط مرئي</string>
+    <string name="pay">دفع</string>
+    <string name="pay_cancel">تم إلغاء الدفع.</string>
+    <string name="pay_error">خطأ غير معروف ، يرجى تحديد طريقة دفع أخرى.</string>
+    <string name="pay_interrupt">تمت مقاطعة الدفع.</string>
+    <string name="pay_money">الكمية：</string>
+    <string name="pay_plan_180_us">US$%1$.2f / 180 يوم</string>
+    <string name="pay_plan_360_us">US$%1$.2f / سنة واحدة</string>
+    <string name="pay_plan_90_us">US$%1$.2f / 90 يوم</string>
+    <string name="pay_plan_lifelong_us">US$%1$.2f / غير محدد</string>
+    <string name="pay_plan_lifelong_us_plus">US$%1$.2f / غير محدد بلس</string>
+    <string name="pay_price_us">US$%1$.2f</string>
+    <string name="pay_record">سجلات الدفع</string>
+    <string name="pay_success">تم الدفع</string>
+    <string name="pay_title">الحصول على النسخة الكاملة(%1$s)</string>
+    <string name="paying">جارِ الدفع</string>
+    <string name="permission_btn_next">التالي</string>
+    <string name="permission_camera">الكاميرا</string>
+    <string name="permission_cancel">إلغاء</string>
+    <string name="permission_denied">التطبيق يحتاج إلى الوصول إلى إذن التخزين لضمان استخدام تشفير البيانات. خلاف ذلك ، لن تكون قادرة على استخدام %1$s.</string>
+    <string name="permission_denied_other">التطبيق يحتاج الوصول إلى %1$s, خلاف ذلك ، لن تكون قادرة على استخدام %2$s.</string>
+    <string name="permission_denied_with_naac">"نظرًا لأن %1$s لايمكن استخدام %2$s, فلا يمكن تشغيله بشكل طبيعي, الرجاء فتح الأذونات قبل الأستخدام.
+
+توجه إلى الاعدادات: التطبيقات->%3$s->الأذونات."</string>
+    <string name="permission_dialog_msg">للإستخدام العادي %s, أنت بحاجة لإعطاء التطبيق صلاحيات</string>
+    <string name="permission_dialog_title">إبدأ %s</string>
+    <string name="permission_ensure">أدخل</string>
+    <string name="permission_go_to_setting">إذهب إلى الإعدادات</string>
+    <string name="permission_location">الموقع</string>
+    <string name="permission_reject">رفض</string>
+    <string name="permission_storage">التخزين</string>
+    <string name="permission_title">تطبيق</string>
+    <string name="phone_status">الجوال</string>
+    <string name="phone_time_abnormal">وقت الجهاز غير صحيح ، انتقل إلى إعدادات النظام لضبط الوقت على الأحدث.</string>
+    <string name="picture">صور</string>
+    <string name="picture_encrypt_to_vault_success">تم تشفير الصورة بنجاح إلى المخزن.</string>
+    <string name="picture_name_number">%1$s (%2$d)</string>
+    <string name="please_open_app_and_set">الرجاء فتح التطبيق لإعداده أولاً.</string>
+    <string name="please_relogin">نأسف ، ستحتاج إلى تسجيل الدخول مرة أخرى إلى حسابك بعد الترقية إلى هذا الإصدار.</string>
+    <string name="please_wait">الرجاء الانتظار…</string>
+    <string name="premium">النسخة الكاملة (مدى الحياة)</string>
+    <string name="press_again_exit">أضغط مرة أخرى للخروج</string>
+    <string name="primary_color">اللون الأساسي</string>
+    <string name="primary_color_explanation">قم بتعيين اللون الأساسي للثيم المخصص الخاص بك</string>
+    <string name="primary_color_premium">اللون الأساسي</string>
+    <string name="privacy_policy">سياسة الخصوصية</string>
+    <string name="privacy_policy_has_link"><u>سياسة الخصوصية</u></string>
+    <string name="probation_account">تجريبي</string>
+    <string name="probation_account_about_to_expired_msg">فترة التجربة على وشك الانتهاء. الآن الترقية إلى النسخة الكاملة؟</string>
+    <string name="probation_account_expired">التجريبي منتهي</string>
+    <string name="probation_account_expired_msg">انتهت صلاحية حسابك التجريبي ، اذهب للحصول على النسخة الكاملة؟</string>
+    <string name="process_lost_file_auto_success_msg">اكتمال المعالجة ، مسار الاسترداد هو: Locked/LostFileRestore في المسار الجذري للجهاز.</string>
+    <string name="process_lost_file_success_msg">"اكتمال المعالجة ، مسار الاسترداد هو: Locked/LostFileRestore في المسار الجذري للجهاز. 
+
+※مهم: نظرًا لأن التطبيق لا يمكنه معرفة الامتداد قبل تشفير الملف ، لذا يرجى تعديل امتداد الملف بنفسك. على سبيل المثال ، قم بتغيير امتداد الصورة إلى تنسيق مثل jpg ، وقم بتغيير امتداد الفيديو إلى تنسيق مثل .mp4."</string>
+    <string name="processing">معالجة…</string>
+    <string name="prohibit_long_press_tile_unlock">يحظر الفتح بواسطة الضغط على العنوان مطولاً</string>
+    <string name="prohibit_long_press_tile_unlock_explanation">حظر إلغاء تأمين التطبيق من خلال الضغط مطولاً على العنوان في الحاسبة (سيكون هذا غير صالح إذا لم يتم تعيين طريقة إدخال أخرى)</string>
+    <string name="prohibit_long_press_tile_unlock_msg">بمجرد التمكين ، لن تتمكن من فتح التطبيق عن طريق الضغط على العنوان الطويل من الواجهة المقنعة. هل أنت متأكد من تمكينه؟</string>
+    <string name="query_failed_retry_later">فشل الاستعلام ، يرجى إعادة المحاولة لاحقًا.</string>
+    <string name="query_order_failed">فشل الاستعلام عن الطلب. الرجاء معاودة المحاولة في وقت لاحق.</string>
+    <string name="querying_order">يتم الاستعلام عن الطلب …</string>
+    <string name="question"><b>سؤال: </b></string>
+    <string name="quick_unlock">علامة = للفتح</string>
+    <string name="quick_unlock_explanation">"يتطلب الضغط على  =  بعد الرقم السري لفتح التطبيق"</string>
+    <string name="random">عشوائي</string>
+    <string name="random_keyboard">لوحة مفاتيح رقم سري عشوائي</string>
+    <string name="random_keyboard_explanation">ستكون لوحة مفاتيح الرقم السري مختلفة في كل مرة</string>
+    <string name="random_keyboard_premium">لوحة مفاتيح رقم سري عشوائي (النسخة الكاملة)</string>
+    <string name="random_skin">غلاف عشوائي</string>
+    <string name="random_skin_explanation">اضبط اللون العشوائي عند بدء التشغيل</string>
+    <string name="rate_5">تقييم بخمس ★</string>
+    <string name="rate_pivacysafe">قيمنا</string>
+    <string name="rate_us_msg">نأمل أن يكون هذا التطبيق مفيدًا لك. إذا كان الأمر كذلك ، فهل لك أن تعطينا 5 نجوم ومراجعة لطيفة على متجر جوجل ، فهذا يساعد حقًا!</string>
+    <string name="read_more">قراءة المزيد</string>
+    <string name="read_now">اقرا الان</string>
+    <string name="recent">مؤخرا</string>
+    <string name="record_video">أخذ فيديو</string>
+    <string name="recovery_email">استرداد البريد الإلكتروني</string>
+    <string name="recovery_email_explanation">في حال نسيت كلمة المرور ، سنرسلها إلى معرف البريد الإلكتروني أدناه.</string>
+    <string name="recovery_send_email_msg">"عزيزي المستخدم, 
+%1$s 
+
+إذا كان لديك أي مشكلة ، يرجى إرسال بريد إلكتروني إلى support@secretvault.app"</string>
+    <string name="recycle_bin">المحذوفات</string>
+    <string name="recycle_bin_delete_file_prompt">سيتم حذف الملفات الموجودة في المحذوفات تلقائيًا بعد 60 يومًا.</string>
+    <string name="recycler_bin_explanation">بعد حذف الملف, سيتم نقله للمحذوفات تلقائياً</string>
+    <string name="recycler_bin_no_more_than_3000">لا يمكن أن يكون هناك أكثر من 3000 ملف في صندوق إعادة التدوير. هل أنت متأكد من أنك تريد حذف الملفات نهائيًا؟</string>
+    <string name="register">تسجيل جديد</string>
+    <string name="register_account">تسجيل</string>
+    <string name="register_represent_agree">الاستمرار يعني أنك قرأت ووافقت على</string>
+    <string name="release_finger_when_finished">حرر إصبعك عند الانتهاء</string>
+    <string name="remember_encrypt_type">تذكر خياري</string>
+    <string name="remember_password_msg">لضمان الخصوصية ، يجب أن تتذكر كلمة المرور للوصول إلى الخزينة الخاص بك!</string>
+    <string name="remove_black_hole">لا تظهر المزيد من التطبيقات</string>
+    <string name="remove_black_hole_explanation">إخفاء خيار المزيد من التطبيقات في الشريط الجانبي</string>
+    <string name="rename">إعادة التسمية</string>
+    <string name="rename_locked_vault_failed">"فشل إعادة تسمية الدليل الأصلي إلى .locked_vault.old قد يكون الملف قيد الاستخدام. يرجى إعادة تشغيل هاتفك والمحاولة مرة أخرى. إذا كنت لا تزال تجد هذا الخطأ ، فيرجى استعادته يدويًا. طريقة الاسترداد هي كما يلي:          
+1.تغيير اسم ملف النسخ الاحتياطي إلى LockedBackup.zip.          
+2.فك الضغط عنه.          
+3.انسخ واستبدل جميع الملفات الموجودة تحت مجلد LockedBackup غير المضغوطة إلى المجلد .locked_vault في الدليل الجذر للجهاز (إنه مجلد مخفي ، فأنت بحاجة إلى تمكين الخيار لرؤية الملفات المخفية حتى تتمكن من رؤيته ، يرجى ملاحظة أنه يختلف عن مجلد Locked.) ، ثم قم بعمل نسخة احتياطية للمجلد الأصلي .locked_vault قبل الاستبدال ومنع إساءة الاستخدام وتسبب ضياع الملفات الموجودة.          
+4.بعد اكتمال العملية ، يرجى الضغط على \"مسح الذاكرة\" في إعدادات التطبيق ، أو أعد تشغيل الهاتف."</string>
+    <string name="request_authorize">تطبيق</string>
+    <string name="request_usage_access_detail">هذه الميزة تحتاج للوصول إلى \"إمكانية الوصول\" لتفعيلها, يرجى النقر على \"موافق\" للتفعيل.</string>
+    <string name="reset">إعادة تعيين</string>
+    <string name="reset_password">إعادة تعيين الرقم السري</string>
+    <string name="reset_password_desc">أدخل بريدك الإلكتروني لطلب كلمة سر جديدة.</string>
+    <string name="reset_password_success">الطلب تم ، يرجى التحقق من عنوان البريد الإلكتروني المسجل للحصول على بريد إلكتروني لإعادة تعيين الرقم السري واتبع الرابط المقدم لإعادة تعيين الرقم السري الخاصة بك.</string>
+    <string name="restore_and_export">إستعادة وتصدير</string>
+    <string name="restore_backup">استعادة النسخ الاحتياطي</string>
+    <string name="restore_backup_detail">سيتم قراءة ملف النسخ الاحتياطي من المسار Locked/Backups/LockedBackup.db في الدليل الجذر للجهاز.</string>
+    <string name="restore_backup_msg">سوف نستخدم ملف النسخ الاحتياطي لاستعادة البيانات. سيتم إعادة تسمية دليل .locked_vault الأصلي إلى .locked_vault.old. ثم سنستخدم ملف النسخ الاحتياطي لإنشاء دليل .locked_vault جديد وبياناته المشفرة. استعادة النسخ الاحتياطي الآن؟</string>
+    <string name="restore_backup_success">استعادة النسخة الاحتياطية بنجاح ، سيتم إعادة تشغيل التطبيق.</string>
+    <string name="restore_file">إستعادة ملف</string>
+    <string name="restore_file_prompt">قم باستعادة الملفات من الخزينة إلى موقعها الأصلي أو قم بإجراء عمليات أخرى</string>
+    <string name="restore_locked_vault_failed">"
+
+يرجى إعادة تشغيل هاتفك والمحاولة مرة أخرى. إذا كنت لا تزال تجد هذا الخطأ ، فيرجى استعادته يدويًا. طريقة الاسترداد هي كما يلي:          
+1.تغيير اسم ملف النسخ الاحتياطي إلى LockedBackup.zip.          
+2.فك الضغط عنه.  
+3.انسخ واستبدل جميع الملفات الموجودة تحت مجلد LockedBackup غير المضغوطة إلى المجلد .locked_vault في الدليل الجذر للجهاز (إنه مجلد مخفي ، فأنت بحاجة إلى تمكين الخيار لرؤية الملفات المخفية حتى تتمكن من رؤيته ، يرجى ملاحظة أنه يختلف عن مجلد Locked.) ، ثم قم بعمل نسخة احتياطية للمجلد الأصلي .locked_vault قبل الاستبدال ومنع إساءة الاستخدام وتسبب ضياع الملفات الموجودة.          
+4.بعد اكتمال العملية ، يرجى الضغط على \"مسح الذاكرة\" في إعدادات التطبيق ، أو أعد تشغيل الهاتف."</string>
+    <string name="restore_multi_file_success">%1$d ملفات تم نقلها من المحذوفات.</string>
+    <string name="restore_now">الإصلاح الأن</string>
+    <string name="restore_one_file_success">ملف واحد تم نقله من المحذوفات.</string>
+    <string name="restore_to">إستعادة إلى</string>
+    <string name="restoring">استعادة …</string>
+    <string name="result_background_color">لون خلفية واجهة الحاسبة</string>
+    <string name="result_second_text_color">لون منطقة الحاسبة النص الثانوي</string>
+    <string name="result_text_color">لون منطقة الحاسبة النص الأساسي</string>
+    <string name="retrieved_files">تم استرداد ملفات%1$d بنجاح</string>
+    <string name="retry">الرجاء المحاولة.</string>
+    <string name="retry_later">الرجاء المحاولة لاحقاً.</string>
+    <string name="return_desktop">الذهاب إلى الشاشة الرئيسية</string>
+    <string name="reverse_password">عكس الرقم السري</string>
+    <string name="reverse_password_explanation">إذا كان الوقت الحالي هو 12:34 ، يكون الرقم السري 4321</string>
+    <string name="reward_author">تبرع</string>
+    <string name="right">يمين</string>
+    <string name="rock_close">هز للاغلاق</string>
+    <string name="rock_close_explanation">هز الجوال للذهاب للشاشة الرئيسية</string>
+    <string name="rock_close_premium">هز للاغلاق (النسخة الكاملة)</string>
+    <string name="roger">فهمتك</string>
+    <string name="rotate">تدوير</string>
+    <string name="s1">حفظ الصورة</string>
+    <string name="s2">هل تريد السماح للإعلان بتخزين الصورة في معرض الصور؟</string>
+    <string name="s3">قبول</string>
+    <string name="s4">رفض</string>
+    <string name="s5">إنشاء حدث تقويم</string>
+    <string name="s6">هل تريد السماح للإعلان بإنشاء حدث تقويم؟</string>
+    <string name="s7">إعلان تجريبي</string>
+    <string name="safe_box">الخزانة</string>
+    <string name="safe_setting">الآمان</string>
+    <string name="save">حفظ</string>
+    <string name="save_picture">حفظ صورة</string>
+    <string name="save_success">تم الحفظ بنجاح.</string>
+    <string name="screen_monitor_intruduce">يتيح لك لقطة المتطفل التعرف بسهولة على من حاول إلغاء قفل جهازك دون إذن منك.</string>
+    <string name="screen_off_action">اغلاق الشاشة</string>
+    <string name="screen_off_action_explanation">حالة التطبيق بعد قفل الشاشة</string>
+    <string name="screen_off_after">بعد إيقاف الشاشة</string>
+    <string name="screen_off_apps_lock_prompt">سيتم إعادة قفل التطبيق ، بعد قفل الشاشة.</string>
+    <string name="screen_off_rehide_app">سيتم إعادة إخفاء التطبيق ، بعد إيقاف الشاشة.</string>
+    <string name="screen_shoot_forbid">حظر إلتقاط صورة للشاشة</string>
+    <string name="screen_shoot_forbid_explanation">حظر لقطات الشاشة لجميع الواجهات في التطبيق</string>
+    <string name="screen_shoot_forbid_premium">حظر إلتقاط صورة للشاشة (النسخة الكاملة)</string>
+    <string name="screen_short">إلتقاط صورة للشاشة</string>
+    <string name="sd_card">بطاقة الذاكرة</string>
+    <string name="search">بحث</string>
+    <string name="search_menu_title">البحث</string>
+    <string name="secret_album">ألبوم سري</string>
+    <string name="secret_camera">كاميرا خاصة</string>
+    <string name="secret_camera_explanation">انقر لإنشاء اختصار سطح المكتب للكاميرا الخاصة ، والذي يمكنه التقاط الصور وتشفيرها تلقائيًا في الخزينة</string>
+    <string name="secret_camera_setting">كاميرا خاصة</string>
+    <string name="security_question_set">حماية الرقم السري</string>
+    <string name="seleck_no_more_than_one">حدد ما لا يزيد عن واحد.</string>
+    <string name="select_all">تحديد الكل</string>
+    <string name="select_browse_file_way">حدد الملف من</string>
+    <string name="select_folder">يرجى أختيار ملجد واحد</string>
+    <string name="select_none">إلغاء تحديد الكل</string>
+    <string name="select_open_duration">أختر الخطة</string>
+    <string name="select_pay_way">اختر طريقة الدفع</string>
+    <string name="select_picture">أختر صورة</string>
+    <string name="select_theme">اختر ثيم</string>
+    <string name="select_validate_way">حدد طريقة التحقق</string>
+    <string name="send">ارسال</string>
+    <string name="send_email_to">الرجاء ارسال الأقتراحات إلى support@secretvault.app.</string>
+    <string name="sending">إرسال…</string>
+    <string name="sent_verification_mail_successfully">تم إرسال بريد التحقق بنجاح</string>
+    <string name="server_maintaining">يتم صيانة الخادم الآن…</string>
+    <string name="set">ضبط</string>
+    <string name="set_calculator_password_msg">"يرجى ضبط كلمة مرور من 4 إلى 8 أرقام في الحاسبة واضغط '=' للتأكيد."</string>
+    <string name="set_calculator_password_title">ضبط كلمة مرور التطبيق</string>
+    <string name="set_cover">وضع غطاء</string>
+    <string name="set_cover_success">تم وضع الغطاء بنجاح.</string>
+    <string name="set_gesture_password_msg">يرجى ضبط فتح النمط أولاً.</string>
+    <string name="set_mock_space_password">أختر الكود الوهمي</string>
+    <string name="set_number_password_msg">يرجى ضبط فتح الكود أولاً.</string>
+    <string name="set_password_explanation">يرجى ضبط كلمة مرور إلغاء القفل ، اضغط على \"التالي\" للاستمرار.</string>
+    <string name="set_password_explanation2">كلمة مرور إلغاء القفل هي الطريقة الوحيدة لعرض البيانات المشفرة قبل تسجيل حساب. إذا قمت بإلغاء تثبيت التطبيق بطريق الخطأ ، فأنت بحاجة إلى إعادة تثبيت التطبيق ، ثم أدخل نفس كلمة مرور إلغاء القفل لمتابعة عرض البيانات المشفرة السابقة.</string>
+    <string name="set_password_explanation2_vault">كلمة مرور إلغاء القفل هي الطريقة الوحيدة لعرض البيانات المشفرة. إذا قمت بإلغاء تثبيت التطبيق بطريق الخطأ ، فأنت بحاجة إلى إعادة تثبيته ، ثم أدخل نفس كلمة مرور إلغاء القفل لمتابعة عرض البيانات المشفرة السابقة.</string>
+    <string name="set_password_explanation_vault">يرجى ضبط حماية كلمة السر الخاصة بك ، اضغط على \"التالي\" للاستمرار.</string>
+    <string name="set_security_question_confirm_msg">هل أنت متأكد من تعيين سؤال الأمان هذا؟ بمجرد أن تنسى إجابة السؤال ، سيتم فقد بياناتك المشفرة.</string>
+    <string name="set_your_password">اختر الرقم السري للإلغاء القفل</string>
+    <string name="setting">الإعدادات</string>
+    <string name="share">مشاركة</string>
+    <string name="share_text_gp">أنا أستخدم Locked ، يمكنه إخفاء الصور ومقاطع الفيديو الخاصة بك ، وغيرها ، إنه رائع للغاية! أنا أوصي به لك. Url: https://play.google.com/store/apps/details?id=com.hld.anzenbokusufake</string>
+    <string name="share_text_gp_lite">أنا أستخدم Locked ، يمكنه إخفاء الصور ومقاطع الفيديو الخاصة بك ، وهكذا ، إنه رائع للغاية! يوصي به لك. Url: https://play.google.com/store/apps/details?id=com.hld.anzenbokusufakelite</string>
+    <string name="share_text_gp_vault">أنا أستخدم Locked ، يمكنه إخفاء الصور ومقاطع الفيديو الخاصة بك ، وهكذا ، إنه رائع للغاية! يوصي به لك. Url: https://play.google.com/store/apps/details?id=com.hld.anzenbokusucal</string>
+    <string name="share_tip_msg">من خلال المشاركة من معرض الصور أو مستعرض الملفات ، يمكنك تحديد الصور ومقاطع الفيديو وغيرها من الملفات وتشفيرها على التطبيق.</string>
+    <string name="shift_out">نقل خارج</string>
+    <string name="shortcut_mark">إختصار</string>
+    <string name="shortcut_mark_detail">ما إذا كنت تريد إضافة علامة التطبيق في الركن الأيمن السفلي من الاختصار</string>
+    <string name="size">حجم النص       </string>
+    <string name="skip_security_question_warning">إعادة تعيين كلمة المرور من خلال السؤال إذا نسيت ذلك.</string>
+    <string name="slide">عرض الشرائح</string>
+    <string name="slideshow_interval">فواصل عرض الشرائح</string>
+    <string name="slideshow_interval_value">%1$d ثواني</string>
+    <string name="slideshow_random_play">عرض الشرائح اللعب العشوائي</string>
+    <string name="slideshow_transition">انتقال الشرائح</string>
+    <string name="slogan">إخفاء الصور والفيديوهات</string>
+    <string name="slogan_bold"><b>>إخفاء الصور والفيديوهات</b></string>
+    <string name="sort">فرز</string>
+    <string name="sort_by_character">بواسطة الرسالة</string>
+    <string name="sort_by_create_time">الترتيب حسب وقت الإنشاء</string>
+    <string name="sort_by_update_time">الترتيب حسب وقت التحديث</string>
+    <string name="sort_mode">وضع الفرز</string>
+    <string name="sort_mode_explanation">التطبيق إخفاء تخطيط رمز جزء</string>
+    <string name="spare_start_number">رقم اللنشر هو *#*#1397#*#*</string>
+    <string name="staggered">شبكة متداخلة</string>
+    <string name="start_app">تطبيق</string>
+    <string name="start_app_failed">فشل في تشغيل التطبيق:%1$s</string>
+    <string name="start_backup">اعمل نسخة احتياطية الان</string>
+    <string name="start_backup_detail">سيتم حفظ ملف النسخ الاحتياطي في Locked/Backups/LockedBackup.db في دليل جذر الجهاز.</string>
+    <string name="start_backup_msg">نظرًا لعوامل مثل حجم البيانات المشفرة ، قد يكون وقت المعالجة أطول قليلاً. اعمل نسخة احتياطية الان؟</string>
+    <string name="start_download_picture">بدء تنزيل الصورة …</string>
+    <string name="start_trial">التجربة مجانا</string>
+    <string name="start_way">أسلوب اللنشر</string>
+    <string name="start_way_of_browser">تصفح نموذج اللنشر</string>
+    <string name="start_way_of_browser_explanation">"1)زيارة الملف:///sdcard/.locked_vault/locked_vault.html في متصفح النظام 
+2)اضغط على زر فتح"</string>
+    <string name="start_way_of_browser_url">file:///sdcard/.locked_vault/locked_vault.html</string>
+    <string name="start_way_of_dial">Launcher from Dialer (Galaxy is invalid)</string>
+    <string name="start_way_of_dial_explanation">"1)فتح الاتصال الهاتفي 
+2)ادخل على وجهة الارقام 
+3)اضغط على زر الارقام"</string>
+    <string name="start_way_of_manager_cloud">فتح التطبيق بواسطة زر المسافة إدارة المساحة</string>
+    <string name="start_way_of_manager_cloud_explanation">"1) > أفتح الاعدادات 
+2) > فتح التطبيقات 
+3) > فتح Locked 
+4) > فتح التخزين 
+5) > إضغط زر إدارة المساحة"</string>
+    <string name="status_bar_background_color">لون خلفية شريط الحالة</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="stop_operate">وقف العملية</string>
+    <string name="storage_not_available_msg">تخزين الجهاز غير متاح! يرجى التحقق من تخزين جهازك وبدء التطبيق مرة أخرى.</string>
+    <string name="storage_space">تخزين</string>
+    <string name="suggestion_feedback">الملاحظات</string>
+    <string name="support_three_devices">يدعم الاستخدام المتزامن ل 3 أجهزة</string>
+    <string name="sure">موافق</string>
+    <string name="sure_alter">تم</string>
+    <string name="sure_cancel_decrypt_files">هل أنت متأكد من الإلغاء؟</string>
+    <string name="sure_cancel_encrypt_files">هل أنت متأكد من الإلغاء؟</string>
+    <string name="sure_cancel_export_files">هل أنت متأكد من الإلغاء؟</string>
+    <string name="sure_cancel_restore_files">هل أنت متأكد من الإلغاء؟</string>
+    <string name="sure_clear_up_selected_file_no_restore">إفراغ الملفات من المحذوفات نهائياً. هل أنت متأكد من التفريغ؟</string>
+    <string name="sure_delete_selected_file">هل أنت متأكد من حذف هذا الملف؟</string>
+    <string name="sure_delete_selected_file_no_restore">حذف الملفات من المحذوفات نهائياً. هل انت متأكد من الحذف؟</string>
+    <string name="sure_delete_selected_folder">سيتم حذف الملفات في هذا المجلد. هل أنت متأكد من حذف هذا المجلد؟</string>
+    <string name="sure_delete_selected_one_file">هل أنت متأكد من حذف هذا الملف؟</string>
+    <string name="sure_export_selected_file">هل أنت متأكد من تصدير هذه الملفات؟</string>
+    <string name="sure_export_selected_folder">تصدير جميع الملفات في هذا المجلد؟</string>
+    <string name="sure_export_selected_one_file">هل أنت متأكد من تصدير هذا الملف؟</string>
+    <string name="sure_restore_selected_file">هل أنت متأكد من استعادة هذه الملفات؟</string>
+    <string name="sure_restore_selected_folder">استعادة جميع الملفات في هذا المجلد؟</string>
+    <string name="sure_restore_selected_one_file">هل أنت متأكد من استعادة هذا الملف؟</string>
+    <string name="sure_second">موافق(%1$d)</string>
+    <string name="system_app">تطبيقات النظام</string>
+    <string name="tell_us_bad_places">هل يمكنك قضاء بعض الوقت الثمين في إخبارنا أين أنت غير راضٍ؟</string>
+    <string name="temp_file_delete_mechanism">وقت حذف الملفات المؤقتة</string>
+    <string name="temp_file_delete_mechanism_msg">من أجل خصوصيتك ، سيتم مسح الملفات المؤقتة للتشفير تلقائيًا بعد قفل التطبيق ، ويمكنك تغييره.</string>
+    <string name="thank_feedback">شكرا لك على ملاحظاتك.</string>
+    <string name="thanks_five_star">نحن نقدر حقًا إذا أعطيتنا خمسة نجوم في متجر جوجل.</string>
+    <string name="theme">الثيم</string>
+    <string name="theme_change">إدارة الثيمات</string>
+    <string name="theme_change_explanation">"Customize the app's look-and-feel, the way you want to"</string>
+    <string name="theme_manager">إدارة الثيمات (النسخة الكاملة)</string>
+    <string name="theme_manager_cal">إدارة الثيمات</string>
+    <string name="three_minute">ثلاث دقائق</string>
+    <string name="three_time">ثلاث مرات</string>
+    <string name="time_password">وقت رمز PIN</string>
+    <string name="time_password_explanation">الرقم السري هو وقت النظام الحالي. إذا كان الوقت الحالي هو 12:34 ، يكون الرقم السري 1234</string>
+    <string name="time_password_is">رقم التعريف الشخصي للوقت الحالي هو %1$s</string>
+    <string name="timer_pin_notice">يرجى ملاحظة أن رقم بن الوقت هو تنسيق على مدار 24 ساعة. على سبيل المثال ، إذا كان الوقت الحالي هو 1:30 مساءً ، فستكون كلمة مرور إلغاء القفل 1330.</string>
+    <string name="tip">تلميحات</string>
+    <string name="tip_me_how_open_msg">هل تحتاج إلى إرشادك كيفية فتحه في المرة القادمة؟</string>
+    <string name="title">العنوان</string>
+    <string name="to_rate">للتقييم</string>
+    <string name="toolbar_dark_theme">ثيم داكن لشريط القائمة</string>
+    <string name="top">أعلى</string>
+    <string name="trash">المحذوفات</string>
+    <string name="try_again">حاول مرة أخري</string>
+    <string name="try_it">محاولة</string>
+    <string name="tutorial">تعليمات</string>
+    <string name="unbind">إلغاء الربط</string>
+    <string name="unbind_account_msg">بعد إلغاء الربط ، سيتم تسجيل الخروج من حسابك ، هل أنت متأكد من إلغاء الربط؟</string>
+    <string name="unbind_advanced_account_msg">بعد إلغاء الربط ، سيتم تسجيل خروج حسابك وستتم إعادة تعيين جميع إعدادات المميزات. هل أنت متأكد من إلغاء الربط؟</string>
+    <string name="unbind_explanation">لا يمكن تسجيل الحساب نفسه إلا على نفس الجهاز في نفس الوقت. يرجى إلغاء الربط قبل وميض أو تسجيل الدخول على الأجهزة الأخرى.</string>
+    <string name="unbind_explanation_plus">يمكن لنفس الحساب دعم تسجيل الدخول على 3 أجهزة في نفس الوقت. يرجى فك قبل فلاش.</string>
+    <string name="unbind_simple">إلغاء الربط</string>
+    <string name="unbind_success">تم إلغاء الربط بنجاح.</string>
+    <string name="unfound_backup_file">لم يتم العثور على ملف النسخ الاحتياطي.</string>
+    <string name="unhide_all">حذف الكل</string>
+    <string name="unhide_all_msg">هل أنت متأكد من إلغاء إخفاء جميع التطبيقات ونقلها خارج القائمة؟</string>
+    <string name="unhide_app_failed">فشل إلغاء إخفاء التطبيق ، تأكد من إعداد وضع مالك الجهاز بنجاح أو أن جهازك هو رووت وانتقل إلى إدارة تفويض الرووت للتخويل</string>
+    <string name="unhide_apps_success">%1$d تطبيقات تم إخفائها بنجاح ونقلها من القائمة.</string>
+    <string name="unhide_first">الرجاء إلغاء الاخفاء أولاً.</string>
+    <string name="unhiding">جارَ إلغاء الإخفاء…</string>
+    <string name="unhiding_and_removing">جارٍ الإزالة من قائمة المخفيات …</string>
+    <string name="unhiding_and_starting">جارِ إلغاء الإخفاء والتشغيل…</string>
+    <string name="uninstall_me">إلغاء التثبيت</string>
+    <string name="uninstall_me_msg">الرجاء إلغاء إخفاء جميع التطبيقات قبل إلغاء هذا التطبيق حتى لا تفقدهم.</string>
+    <string name="uninstall_reinstall_retry">"
+في حالة حدوث هذا الخطأ طوال الوقت ، يرجى إزالة التثبيت وإعادة التثبيت والمحاولة مرة أخرى."</string>
+    <string name="unknown_error">خطأ غير معروف.</string>
+    <string name="unlock_mode">نوع القفل</string>
+    <string name="unlock_mode_gesture">النمط</string>
+    <string name="unlock_mode_number">الرقم السري</string>
+    <string name="unlock_mode_setting">نوع القفل</string>
+    <string name="unlock_mode_time">الكود الوقتي</string>
+    <string name="unlock_mode_time_premium">الكود الوقتي (النسخة الكاملة)</string>
+    <string name="unlock_wallpaper">خلفية شاشة القفل</string>
+    <string name="unregister_email">عنوان البريد الإلكتروني غير مسجل.</string>
+    <string name="update">الترقية</string>
+    <string name="update_account">إحصل على النسخة الكاملة</string>
+    <string name="update_and_restore_account">الذهاب للنسخة الكاملة / استعادة المشتريات</string>
+    <string name="update_app">تحديث</string>
+    <string name="update_content">التغيير:</string>
+    <string name="update_now">الترقية الآن</string>
+    <string name="update_to_advanced_account">الحصول على النسخة الكاملة</string>
+    <string name="updating_account_info">تحديث معلومات الحساب …</string>
+    <string name="upgrading_database">جاري ترقية قاعدة البيانات …</string>
+    <string name="use_fingerprint_unlock">استخدام البصمة للفتح</string>
+    <string name="use_fingerprint_unlock_spp">استخدام البصمة لفتح \"%1$s\"</string>
+    <string name="user_agreement">شروط الخدمة</string>
+    <string name="user_agreement_has_link"><u>شروط الخدمة</u></string>
+    <string name="username_already_exist">اسم المستخدم موجود بالفعل.</string>
+    <string name="valid_period">تاريخ الانتهاء：%1$s</string>
+    <string name="validate_by_security_question">تأكيد حماية الرقم السري</string>
+    <string name="validate_by_security_question2">تأكيد حماية الرقم السري.</string>
+    <string name="validate_security_question">تأكيد حماية الرقم السري</string>
+    <string name="validate_success_msg">تم التحقق من الصحة بنجاح ، وتم مسح كلمة مرور إلغاء القفل. يرجى إعادة تعيينها.</string>
+    <string name="validating">التحقق من صحة …</string>
+    <string name="verify_email">إرسال بريد التحقق</string>
+    <string name="verify_success">تحقق بنجاح</string>
+    <string name="verify_success_draw_pattern">تحقق بنجاح ، يرجى رسم هذا النمط.</string>
+    <string name="version_update">التحقق من التحديثات</string>
+    <string name="vibrate_feedback">ملاحظات اللمس</string>
+    <string name="video">فيديوهات</string>
+    <string name="video_play_method">وضع تشغيل الفيديو</string>
+    <string name="video_play_method_explanation">استخدم مشغل الفيديو المدمج في التطبيق لفتح الفيديو وتشغيله</string>
+    <string name="view_app_version">عرض إصدار التطبيق</string>
+    <string name="view_detail">عرض التفاصيل</string>
+    <string name="view_note">عرض الملاحظة</string>
+    <string name="view_now">انظر الآن</string>
+    <string name="view_tutorial">عرض البرنامج التعليمي</string>
+    <string name="vip_function_explanation">بدون إعلانات ، ميزات قوية ، أمان كثر!</string>
+    <string name="volunteers">المتطوعون</string>
+    <string name="wait_operation_complete">الرجاء الانتظار حتى تكتمل العملية الحالية.</string>
+    <string name="waring">تلميحات</string>
+    <string name="warm_tip">تلميحات</string>
+    <string name="warm_tips_msg">لضمان الاستخدام المستقر لميزة \"%1$s\" , يرجى إضافة التطبيق إلى القائمة البيضاء أثناء تنظيف قفل الشاشة وعدم تنظيف التطبيق والسماح بتشغيل التطبيق تلقائيًا.</string>
+    <string name="watermark_label_prefix">AdMob -</string>
+    <string name="we_chat">WeChat</string>
+    <string name="welcome_to_privacysafe">مرحبًا بك في Locked</string>
+    <string name="with"> و </string>
+    <string name="word_count">عدد:%1$d</string>
+    <string name="yes">نعم</string>
+    <string name="your_password_is">رقمك السري هو %1$s</string>
+    <string name="your_password_will_be_send">"سيتم إرسال كلمة مرورك إلى معرف البريد الإلكتروني التالي.
+
+%1$s"</string>
+    <string name="your_pattern">"رقمك السري هو %1$s.
+
+تلميحه: يتم ترتيب نقاط النمط من %2$d الى %3$d. 
+على النحو التالي: 
+
+1      2      3 
+
+4      5      6 
+
+7      8      9"</string>
+    <string name="your_pattern2">"رقمك السري هو %1$s.
+
+تلميحه: يتم ترتيب نقاط النمط من %2$d الى %3$d. 
+على النحو التالي: 
+
+0      1      2 
+
+3      4      5 
+
+6      7      8"</string>
+    <string name="your_timer_password">"كلمة مرورك هي وقت النظام الحالي. 
+تلميحات：يرجى ملاحظة أن رقم بن الوقت هو تنسيق على مدار 24 ساعة. على سبيل المثال ، إذا كان الوقت الحالي هو 1:30 مساءً ، فستكون كلمة مرور إلغاء القفل 1330."</string>
+    <string name="your_timer_password_reverse">"كلمة المرور هي وقت النظام الحالي وهي كلمة المرور العكسية (إذا كان الوقت الحالي هو 12:34 ، تكون كلمة المرور 4321). 
+ملاحظة：يرجى ملاحظة أن رقم بن الوقت هو تنسيق على مدار 24 ساعة. على سبيل المثال ، إذا كان الوقت الحالي هو 1:30 مساءً ، فستكون كلمة مرور إلغاء القفل 1330."</string>
+    <string name="zoom">تقريب</string>
+</resources>

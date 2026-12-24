@@ -1,0 +1,163 @@
+.class public abstract Lcom/smaato/sdk/interstitial/model/csm/InterstitialCsmBaseDelegate;
+.super Ljava/lang/Object;
+.source "Proguard"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/smaato/sdk/interstitial/model/csm/InterstitialCsmBaseDelegate$CsmBaseDelegateListener;
+    }
+.end annotation
+
+
+# instance fields
+.field protected delegateListener:Lcom/smaato/sdk/interstitial/model/csm/InterstitialCsmBaseDelegate$CsmBaseDelegateListener;
+
+.field protected final onAdFailedToLoad:Ljava/lang/Runnable;
+
+.field protected final onAdLoaded:Lcom/smaato/sdk/core/util/fi/Consumer;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lcom/smaato/sdk/core/util/fi/Consumer<",
+            "Lcom/smaato/sdk/interstitial/model/csm/InterstitialCsmBaseDelegate;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field protected final onCsmAdClicked:Ljava/lang/Runnable;
+
+.field protected final onCsmAdTtlExpired:Ljava/lang/Runnable;
+
+
+# direct methods
+.method public constructor <init>(Lcom/smaato/sdk/core/util/fi/Consumer;Ljava/lang/Runnable;Ljava/lang/Runnable;Ljava/lang/Runnable;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/smaato/sdk/core/util/fi/Consumer<",
+            "Lcom/smaato/sdk/interstitial/model/csm/InterstitialCsmBaseDelegate;",
+            ">;",
+            "Ljava/lang/Runnable;",
+            "Ljava/lang/Runnable;",
+            "Ljava/lang/Runnable;",
+            ")V"
+        }
+    .end annotation
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lcom/smaato/sdk/interstitial/model/csm/InterstitialCsmBaseDelegate;->onAdLoaded:Lcom/smaato/sdk/core/util/fi/Consumer;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, Lcom/smaato/sdk/interstitial/model/csm/InterstitialCsmBaseDelegate;->onAdFailedToLoad:Ljava/lang/Runnable;
+
+    .line 7
+    .line 8
+    iput-object p3, p0, Lcom/smaato/sdk/interstitial/model/csm/InterstitialCsmBaseDelegate;->onCsmAdClicked:Ljava/lang/Runnable;
+
+    .line 9
+    .line 10
+    iput-object p4, p0, Lcom/smaato/sdk/interstitial/model/csm/InterstitialCsmBaseDelegate;->onCsmAdTtlExpired:Ljava/lang/Runnable;
+
+    .line 11
+    .line 12
+    return-void
+.end method
+
+
+# virtual methods
+.method public onAdClicked()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/smaato/sdk/interstitial/model/csm/InterstitialCsmBaseDelegate;->onCsmAdClicked:Ljava/lang/Runnable;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Ljava/lang/Runnable;->run()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public onAdClosed()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/smaato/sdk/interstitial/model/csm/InterstitialCsmBaseDelegate;->delegateListener:Lcom/smaato/sdk/interstitial/model/csm/InterstitialCsmBaseDelegate$CsmBaseDelegateListener;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-interface {v0}, Lcom/smaato/sdk/interstitial/model/csm/InterstitialCsmBaseDelegate$CsmBaseDelegateListener;->onAdClosed()V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_0
+    return-void
+.end method
+
+.method public onAdFailedToLoad()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/smaato/sdk/interstitial/model/csm/InterstitialCsmBaseDelegate;->onAdFailedToLoad:Ljava/lang/Runnable;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Ljava/lang/Runnable;->run()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public onAdLoaded()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/smaato/sdk/interstitial/model/csm/InterstitialCsmBaseDelegate;->onAdLoaded:Lcom/smaato/sdk/core/util/fi/Consumer;
+
+    .line 2
+    .line 3
+    invoke-interface {v0, p0}, Lcom/smaato/sdk/core/util/fi/Consumer;->accept(Ljava/lang/Object;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public onAdTTLExpired()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/smaato/sdk/interstitial/model/csm/InterstitialCsmBaseDelegate;->onCsmAdTtlExpired:Ljava/lang/Runnable;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Ljava/lang/Runnable;->run()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public abstract showAd()V
+.end method

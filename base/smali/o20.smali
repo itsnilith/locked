@@ -1,0 +1,15 @@
+.class public final synthetic Lo20;
+.super Ljava/lang/Object;
+.source "Proguard"
+
+
+# direct methods
+.method public static bridge synthetic Wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww(Landroid/content/pm/PackageManager;)Z
+    .locals 0
+
+    invoke-virtual {p0}, Landroid/content/pm/PackageManager;->isInstantApp()Z
+
+    move-result p0
+
+    return p0
+.end method

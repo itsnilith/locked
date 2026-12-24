@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="array_sort">
+        <item>Name</item>
+        <item>Added</item>
+        <item>Created</item>
+        <item>Size</item>
+    </string-array>
+    <string-array name="operate_folder">
+        <item>Rename</item>
+        <item>Delete</item>
+        <item>Restore</item>
+        <item>Move</item>
+        <item>Export</item>
+        <item>Set Cover</item>
+    </string-array>
+    <string-array name="operate_folder_child_empty">
+        <item>Rename</item>
+        <item>Delete</item>
+    </string-array>
+    <string-array name="operate_hide_app">
+        <item>Run</item>
+        <item>Hide</item>
+        <item>Remove from List</item>
+        <item>Create a Desktop Shortcut</item>
+        <item>Add to Common</item>
+        <item>App Info</item>
+    </string-array>
+    <string-array name="operate_hide_app_sort_mode">
+        <item>Run</item>
+        <item>Hide</item>
+        <item>Remove from List</item>
+        <item>Create a Desktop Shortcut</item>
+        <item>App Info</item>
+    </string-array>
+    <string-array name="operate_hide_app_unlove">
+        <item>Run</item>
+        <item>Hide</item>
+        <item>Remove from List</item>
+        <item>Create a Desktop Shortcut</item>
+        <item>Cancel from Common</item>
+        <item>App Info</item>
+    </string-array>
+    <string-array name="operate_unhide_app">
+        <item>Run</item>
+        <item>Unhide</item>
+        <item>Remove from List</item>
+        <item>Create a Desktop Shortcut</item>
+        <item>Add to Common</item>
+        <item>App Info</item>
+    </string-array>
+    <string-array name="operate_unhide_app_sort_mode">
+        <item>Run</item>
+        <item>Unhide</item>
+        <item>Remove from List</item>
+        <item>Create a Desktop Shortcut</item>
+        <item>App Info</item>
+    </string-array>
+    <string-array name="operate_unhide_app_unlove">
+        <item>Run</item>
+        <item>Unhide</item>
+        <item>Remove from List</item>
+        <item>Create a Desktop Shortcut</item>
+        <item>Cancel from Common</item>
+        <item>App Info</item>
+    </string-array>
+</resources>

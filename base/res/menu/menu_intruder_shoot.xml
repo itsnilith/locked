@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@id/error_password_time" android:orderInCategory="100" android:title="@string/error_password_input_time" app:showAsAction="never" />
+    <item android:id="@id/disable_intruder_shoot" android:orderInCategory="200" android:title="@string/disable_intruder_shoot" app:showAsAction="never" />
+    <item android:id="@id/clear_up" android:orderInCategory="300" android:title="@string/clear_up" app:showAsAction="never" />
+</menu>

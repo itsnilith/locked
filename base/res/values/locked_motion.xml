@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="LockedMotion" parent="@android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@anim/locked_openenter</item>
+        <item name="android:activityOpenExitAnimation">@anim/locked_openexit</item>
+        <item name="android:activityCloseEnterAnimation">@anim/locked_closeenter</item>
+        <item name="android:activityCloseExitAnimation">@anim/locked_closeexit</item>
+    </style>
+</resources>

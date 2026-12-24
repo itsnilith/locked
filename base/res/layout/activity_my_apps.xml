@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/root_layout"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/appbar_layout" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/my_apps_recycler_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="15.0dip" android:paddingEnd="15.0dip" />
+</LinearLayout>

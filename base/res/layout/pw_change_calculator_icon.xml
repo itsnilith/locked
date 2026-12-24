@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:background="@color/item_background" android:elevation="5.0dip" style="@style/root_layout"
+      xmlns:android="http://schemas.android.com/apk/res/android">
+        <ImageView android:id="@id/calculator0_iv" android:padding="5.0dip" android:layout_width="38.0dip" android:layout_height="38.0dip" android:src="@mipmap/ic_calculator_launcher" android:contentDescription="@null" />
+        <ImageView android:id="@id/calculator1_iv" android:padding="5.0dip" android:layout_width="38.0dip" android:layout_height="38.0dip" android:src="@mipmap/ic_calculator1" android:contentDescription="@null" />
+        <ImageView android:id="@id/calculator2_iv" android:padding="5.0dip" android:layout_width="38.0dip" android:layout_height="38.0dip" android:src="@mipmap/ic_calculator2" android:contentDescription="@null" />
+        <ImageView android:id="@id/calculator3_iv" android:padding="5.0dip" android:layout_width="38.0dip" android:layout_height="38.0dip" android:src="@mipmap/ic_calculator3" android:contentDescription="@null" />
+        <ImageView android:id="@id/calculator4_iv" android:padding="5.0dip" android:layout_width="38.0dip" android:layout_height="38.0dip" android:src="@mipmap/ic_calculator4" android:contentDescription="@null" />
+        <ImageView android:id="@id/calculator5_iv" android:padding="5.0dip" android:layout_width="38.0dip" android:layout_height="38.0dip" android:src="@mipmap/ic_calculator5" android:contentDescription="@null" />
+        <ImageView android:id="@id/calculator6_iv" android:padding="5.0dip" android:layout_width="38.0dip" android:layout_height="38.0dip" android:src="@mipmap/ic_calculator6" android:contentDescription="@null" />
+        <ImageView android:id="@id/calculator7_iv" android:padding="5.0dip" android:layout_width="38.0dip" android:layout_height="38.0dip" android:src="@mipmap/ic_calculator7" android:contentDescription="@null" />
+        <ImageView android:id="@id/calculator8_iv" android:padding="5.0dip" android:layout_width="38.0dip" android:layout_height="38.0dip" android:src="@mipmap/ic_calculator8" android:contentDescription="@null" />
+        <ImageView android:id="@id/calculator9_iv" android:padding="5.0dip" android:layout_width="38.0dip" android:layout_height="38.0dip" android:src="@mipmap/ic_calculator9" android:contentDescription="@null" />
+    </LinearLayout>
+</ScrollView>

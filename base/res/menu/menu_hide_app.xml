@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_action_action_search" android:id="@id/action_search" android:orderInCategory="1" android:title="@string/search" app:showAsAction="always" />
+    <item android:id="@id/help" android:orderInCategory="2" android:title="@string/tutorial" app:showAsAction="never" />
+    <item android:id="@id/find_lost_app" android:orderInCategory="3" android:title="@string/find_lost_app" app:showAsAction="never" />
+    <item android:id="@id/copy_cmd" android:orderInCategory="4" android:title="@string/copy_adb_cmd" app:showAsAction="never" />
+    <item android:id="@id/unhide_all" android:orderInCategory="5" android:title="@string/unhide_all" app:showAsAction="never" />
+    <item android:id="@id/hide_all" android:orderInCategory="6" android:title="@string/one_key_hide" app:showAsAction="never" />
+    <item android:id="@id/one_key_unhide_all" android:orderInCategory="7" android:title="@string/one_key_unhide" app:showAsAction="never" />
+    <item android:id="@id/custom_wallpaper" android:orderInCategory="8" android:title="@string/custom_app_hide_wallpaper" app:showAsAction="never" />
+    <item android:id="@id/text_color" android:orderInCategory="9" android:title="@string/dark_color" app:showAsAction="never" />
+    <item android:id="@id/default_wallpaper" android:orderInCategory="10" android:title="@string/default_wallpaper" app:showAsAction="never" />
+</menu>

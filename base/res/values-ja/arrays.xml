@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="array_sort">
+        <item>名前</item>
+        <item>追加</item>
+        <item>作成</item>
+        <item>サイズ</item>
+    </string-array>
+    <string-array name="operate_folder">
+        <item>名前変更</item>
+        <item>削除</item>
+        <item>復元</item>
+        <item>移動</item>
+        <item>エクスポート</item>
+        <item>カバーを設定する</item>
+    </string-array>
+    <string-array name="operate_folder_child_empty">
+        <item>名前変更</item>
+        <item>削除</item>
+    </string-array>
+    <string-array name="operate_hide_app">
+        <item>実行する</item>
+        <item>隠す</item>
+        <item>リストから削除する</item>
+        <item>ホーム画面へのショートカットを作成する</item>
+        <item>共通に追加</item>
+        <item>アプリ情報</item>
+    </string-array>
+    <string-array name="operate_hide_app_sort_mode">
+        <item>実行する</item>
+        <item>隠す</item>
+        <item>リストから削除する</item>
+        <item>ホーム画面へのショートカットを作成する</item>
+        <item>アプリ情報</item>
+    </string-array>
+    <string-array name="operate_hide_app_unlove">
+        <item>実行する</item>
+        <item>隠す</item>
+        <item>リストから削除する</item>
+        <item>ホーム画面へのショートカットを作成する</item>
+        <item>共通からキャンセル</item>
+        <item>アプリ情報</item>
+    </string-array>
+    <string-array name="operate_unhide_app">
+        <item>実行する</item>
+        <item>再表示</item>
+        <item>リストから削除する</item>
+        <item>ホーム画面へのショートカットを作成する</item>
+        <item>共通に追加</item>
+        <item>アプリ情報</item>
+    </string-array>
+    <string-array name="operate_unhide_app_sort_mode">
+        <item>実行する</item>
+        <item>再表示</item>
+        <item>リストから削除する</item>
+        <item>ホーム画面へのショートカットを作成する</item>
+        <item>アプリ情報</item>
+    </string-array>
+    <string-array name="operate_unhide_app_unlove">
+        <item>実行する</item>
+        <item>再表示</item>
+        <item>リストから削除する</item>
+        <item>ホーム画面へのショートカットを作成する</item>
+        <item>共通からキャンセル</item>
+        <item>アプリ情報</item>
+    </string-array>
+</resources>

@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="array_sort">
+        <item>名称</item>
+        <item>添加时间</item>
+        <item>创建时间</item>
+        <item>大小</item>
+    </string-array>
+    <string-array name="button_vice1">
+        <item>平方根</item>
+        <item>立方根</item>
+        <item>开方</item>
+        <item>随机复数</item>
+        <item>随机整数</item>
+        <item>绝对值</item>
+        <item>常用对数</item>
+        <item>自然对数</item>
+        <item>对数</item>
+        <item>最小</item>
+        <item>最大</item>
+        <item>阶乘</item>
+        <item>正弦</item>
+        <item>余弦</item>
+        <item>正切</item>
+        <item>反正弦</item>
+        <item>反余弦</item>
+        <item>反正切</item>
+        <item>实部</item>
+        <item>虚部</item>
+        <item>辐角</item>
+        <item>模长</item>
+        <item>寄存</item>
+        <item>共轭复数</item>
+        <item>导函数</item>
+        <item>累加求和</item>
+        <item>极限</item>
+        <item>求值</item>
+        <item>函数零点</item>
+        <item>定积分</item>
+        <item>e底指数</item>
+        <item>最大公约</item>
+        <item>最小公倍</item>
+        <item>排列</item>
+        <item>组合</item>
+        <item>伽玛函数</item>
+        <item>四舍五入</item>
+        <item>向下取整</item>
+        <item>向上取整</item>
+        <item>取正负号</item>
+        <item>取余</item>
+        <item>质数</item>
+        <item>判断质数</item>
+        <item>输出精度</item>
+        <item>输出进制</item>
+    </string-array>
+    <string-array name="button_vice2">
+        <item>上次运算</item>
+        <item>寄存器</item>
+        <item>圆周率</item>
+        <item>自然底数</item>
+        <item>法拉第</item>
+        <item>普朗克</item>
+        <item>约化普朗克</item>
+        <item>欧拉</item>
+        <item>黄金分割</item>
+        <item>光速</item>
+        <item>阿伏伽德罗</item>
+        <item>理想气体</item>
+        <item>卡钦</item>
+        <item>玻尔兹曼</item>
+        <item>万有引力</item>
+        <item>磁通量子</item>
+        <item>真</item>
+        <item>假</item>
+        <item>电子质量</item>
+        <item>质子质量</item>
+        <item>中子质量</item>
+    </string-array>
+    <string-array name="operate_folder">
+        <item>重命名</item>
+        <item>删除</item>
+        <item>恢复</item>
+        <item>移动</item>
+        <item>导出</item>
+        <item>设置封面</item>
+    </string-array>
+    <string-array name="operate_folder_child_empty">
+        <item>重命名</item>
+        <item>删除</item>
+    </string-array>
+    <string-array name="operate_hide_app">
+        <item>运行</item>
+        <item>隐藏</item>
+        <item>移出列表</item>
+        <item>创建桌面快捷方式</item>
+        <item>添加到常用</item>
+        <item>应用信息</item>
+    </string-array>
+    <string-array name="operate_hide_app_sort_mode">
+        <item>运行</item>
+        <item>隐藏</item>
+        <item>移出列表</item>
+        <item>创建桌面快捷方式</item>
+        <item>应用信息</item>
+    </string-array>
+    <string-array name="operate_hide_app_unlove">
+        <item>运行</item>
+        <item>隐藏</item>
+        <item>移出列表</item>
+        <item>创建桌面快捷方式</item>
+        <item>从常用取消</item>
+        <item>应用信息</item>
+    </string-array>
+    <string-array name="operate_unhide_app">
+        <item>运行</item>
+        <item>取消隐藏</item>
+        <item>移出列表</item>
+        <item>创建桌面快捷方式</item>
+        <item>添加到常用</item>
+        <item>应用信息</item>
+    </string-array>
+    <string-array name="operate_unhide_app_sort_mode">
+        <item>运行</item>
+        <item>取消隐藏</item>
+        <item>移出列表</item>
+        <item>创建桌面快捷方式</item>
+        <item>应用信息</item>
+    </string-array>
+    <string-array name="operate_unhide_app_unlove">
+        <item>运行</item>
+        <item>取消隐藏</item>
+        <item>移出列表</item>
+        <item>创建桌面快捷方式</item>
+        <item>从常用取消</item>
+        <item>应用信息</item>
+    </string-array>
+</resources>

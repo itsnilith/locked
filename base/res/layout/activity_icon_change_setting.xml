@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/root_layout"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/appbar_layout" />
+    <ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView android:layout_gravity="center" android:id="@id/fake_icon_logo_iv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30.0dip" android:src="@mipmap/ic_fake_icon" />
+            <TextView android:textSize="@dimen/popup_title" android:textColor="@color/primary_text" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:text="@string/choose_an_icon" />
+            <TextView android:textSize="@dimen/big_small2" android:textColor="@color/secondary_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="40.0dip" android:text="@string/choose_an_icon_msg" android:paddingStart="30.0dip" android:paddingEnd="30.0dip" />
+            <LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:paddingStart="10.0dip" android:paddingEnd="10.0dip">
+                <ImageView android:layout_gravity="start" android:id="@id/cal1_tv" android:layout_width="0.0dip" android:layout_height="wrap_content" android:src="@mipmap/ic_calc_1" android:layout_weight="1.0" />
+                <ImageView android:id="@id/cal2_tv" android:layout_width="0.0dip" android:layout_height="wrap_content" android:src="@mipmap/ic_calc_2" android:layout_weight="1.0" />
+                <ImageView android:id="@id/cal3_tv" android:layout_width="0.0dip" android:layout_height="wrap_content" android:src="@mipmap/ic_calc_3" android:layout_weight="1.0" />
+                <ImageView android:id="@id/cal4_tv" android:layout_width="0.0dip" android:layout_height="wrap_content" android:src="@mipmap/ic_calc_4" android:layout_weight="1.0" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:paddingStart="10.0dip" android:paddingEnd="10.0dip">
+                <ImageView android:id="@id/cal5_tv" android:layout_width="0.0dip" android:layout_height="wrap_content" android:src="@mipmap/ic_calc_5" android:layout_weight="1.0" />
+                <ImageView android:id="@id/cal6_tv" android:layout_width="0.0dip" android:layout_height="wrap_content" android:src="@mipmap/ic_calc_6" android:layout_weight="1.0" />
+                <ImageView android:id="@id/cal7_tv" android:layout_width="0.0dip" android:layout_height="wrap_content" android:src="@mipmap/ic_calc_7" android:layout_weight="1.0" />
+                <ImageView android:id="@id/cal8_tv" android:layout_width="0.0dip" android:layout_height="wrap_content" android:src="@mipmap/ic_calc_8" android:layout_weight="1.0" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

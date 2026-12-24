@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_round" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:src="@mipmap/ic_slider" />
+    <TextView android:textSize="@dimen/big_medium" android:textColor="@color/secondary_text" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/add_to_vault" />
+    <HorizontalScrollView android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:id="@id/add_to_vault_group" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/add_picture_group" android:background="?selectableItemBackgroundBorderless" android:layout_width="85.0dip" android:layout_height="wrap_content">
+                <ImageView android:background="@drawable/bg_menu_add_picture" android:padding="12.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_menu_picture" />
+                <TextView android:textSize="@dimen/small" android:textColor="@color/primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/picture" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/add_video_group" android:background="?selectableItemBackgroundBorderless" android:layout_width="85.0dip" android:layout_height="wrap_content">
+                <ImageView android:background="@drawable/bg_menu_add_video" android:padding="12.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_menu_video" />
+                <TextView android:textSize="@dimen/small" android:textColor="@color/primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/video" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/add_document_group" android:background="?selectableItemBackgroundBorderless" android:layout_width="85.0dip" android:layout_height="wrap_content">
+                <ImageView android:background="@drawable/bg_menu_add_document" android:padding="12.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_menu_document" />
+                <TextView android:textSize="@dimen/small" android:textColor="@color/primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/document" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/add_files_group" android:background="?selectableItemBackgroundBorderless" android:layout_width="85.0dip" android:layout_height="wrap_content">
+                <ImageView android:background="@drawable/bg_menu_add_files" android:padding="12.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_menu_all_files" />
+                <TextView android:textSize="@dimen/small" android:textColor="@color/primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/file" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/new_folder_group" android:background="?selectableItemBackgroundBorderless" android:layout_width="85.0dip" android:layout_height="wrap_content">
+                <ImageView android:background="@drawable/bg_menu_new_folder" android:padding="12.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_menu_new_folder" />
+                <TextView android:textSize="@dimen/small" android:textColor="@color/primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/create_new_folder" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/capture_group" android:background="?selectableItemBackgroundBorderless" android:layout_width="85.0dip" android:layout_height="wrap_content">
+                <ImageView android:background="@drawable/bg_menu_capture" android:padding="12.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_menu_capture" />
+                <TextView android:textSize="@dimen/small" android:textColor="@color/primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/capture" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/record_video_group" android:background="?selectableItemBackgroundBorderless" android:layout_width="85.0dip" android:layout_height="wrap_content">
+                <ImageView android:background="@drawable/bg_menu_record_video" android:padding="12.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_menu_record_video" />
+                <TextView android:textSize="@dimen/small" android:textColor="@color/primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:text="@string/record_video" />
+            </LinearLayout>
+        </LinearLayout>
+    </HorizontalScrollView>
+</LinearLayout>

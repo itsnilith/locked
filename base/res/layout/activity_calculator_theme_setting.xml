@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/root_layout"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:background="@color/container_background_light" style="@style/root_layout">
+        <include layout="@layout/appbar_layout" />
+        <ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <LinearLayout android:orientation="vertical" android:background="@color/container_background_light" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+                <RelativeLayout android:id="@id/status_bar_theme_group" style="@style/common_setting_rlyt">
+                    <ImageView android:id="@id/status_bar_theme_iv" android:background="@drawable/bg_theme_calculator_numeric_color" style="@style/theme_manager_color_iv" />
+                    <TextView android:textColor="@color/primary_text_light" android:text="@string/status_bar_background_color" android:layout_toStartOf="@id/status_bar_theme_iv" style="@style/common_setting_single_title_tv" />
+                </RelativeLayout>
+                <View android:id="@id/status_bar_theme_group_dv" style="@style/common_setting_divider_light" />
+                <RelativeLayout android:id="@id/result_theme_group" style="@style/common_setting_rlyt">
+                    <ImageView android:id="@id/result_theme_iv" android:background="@drawable/bg_theme_calculator_result_color" style="@style/theme_manager_color_iv" />
+                    <TextView android:textColor="@color/primary_text_light" android:text="@string/result_background_color" android:layout_toStartOf="@id/result_theme_iv" style="@style/common_setting_single_title_tv" />
+                </RelativeLayout>
+                <View style="@style/common_setting_divider_light" />
+                <RelativeLayout android:id="@id/numeric_theme_group" style="@style/common_setting_rlyt">
+                    <ImageView android:id="@id/numeric_theme_iv" android:background="@drawable/bg_theme_calculator_numeric_color" style="@style/theme_manager_color_iv" />
+                    <TextView android:textColor="@color/primary_text_light" android:text="@string/numeric_background_color" android:layout_toStartOf="@id/numeric_theme_iv" style="@style/common_setting_single_title_tv" />
+                </RelativeLayout>
+                <View style="@style/common_setting_divider_light" />
+                <RelativeLayout android:id="@id/operator_theme_group" style="@style/common_setting_rlyt">
+                    <ImageView android:id="@id/operator_theme_iv" android:background="@drawable/bg_theme_calculator_operator_color" style="@style/theme_manager_color_iv" />
+                    <TextView android:textColor="@color/primary_text_light" android:text="@string/operator_background_color" android:layout_toStartOf="@id/operator_theme_iv" style="@style/common_setting_single_title_tv" />
+                </RelativeLayout>
+                <View style="@style/common_setting_divider_light" />
+                <RelativeLayout android:id="@id/function_theme_group" style="@style/common_setting_rlyt">
+                    <ImageView android:id="@id/function_theme_iv" android:background="@drawable/bg_theme_calculator_function_color" style="@style/theme_manager_color_iv" />
+                    <TextView android:textColor="@color/primary_text_light" android:text="@string/function_background_color" android:layout_toStartOf="@id/function_theme_iv" style="@style/common_setting_single_title_tv" />
+                </RelativeLayout>
+                <View style="@style/settings_divider_thick_light" />
+                <RelativeLayout android:id="@id/toolbar_dark_color_group" style="@style/common_setting_rlyt">
+                    <Switch android:id="@id/toolbar_dark_color_switch" android:checked="false" style="@style/common_setting_switch" />
+                    <TextView android:textColor="@color/primary_text_light" android:text="@string/toolbar_dark_theme" android:layout_toStartOf="@id/toolbar_dark_color_switch" style="@style/common_setting_single_title_tv" />
+                </RelativeLayout>
+                <View style="@style/settings_divider_thick_light" />
+                <RelativeLayout android:id="@id/result_theme_text_group" style="@style/common_setting_rlyt">
+                    <ImageView android:id="@id/result_theme_text_iv" android:background="@drawable/bg_theme_calculator_result_color" style="@style/theme_manager_color_iv" />
+                    <TextView android:textColor="@color/primary_text_light" android:text="@string/result_text_color" android:layout_toStartOf="@id/result_theme_text_iv" style="@style/common_setting_single_title_tv" />
+                </RelativeLayout>
+                <View style="@style/common_setting_divider_light" />
+                <RelativeLayout android:id="@id/result_theme_second_text_group" style="@style/common_setting_rlyt">
+                    <ImageView android:id="@id/result_theme_second_text_iv" android:background="@drawable/bg_theme_calculator_operator_color" style="@style/theme_manager_color_iv" />
+                    <TextView android:textColor="@color/primary_text_light" android:text="@string/result_second_text_color" android:layout_toStartOf="@id/result_theme_second_text_iv" style="@style/common_setting_single_title_tv" />
+                </RelativeLayout>
+                <View style="@style/common_setting_divider_light" />
+                <RelativeLayout android:id="@id/numeric_theme_text_group" style="@style/common_setting_rlyt">
+                    <ImageView android:id="@id/numeric_theme_text_iv" android:background="@drawable/bg_theme_calculator_result_color" style="@style/theme_manager_color_iv" />
+                    <TextView android:textColor="@color/primary_text_light" android:text="@string/numeric_text_color" android:layout_toStartOf="@id/numeric_theme_text_iv" style="@style/common_setting_single_title_tv" />
+                </RelativeLayout>
+                <View style="@style/common_setting_divider_light" />
+                <RelativeLayout android:id="@id/operator_theme_text_group" style="@style/common_setting_rlyt">
+                    <ImageView android:id="@id/operator_theme_text_iv" android:background="@drawable/bg_theme_calculator_result_color" style="@style/theme_manager_color_iv" />
+                    <TextView android:textColor="@color/primary_text_light" android:text="@string/operator_text_color" android:layout_toStartOf="@id/operator_theme_text_iv" style="@style/common_setting_single_title_tv" />
+                </RelativeLayout>
+                <View style="@style/common_setting_divider_light" />
+                <RelativeLayout android:id="@id/function_theme_text_group" style="@style/common_setting_rlyt">
+                    <ImageView android:id="@id/function_theme_text_iv" android:background="@drawable/bg_theme_calculator_result_color" style="@style/theme_manager_color_iv" />
+                    <TextView android:textColor="@color/primary_text_light" android:text="@string/function_text_color" android:layout_toStartOf="@id/function_theme_text_iv" style="@style/common_setting_single_title_tv" />
+                </RelativeLayout>
+                <View style="@style/common_setting_divider_light" />
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+</LinearLayout>

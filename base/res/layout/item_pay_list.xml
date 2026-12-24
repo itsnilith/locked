@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="?selectableItemBackground" android:padding="@dimen/item_margin" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/big_small" android:textColor="@color/secondary_text" android:layout_gravity="end" android:id="@id/order_status_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_marginStart="@dimen/widget_margin" android:layout_marginEnd="@dimen/item_margin" android:layout_alignParentEnd="true" />
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_marginStart="@dimen/item_margin" android:layout_toStartOf="@id/order_status_tv" android:layout_alignParentStart="true">
+        <TextView android:textSize="@dimen/big_small" android:textColor="@color/primary_text" android:ellipsize="end" android:id="@id/order_id_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="@dimen/big_small" android:textColor="@color/secondary_text" android:ellipsize="end" android:id="@id/order_create_time_tv" android:paddingTop="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" />
+    </LinearLayout>
+</RelativeLayout>

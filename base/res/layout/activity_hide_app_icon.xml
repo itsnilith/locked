@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/root_layout"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/appbar_layout" />
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <RelativeLayout android:id="@id/hide_app_icon_group" style="@style/common_setting_rlyt_with_switch">
+            <Switch android:id="@id/hide_app_icon_switch" android:checked="false" style="@style/common_setting_switch" />
+            <TextView android:text="@string/hide_app_icon" style="@style/common_setting_single_title_tv" />
+        </RelativeLayout>
+        <View style="@style/common_setting_divider" />
+        <ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="15.0dip">
+                <TextView android:textSize="@dimen/medium" android:textColor="@color/primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/start_way" />
+                <LinearLayout android:id="@id/start_way_of_dial_group" style="@style/hide_app_icon_llyt">
+                    <TextView android:text="@string/start_way_of_dial" style="@style/hide_app_icon_title_tv" />
+                    <TextView android:text="@string/start_way_of_dial_explanation" style="@style/hide_app_icon_explanation_tv" />
+                    <TextView android:id="@id/current_open_number_tv" android:paddingTop="5.0dip" android:paddingBottom="5.0dip" android:layout_marginTop="5.0dip" android:text="@string/current_open_number" style="@style/hide_app_icon_explanation_tv" />
+                    <TextView android:id="@id/current_open_number_tv2" android:layout_marginTop="0.0dip" android:text="@string/spare_start_number" style="@style/hide_app_icon_explanation_tv" />
+                </LinearLayout>
+                <LinearLayout style="@style/hide_app_icon_line_llyt" />
+                <LinearLayout android:id="@id/start_way_of_browser_group" style="@style/hide_app_icon_llyt">
+                    <TextView android:text="@string/start_way_of_browser" style="@style/hide_app_icon_title_tv" />
+                    <TextView android:id="@id/hide_way_browser_explanation_tv" android:layout_marginBottom="15.0dip" android:text="@string/start_way_of_browser_explanation" style="@style/hide_app_icon_explanation_tv" />
+                </LinearLayout>
+                <LinearLayout android:layout_marginTop="0.0dip" style="@style/hide_app_icon_line_llyt" />
+                <LinearLayout android:id="@id/start_way_of_manager_cloud_group" android:layout_marginBottom="@dimen/widget_margin" style="@style/hide_app_icon_llyt">
+                    <TextView android:text="@string/start_way_of_manager_cloud" style="@style/hide_app_icon_title_tv" />
+                    <TextView android:text="@string/start_way_of_manager_cloud_explanation" style="@style/hide_app_icon_explanation_tv" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

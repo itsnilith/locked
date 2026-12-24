@@ -1,0 +1,15 @@
+.class public final synthetic Llf2;
+.super Ljava/lang/Object;
+.source "Proguard"
+
+
+# direct methods
+.method public static bridge synthetic Wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww(Landroid/view/WindowInsets;)Landroid/view/DisplayCutout;
+    .locals 0
+
+    invoke-virtual {p0}, Landroid/view/WindowInsets;->getDisplayCutout()Landroid/view/DisplayCutout;
+
+    move-result-object p0
+
+    return-object p0
+.end method

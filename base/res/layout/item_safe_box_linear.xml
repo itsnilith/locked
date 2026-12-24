@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="horizontal" android:id="@id/background" android:background="@drawable/locked_row" android:padding="12dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:layout_marginBottom="5dp">
+    <FrameLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/folder_iv" android:layout_width="50.0dip" android:layout_height="50.0dip" />
+        <View android:background="@color/night_mask" android:layout_width="50.0dip" android:layout_height="50.0dip" />
+    </FrameLayout>
+    <TextView android:textSize="16sp" android:textColor="@color/primary_text" android:ellipsize="end" android:gravity="center_vertical" android:layout_gravity="center" android:id="@id/folder_name_tv" android:padding="10.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:lines="1" android:layout_weight="1.0" android:layout_marginStart="5.0dip" app:fontFamily="@font/inter_semibold" android:fontFamily="@font/inter_semibold" />
+    <TextView android:textSize="13sp" android:textColor="@color/secondary_text" android:layout_gravity="center" android:id="@id/file_count_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="10.0dip" android:paddingEnd="10.0dip" app:fontFamily="@font/inter_medium" android:fontFamily="@font/inter_medium" />
+    <ImageView android:layout_gravity="center" android:id="@id/sort_iv" android:padding="10.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_drag" />
+    <ImageView android:layout_gravity="center" android:id="@id/more_iv" android:layout_width="48dp" android:layout_height="48dp" android:src="@mipmap/ic_action_more" android:paddingStart="5.0dip" android:paddingEnd="10.0dip" android:tint="@color/secondary_text" />
+</LinearLayout>

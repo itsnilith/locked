@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/root_layout"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/appbar_layout" />
+    <RelativeLayout android:id="@id/find_lost_file_auto_group" style="@style/common_setting_rlyt">
+        <ImageView android:id="@id/common_setting_extension_iv" style="@style/common_setting_extend_iv" />
+        <TextView android:text="@string/find_lost_file_auto" style="@style/common_setting_title_tv" />
+        <TextView android:id="@id/temp_file_delete_mechanism_tv" android:text="@string/find_lost_file_auto_msg" android:layout_toStartOf="@id/common_setting_extension_iv" style="@style/common_setting_detail_tv" />
+    </RelativeLayout>
+    <View style="@style/common_setting_divider" />
+    <RelativeLayout android:id="@id/find_lost_file_manual_group" style="@style/common_setting_rlyt">
+        <ImageView android:id="@id/common_setting_extension_iv2" style="@style/common_setting_extend_iv" />
+        <TextView android:text="@string/find_lost_file_manual" style="@style/common_setting_single_title_tv" />
+    </RelativeLayout>
+    <View style="@style/common_setting_divider" />
+    <RelativeLayout android:id="@id/file_prevent_lose_group" style="@style/common_setting_rlyt">
+        <ImageView style="@style/common_setting_extend_iv" />
+        <TextView android:text="@string/file_prevent_lose" style="@style/common_setting_single_title_tv" />
+    </RelativeLayout>
+    <View style="@style/common_setting_divider" />
+</LinearLayout>

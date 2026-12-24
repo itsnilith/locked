@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/custom_dialog_group2"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:text="@string/sort_mode" style="@style/custom_dialog_title" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:layout_width="fill_parent" android:layout_height="wrap_content" app:maxHeight="400.0dip" />
+    <TextView android:textColor="@color/primary_text" android:layout_gravity="start" android:id="@id/asc_tv" android:layout_marginTop="20.0dip" android:layout_marginBottom="0.0dip" android:text="@string/asc" style="@style/custom_dialog_content2" />
+    <TextView android:textColor="@color/primary_text" android:layout_gravity="start" android:id="@id/desc_tv" android:layout_marginTop="0.0dip" android:layout_marginBottom="15.0dip" android:text="@string/desc" style="@style/custom_dialog_content2" />
+</LinearLayout>

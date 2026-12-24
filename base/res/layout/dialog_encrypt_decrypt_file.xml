@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:padding="@dimen/widget_margin" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.dinuscxj.progressbar.CircleProgressBar android:id="@id/progress_bar" android:layout_width="50.0dip" android:layout_height="50.0dip" app:progress_background_color="@color/alpha_30_black" app:progress_end_color="@color/colorAccent" app:progress_start_color="@color/colorAccent" app:progress_stroke_width="4.0dip" app:progress_text_color="@color/primary_text" app:style="solid_line" />
+            <ImageView android:id="@id/completed_iv" android:visibility="gone" android:layout_width="50.0dip" android:layout_height="50.0dip" android:src="@mipmap/ic_completed" />
+        </FrameLayout>
+        <TextView android:textSize="@dimen/small2" android:textColor="@color/primary_text" android:ellipsize="end" android:id="@id/title_tv" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/encrypting" android:layout_weight="1.0" android:layout_marginStart="10.0dip" />
+        <TextView android:textSize="@dimen/big_small" android:textColor="@color/primary_text" android:id="@id/encrypted_count_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="10.0dip" />
+    </LinearLayout>
+</LinearLayout>

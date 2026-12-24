@@ -1,0 +1,1323 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="Answer">回答</string>
+    <string name="Immediately">インスタント</string>
+    <string name="Information">とても重要</string>
+    <string name="_0">0</string>
+    <string name="a_cancel">キャンセル</string>
+    <string name="a_install">インストール</string>
+    <string name="a_new_user">新しいユーザー？</string>
+    <string name="a_no">いいえ</string>
+    <string name="a_sure">OK</string>
+    <string name="a_uninstall">アンインストール</string>
+    <string name="a_yes">はい</string>
+    <string name="abc_action_bar_home_description">ホームに戻る</string>
+    <string name="abc_action_bar_up_description">前に戻る</string>
+    <string name="abc_action_menu_overflow_description">その他のオプション</string>
+    <string name="abc_action_mode_done">完了</string>
+    <string name="abc_activity_chooser_view_see_all">すべて表示</string>
+    <string name="abc_activitychooserview_choose_application">アプリの選択</string>
+    <string name="abc_capital_off">OFF</string>
+    <string name="abc_capital_on">ON</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">Delete</string>
+    <string name="abc_menu_enter_shortcut_label">Enter</string>
+    <string name="abc_menu_function_shortcut_label">Function+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">Space</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menu+</string>
+    <string name="abc_search_hint">検索…</string>
+    <string name="abc_searchview_description_clear">検索キーワードを削除</string>
+    <string name="abc_searchview_description_query">検索キーワード</string>
+    <string name="abc_searchview_description_search">検索</string>
+    <string name="abc_searchview_description_submit">検索キーワードを送信</string>
+    <string name="abc_searchview_description_voice">音声検索</string>
+    <string name="abc_shareactionprovider_share_with">共有</string>
+    <string name="abc_shareactionprovider_share_with_application">%sと共有</string>
+    <string name="abc_toolbar_collapse_description">折りたたむ</string>
+    <string name="about">について</string>
+    <string name="accent_color">アクセントカラー</string>
+    <string name="accent_color_explanation">スタムテーマのアクセントカラーを設定する</string>
+    <string name="accent_color_premium">アクセントカラー</string>
+    <string name="accessibility_abnormal">アクセシビリティ異常</string>
+    <string name="accessibility_abnormal_msg">"ユーザー補助機能スイッチが予期せずにオフになったことが検出され、以下の機能は正しく機能しません。          
+
+\"アプリロック\"、\"インストール/アンインストールの保護\"          
+
+アクセシビリティをオンにして、デバイスのアプリケーション保護ホワイトリストに「Locked」を追加する必要があります。また、アプリをクリーンアップしないして、アプリの自動起動を許可します。          
+※対応する機能の設定スイッチをオフにすると、このプロンプトは表示されなくなります。"</string>
+    <string name="accessibility_service_description">"右上のボタンを有効にします。 
+
+このサービスを有効にすると、以下のことができます： 
+1.\"アプリロック\"機能を正常に使用します。 
+2.アプリをインストール/アンインストールするの動作を監視します。 
+3.DialerからのLocked起動にさらに安定したものとなります。 
+これによってユーザー情報が追跡されることはありません！ 
+ 
+ユーザーの使用がより安定しているようにするには、アプリの保護リストにLockedを追加し、そして、Lockedをクリーンしなく、自動起動を有効にしてください。"</string>
+    <string name="account_abnormal">アカウント異常</string>
+    <string name="account_already_bind">アカウントは別の端末にバインドされています。まずバインドを解除してください。</string>
+    <string name="account_email">アカウントメール</string>
+    <string name="account_expenses_success">アカウントは正常に更新されました</string>
+    <string name="account_info">アカウント情報</string>
+    <string name="account_invalid">アカウントの異常が検出されました。このアカウントは通常のアカウントに格下げされました。 異議がある場合はご連絡ください。</string>
+    <string name="account_or_password_incorrect">アカウントまたはパスワードが間違っています。</string>
+    <string name="account_password">アカウントパスワード</string>
+    <string name="account_status">アカウントのステータス</string>
+    <string name="account_update_success">プレミアムアカウントにアップグレードしました。</string>
+    <string name="add_app">アプリを追加</string>
+    <string name="add_bookmark">ブックマークを追加</string>
+    <string name="add_files_by_share">共有によるファイルの追加</string>
+    <string name="add_files_by_share_msg">ギャラリーまたはファイルブラウザで共有することで、ファイルをLockedにまとめて追加できます。</string>
+    <string name="add_note">新しいメモ</string>
+    <string name="add_picture">写真を追加</string>
+    <string name="add_time">追加された時間：</string>
+    <string name="add_to_vault">ボールトに追加</string>
+    <string name="added_a_bookmark">ブックマークを追加しました。</string>
+    <string name="address_already_copied">アドレスがクリップボードにコピーされました</string>
+    <string name="advanced_account">プレミアム</string>
+    <string name="advanced_account_about_to_expired_msg">あなたのプレミアムアカウントはまだ%1$d日有効です、今すぐ更新しますか？</string>
+    <string name="advanced_account_expired">プレミアム期限切れ</string>
+    <string name="advanced_account_expired_msg">あなたのプレミアムアカウントは期限が切れています、それを支払い続けますか？</string>
+    <string name="advanced_account_function">これはプレミアム機能です</string>
+    <string name="advanced_account_function_msg">この機能およびその他のプレミアム機能を使用するには、プレミアムアカウントにアップグレードしてください。</string>
+    <string name="advanced_setting">上級設定</string>
+    <string name="advice">フィードバック</string>
+    <string name="after_exit_app">Lockedを終了した後</string>
+    <string name="after_lock">アカウントはロックされています。,%1$s分後にもう一度お試しください</string>
+    <string name="after_lock_one_minute">アカウントはロックされています。,1分後にもう一度お試しください</string>
+    <string name="after_lock_one_second">アカウントはロックされています。,1秒後にもう一度お試しください</string>
+    <string name="after_lock_second">アカウントはロックされています。,%1$s秒後にもう一度お試しください</string>
+    <string name="after_unlock_update_account">Lockedのロックが解除されていないため、ロックを解除してからアカウントのアップグレードしてください。</string>
+    <string name="alipay">Alipay</string>
+    <string name="all_encrypted_files_export">暗号化されたすべてのファイル（ごみ箱の中のファイルを除く）は復号化され、デバイスストレージのルートディレクトリLocked/Exportフォルダにエクスポートされます。エクスポートしてよろしいですか？</string>
+    <string name="all_encrypted_files_restore">暗号化されたすべてのファイル（ごみ箱内のファイルを除く）は復号化されて元のパスに復元されます。回復してもよろしいですか？</string>
+    <string name="allow_fingerprint_unlock_fake">指紋アクセスを許可する(プレミアム)</string>
+    <string name="allow_fingerprint_unlock_fake_explanation">指紋は電卓からLockedのロックを解除することが許可されています</string>
+    <string name="already_copy_result">操作結果をコピーする</string>
+    <string name="already_expired">期限切れ</string>
+    <string name="already_lifelong_account">あなたはすでに「ライフタイム」アカウントです。</string>
+    <string name="already_new_version">お待ちください…</string>
+    <string name="already_open">起動</string>
+    <string name="already_pay"><u>購入済み？</u></string>
+    <string name="already_pay_this_produce">あなたはすでにこの商品を購入しており、再度購入する必要はありません</string>
+    <string name="already_register">既に登録されていますか？</string>
+    <string name="alter_gesture_password">パタンの変更</string>
+    <string name="alter_login_password">パスワードを変更する</string>
+    <string name="alter_mock_space_number_password">偽スペースPINを変更する</string>
+    <string name="alter_mock_space_pattern_password">偽スペースパターンを変更する</string>
+    <string name="alter_note">メモを編集</string>
+    <string name="alter_number_password">PINの変更</string>
+    <string name="always_use_first">常に最初のものを使用する</string>
+    <string name="answer">回答</string>
+    <string name="answer_error">間違った答え。</string>
+    <string name="anti_lost_notes_msg">あなたのファイルが絶対に失われないようにするために、「ファイル消失対策のヒント」を読んでください。</string>
+    <string name="app_already_stop">申し訳ありませんが、 %1$sの実行が停止しました。</string>
+    <string name="app_already_stop_mock">申し訳ありませんが、 xxxの実行が停止しました。</string>
+    <string name="app_hide">アプリの非表示</string>
+    <string name="app_hide_setting">アプリの非表示</string>
+    <string name="app_list">アプリ一覧</string>
+    <string name="app_lock">アプリロック</string>
+    <string name="app_lock_fake">ロックの偽装</string>
+    <string name="app_lock_fake_explanation">ロックされているアプリを開くと、偽装の強制ダイアログが表示される</string>
+    <string name="app_lock_fake_introduce">「OK」ボタンを長押しする</string>
+    <string name="app_lock_fake_premium">ロックの偽装(プレミアム)</string>
+    <string name="app_lock_help_part1">"「アプリロック」はユーザー補助サービスを使ってアプリをロックすることです。ユーザー補助サービスを開いたままバックグラウンドで実行し続ける必要があります。
+ユーザー補助サービスのアクセス許可は特別なもので、ユーザーが手動で開くことしかできません。"</string>
+    <string name="app_lock_help_part2">"ユーザー補助機能スイッチが突然オフになることがあります。ユーザー補助機能スイッチをオンにしてください。          
+アクセシビリティスイッチを再度開いても機能しない場合は、アプリを終了して再起動してください。上記の方法を試しても問題が解決しない場合は、デバイスを再起動する必要があります。          
+
+ 「アプリロック」機能を安定させるためには、次のことをお勧めします。"</string>
+    <string name="app_lock_help_part3">EMUI：</string>
+    <string name="app_lock_help_part4">"
+ 『バッググラウンドで実行』          
+1.「設定」を開きます          
+2.「電池」を選択します          
+3.「起動」を選択します          
+4.「Locked」を見つけて、「バッググラウンドで実行」をオンにする"</string>
+    <string name="app_lock_help_part5">"
+ 『自動啟動』          
+1.「設定」を開きます          
+2.「電池」を選択します          
+3.「起動」を選択します          
+4.「Locked」を見つけて、「自動啟動」をオンにする"</string>
+    <string name="app_lock_mechanism">ロックのタイミング</string>
+    <string name="app_lock_mechanism_10seconds">10秒後にロックする</string>
+    <string name="app_lock_mechanism_1minute">1分後にロックする</string>
+    <string name="app_lock_mechanism_30seconds">30秒後にロックする</string>
+    <string name="app_lock_mechanism_always">アプリを開くたびにロックを解除する必要がある</string>
+    <string name="app_lock_mechanism_explanation">画面オフ時に自動的にロックする</string>
+    <string name="app_lock_mechanism_screen_off">画面オフ時に自動的にロックする</string>
+    <string name="app_lock_open_success">アプリロックの変装に成功しました。</string>
+    <string name="app_lock_setting">アプリロック</string>
+    <string name="app_package_name">アプリパッケージ名</string>
+    <string name="app_privacy_policy"><b>プライバシーポリシー</b></string>
+    <string name="app_restore_path">あなたのデバイスルートディレクトリ/Locked/Restore</string>
+    <string name="app_user_agreement"><b>サービス利用規約</b></string>
+    <string name="applovin_agree_message">アプリを利用するために「次へ」をクリックしてください。</string>
+    <string name="applovin_alt_privacy_policy_text" />
+    <string name="applovin_continue_button_text">次へ</string>
+    <string name="applovin_gdpr_advertising_partners_screen_message">プライバシーポリシーで説明されているように、お客様の同意を得て、このデータを次のパートナーと共有し、パーソナライズド広告またはコンテンツを提供できるようにする場合があります。</string>
+    <string name="applovin_gdpr_advertising_partners_screen_title">パーソナライズド広告とコンテンツ</string>
+    <string name="applovin_gdpr_analytics_partners_screen_message">プライバシーポリシーで説明されているように、お客様の同意を得て、パフォーマンス測定とプロダクトおよびサービスの改善を支援するために、このデータを次のパートナーと共有する場合があります。</string>
+    <string name="applovin_gdpr_analytics_partners_screen_title">パフォーマンス測定とプロダクト開発</string>
+    <string name="applovin_gdpr_are_you_sure_screen_message">"当社または当社のパートナーが、プライバシーポリシーに記載されているように、パーソナライズド広告やコンテンツ、およびその他の目的でこのデータを利用できるようにします。
+
+• より関連性の高いエクスペリエンス、パーソナライズド広告、コンテンツを提供します
+
+• プロダクトの改善と開発をサポートします
+
+• アプリ内のプロモーションに参加できるようになります"</string>
+    <string name="applovin_gdpr_are_you_sure_screen_title">確認しましたか？</string>
+    <string name="applovin_gdpr_back_button_text">戻る</string>
+    <string name="applovin_gdpr_learn_more_screen_bullet_1">アプリを無料で提供することができます！</string>
+    <string name="applovin_gdpr_learn_more_screen_bullet_2">パーソナライズド広告やコンテンツなど、より関連性の高いエクスペリエンスを提供します</string>
+    <string name="applovin_gdpr_learn_more_screen_bullet_3">プロダクトの改善と開発をサポートします</string>
+    <string name="applovin_gdpr_learn_more_screen_bullet_4">アプリ内のプロモーションに参加できるようになります</string>
+    <string name="applovin_gdpr_learn_more_screen_message_1">当社のアプリをダウンロードしていただきありがとうございます！ 当社とパートナーがこのデータを利用できるようにすることで、以下のようなより良い体験を提供することが出来ます。</string>
+    <string name="applovin_gdpr_learn_more_screen_message_2">選択は後からでも変更可能です。お客様がデータを共有しないと選択した場合でもアプリ内で広告は表示されます。 ただし、こちらの広告はお客様との関連性が低い場合があります。</string>
+    <string name="applovin_gdpr_main_screen_analytics_purposes_switch_text">パフォーマンス測定とプロダクト開発</string>
+    <string name="applovin_gdpr_main_screen_learn_more_button_text">さらに詳しく</string>
+    <string name="applovin_gdpr_main_screen_message">"プライバシーポリシーで説明されているように、お客様の同意を得て、IPアドレスやデジタル識別子などのデバイスに関する特定の情報を収集させていただいております。 このデータにより、より関連性の高いパーソナライズド広告を提供させていただいております。
+
+以下では、当社または当社のパートナーが利用できるデータをを選択できます。"</string>
+    <string name="applovin_gdpr_main_screen_personalized_advertising_purposes_switch_text">パーソナライズド広告とコンテンツ</string>
+    <string name="applovin_gdpr_main_screen_pp_and_tos_switch_text">16歳以上であり、利用規約に同意し、プライバシーポリシーを承認しました。</string>
+    <string name="applovin_gdpr_main_screen_privacy_policy_switch_text">16歳以上であり、プライバシーポリシーを読み、同意します。</string>
+    <string name="applovin_gdpr_main_screen_title">%sをダウンロードしていただきありがとうございます！</string>
+    <string name="applovin_gdpr_understand_and_continue_button_text">理解し、同意します</string>
+    <string name="applovin_learn_more_screen_title">%sを無料で楽しめるよう、サポートをお願い致します！</string>
+    <string name="applovin_pp_and_tos_title">%s を使用するためには利用規約への同意およびプライバシーポリシーの確認が必要です。</string>
+    <string name="applovin_pp_title">%sを使用するためにはプライバシーポリシーを慎重に確認し、承認する必要があります。</string>
+    <string name="applovin_privacy_policy_text">プライバシーポリシー</string>
+    <string name="applovin_terms_of_service_text">利用規約</string>
+    <string name="applovin_terms_of_use_text">利用規約</string>
+    <string name="asc">昇順</string>
+    <string name="audio">オーディオ</string>
+    <string name="authenticate_fingerprinter_abnormal">指紋認識モジュールが異常です。</string>
+    <string name="authenticate_fingerprinter_disabled">指紋が無効になっています。しばらくしてからもう一度お試しください</string>
+    <string name="auto">自動</string>
+    <string name="auto_hide_condition">自動非表示の設定</string>
+    <string name="auto_hide_condition_extension">再表示後、自動的に隠れたタイミング</string>
+    <string name="auto_unbind_msg">点滅しているデバイスやデバイスが破損したり紛失したりする前にデバイスのバインド解除が忘れられていたことを考えると、各アカウントは無条件で3回バインド解除できます。この回数を過ぎると、バインド解除サービスは提供されなくなります。解決可能な残りの数：%1$d</string>
+    <string name="auto_unbind_msg_downgrade">無条件のバインド解除回数（3回）が使い果たされました。最初に古いデバイスをアンバインドしてください。アンバインドを続けると、アカウントは通常のアカウントに格下げされます。バインドを解除しますか？</string>
+    <string name="back">バック</string>
+    <string name="back_directory">親フォルダ</string>
+    <string name="back_directory_c">..</string>
+    <string name="backup">バックアップ</string>
+    <string name="backup_files_regular">• スマートフォンの紛失や暗号化されたファイルの削除によるデータの消失を防ぐため、暗号化されたデータを定期的にバックアップしてください。</string>
+    <string name="backup_more_than_2gb">自動バックアップは、2GB以下のサイズの暗号化ファイルのみをサポートします。2GBを超える場合は、手動でバックアップしてください。バックアップ方法については、デバイスの移行を参照してください。</string>
+    <string name="backup_success">バックアップが成功しました、バックアップファイルをネットワークディスクにアップロードして同期することをお勧めします。</string>
+    <string name="backuping">"処理中… 
+
+これには数分かかる場合があります。デバイスの電源を切ったり、他のアプリケーションを使用しないでください。"</string>
+    <string name="bargain_sale_title">ディスカウント</string>
+    <string name="before_day">%d 日前</string>
+    <string name="before_half_hour">三十分前</string>
+    <string name="before_hour">%d 時間前</string>
+    <string name="before_month">%d 月前</string>
+    <string name="before_year">%d 年前</string>
+    <string name="binary_system">2進数</string>
+    <string name="black_hole_intruduce">BlackHoleは、めったに使用しなかったアプリをフリーズしたり、他の人に見られたくないアプリを非表示にしたりすることができます。</string>
+    <string name="bottom">下</string>
+    <string name="browser">ブラウザ</string>
+    <string name="busy_retry_later">再試行する。</string>
+    <string name="calculator_mode">電卓モード</string>
+    <string name="calculator_mode_explanation">あなたのボールトをネイティブの電卓に見せかけて，ボールトに入るために電卓インターフェースが使用されます。アプリのアイコンと名前はデフォルトの電卓と同じになるため、秘密のボールトを使用していることを確認するのは困難になります。ほとんどのユーザーにとって好ましいモード</string>
+    <string name="camera">カメラ</string>
+    <string name="can_not_find_file_path">ファイルパスを取得できません。</string>
+    <string name="can_not_open">エラー、設定を開けません。</string>
+    <string name="can_not_open_need_manually">設定を開けません。手動で開いてください。</string>
+    <string name="can_not_reset_password_in_future">スキップした場合、パスワードをリセットできません。 スキップしてもよろしいですか？</string>
+    <string name="can_not_reset_security_question">セキュリティ保護用の質問を設定していないため、パスワードをリセットできません。</string>
+    <string name="can_not_use_function_msg">申し訳ありませんが、この機能は6.0未満のシステムデバイスをサポートしていません。</string>
+    <string name="can_success">キャンセルしました。</string>
+    <string name="cancel">キャンセル</string>
+    <string name="cancel_device_admin">デバイス管理者をキャンセル</string>
+    <string name="cancel_device_admin_msg">「OK」をクリックすると、デバイス管理者は自動的に解放されます。キャンセルする前に、すべてのアプリが隠されていないことを確認してください。</string>
+    <string name="cancel_grant_request_sd_msg">SDカード内のファイルを操作するためのLockedの許可を取り消します。ファイルが暗号化されると、元のファイルは自動的に削除されません。元のファイルを手動で削除する必要があります。</string>
+    <string name="capture">写真を撮る</string>
+    <string name="capture_encrypt_to_vault_success">写真はボールトに暗号化されました。</string>
+    <string name="change_application_icon">電卓アイコンの変更</string>
+    <string name="change_application_icon_explanation">電卓アイコンを選択します</string>
+    <string name="change_data_completed_msg">暗号化データの移行が完了しました。 データが表示されない場合は、ログアウトしてから再度ログインしてください。</string>
+    <string name="change_device">端末の移行</string>
+    <string name="change_device_msg">"古いデバイスから新しいデバイスにファイルを移行します。 
+
+オプション1（推奨）： 
+バックアップ： 
+デバイスルートディレクトリの .locked_vault フォルダをコピーします（フォルダは隠しフォルダです。表示するには隠しファイルの表示スイッチを開く必要があります）。 
+復元： 
+1.新しいデバイスにLockedがインストールされている場合は、紛失しないようにすべてのファイルを復元またはエクスポートしてください。 
+2. .locked_vault フォルダを新しいデバイスのルートディレクトリにコピーします。 
+3.Locked を再起動します。 
+上記の方法は、同じデバイスのバックアップと復元にも適用できます。 
+
+オプション2（2GB以下の暗号化ファイルのみサポート）： 
+バックアップ： 
+アプリ設定の「バックアップ」機能を使用して、バックアップファイルをバックアップしてコンピュータまたは他の記憶媒体にコピーします。 
+復元： 
+1.新しいデバイスにLockedがインストールされている場合は、紛失しないようにすべてのファイルを復元またはエクスポートしてください。 
+2.バックアップファイルを新しいデバイスの対応するディレクトリにコピーします。 
+3.アプリ設定の「バックアップを復元する」機能を使用して復元します。"</string>
+    <string name="change_encrypted_files_info_msg">"暗号化されたデータはすべてこのアカウントに暗号化されます。
+
+これには数分かかることがあります。特に携帯端末に多くのプライベートファイルがある場合は特にそうです。"</string>
+    <string name="change_icon_success">アイコンを正常に切り替えました</string>
+    <string name="change_icon_success_msg">起動アイコンが数秒後に切り替わります。アイコンが切り替わらない場合は、デバイスを再起動してください。</string>
+    <string name="change_language">言語の変更</string>
+    <string name="change_language_contact_us">言語の変更</string>
+    <string name="change_name">ユーザー名を変更</string>
+    <string name="change_password_encrypted_files_info_msg">"パスワードを変更してすべてのデータを再暗号化しますか？
+
+特にデバイスにプライベートファイルが多数ある場合は、数分かかることがあります。"</string>
+    <string name="change_restart_apply">アプリを再起動した後に変更が行われます。</string>
+    <string name="changing_password_encrypted_files_info_msg">"すべてのデータを再暗号化します。
+
+これには数分かかる場合があります。デバイスの電源を切ったり、他のアプリケーションを使用しないでください。"</string>
+    <string name="cheap_percent_20">20% OFF!</string>
+    <string name="cheap_percent_40">40% OFF!</string>
+    <string name="cheap_percent_99">99% OFF!</string>
+    <string name="check_again">再チェック</string>
+    <string name="check_google_store_is_open">ネットワーク接続を確認して、Google Playストアがインストールされて開かれていることを確認してください。</string>
+    <string name="checked_unhandled_order">注文が処理されていないことがわかりました。支払いインターフェイスに移動し、「購入済み？」をクリックしてください。</string>
+    <string name="checking">お待ちください…</string>
+    <string name="choose_an_icon">アイコンを選択</string>
+    <string name="choose_an_icon_msg">ボールトを電卓に見せかけるためのアイコンを選択してください</string>
+    <string name="choose_mode">モードを選択</string>
+    <string name="chosen_mode_notice_msg">アプリの名前は電卓に変更されますのでご注意ください。Lockedのアイコンは数秒で変更されます。アイコンが変わらない場合は、デバイスを再起動する必要があります。</string>
+    <string name="chosen_mode_title">動作モードを選択しました。後で設定メニューから変更できます</string>
+    <string name="clear_cache">キャッシュの消去</string>
+    <string name="clear_cache_msg">ブラウザのキャッシュを消去してもよろしいですか？</string>
+    <string name="clear_cash">キャッシュのクリーンアップ</string>
+    <string name="clear_memory">メモリをクリア</string>
+    <string name="clear_up">空にする</string>
+    <string name="clear_up_intruder">侵入者をクリーンアップする</string>
+    <string name="clear_up_intruder_msg">侵入者アクセスレコードをすべてクリーンアップしてよろしいですか？</string>
+    <string name="click_header_login">アバターをクリックしてログイン</string>
+    <string name="click_home">HOMEボタンをタップ</string>
+    <string name="click_represent_agree">「ボールトを作成」ボタンをタップすると</string>
+    <string name="close">閉じる</string>
+    <string name="close_fake_icon">アイコンの変装を無効にする</string>
+    <string name="close_fake_icon_msg">アイコンの変装を無効にしました。Lockedのアイコンは数秒で変更されます。アイコンが変わらない場合は、デバイスを再起動する必要があります。</string>
+    <string name="close_hide_app_icon">アイコンの非表示をオフにする</string>
+    <string name="close_hide_app_icon_explanation">「アイコンの非表示」機能が正常にオフになり、数秒後に「Locked」のアイコンがホーム画面から表示されます。長時間表示しない場合は、デバイスを再起動する必要があります。</string>
+    <string name="close_mock_space_gesture_password">偽スペースパターンを無効にする</string>
+    <string name="close_mock_space_number_password">偽スペースPINを無効にする</string>
+    <string name="cold">冷凍</string>
+    <string name="color_theme_msg">新しいテーマを選択して、まったく新しい体験を楽しんでください。</string>
+    <string name="colored_navigation_bar">色付きナビゲーションバー</string>
+    <string name="colored_navigation_bar_explanation">システムナビゲーションバーがスキンで色付けされているかどうか</string>
+    <string name="colorful_theme">カラフルなテーマ</string>
+    <string name="colors">カラー</string>
+    <string name="common_google_play_services_enable_button">有効にする</string>
+    <string name="common_google_play_services_enable_text">%1$sの実行には、Google Play開発者サービスの有効化が必要です。</string>
+    <string name="common_google_play_services_enable_title">Google Play開発者サービスの有効化</string>
+    <string name="common_google_play_services_install_button">インストール</string>
+    <string name="common_google_play_services_install_text">「%1$s」の実行には Google Play 開発者サービスが必要ですが、お使いのデバイスにはインストールされていません。</string>
+    <string name="common_google_play_services_install_title">Google Play開発者サービスの入手</string>
+    <string name="common_google_play_services_notification_channel_name">Google Play 開発者サービスの利用</string>
+    <string name="common_google_play_services_notification_ticker">Google Play開発者サービスのエラー</string>
+    <string name="common_google_play_services_unknown_issue">「%1$s」で Google Play 開発者サービスに問題が発生しています。もう一度お試しください。</string>
+    <string name="common_google_play_services_unsupported_text">「%1$s」の実行には Google Play 開発者サービスが必要ですが、お使いのデバイスではサポートされていません。</string>
+    <string name="common_google_play_services_update_button">更新</string>
+    <string name="common_google_play_services_update_text">%1$sの実行にはGoogle Play開発者サービスの更新が必要です。</string>
+    <string name="common_google_play_services_update_title">Google Play開発者サービスの更新</string>
+    <string name="common_google_play_services_updating_text">%1$sの実行にはGoogle Play開発者サービスが必要ですが、このサービスは現在更新中です。</string>
+    <string name="common_google_play_services_wear_update_text">Google Play開発者サービスの新しいバージョンが必要です。まもなく自動更新されます。</string>
+    <string name="common_open_on_phone">スマートフォンで開く</string>
+    <string name="common_setting">基本設定</string>
+    <string name="common_signin_button_text">ログイン</string>
+    <string name="common_signin_button_text_long">Googleにログイン</string>
+    <string name="confirm_admin_administrator">デバイス管理者が設定しているか確認してください。</string>
+    <string name="confirm_new_password">新しいパスワードを確認</string>
+    <string name="confirm_new_password_differ">パスワードが新しいパスワードと一致しないことを確認してください</string>
+    <string name="confirm_old_pattern">古いパターンを確認</string>
+    <string name="confirm_password">パスワードを認証する</string>
+    <string name="confirm_password_msg">もう一度パスワードを入力し、「=」ボタンを押して確認してからLockedに入ります。</string>
+    <string name="confirm_your_password">確認のためもう一度入力してください</string>
+    <string name="confirm_your_pattern">確認のためもう一度描いてください</string>
+    <string name="confirming_root">ROOT認証が確認されています…</string>
+    <string name="connect_at_least_4_points">少なくとも4つのポイントが必要です</string>
+    <string name="constant">定数</string>
+    <string name="contact_us">お問い合わせ</string>
+    <string name="continue_to">続ける</string>
+    <string name="continue_to_pay">支払い</string>
+    <string name="copy_adb_cmd">ADBコマンドをコピー</string>
+    <string name="copy_success">コピーしました。</string>
+    <string name="copy_toast_msg">リンクをクリップボードにコピーしました</string>
+    <string name="create">作成</string>
+    <string name="create_new_folder">新しいフォルダー</string>
+    <string name="create_time">作成時間：</string>
+    <string name="create_time2">作成：%1$s</string>
+    <string name="create_update_time">"最終更新日：%1$s
+作成日：%2$s"</string>
+    <string name="create_vault">ボールトを作成</string>
+    <string name="current_encrypt_mode_explanation">暗号化：ファイルのすべての部分を暗号化します。小型でセキュリティの高いファイルに適しています。非表示：ファイル名のみを扱います。サイズが大きくセキュリティの低いファイルに適しています</string>
+    <string name="current_open_number">起動番号：%1$sクリックして変更を入力する</string>
+    <string name="custom_app_hide_wallpaper">カスタム壁紙(プレミアム)</string>
+    <string name="custom_color">カスタムカラー</string>
+    <string name="custom_define">カスタム</string>
+    <string name="custom_picture">カスタム写真(プレミアム)</string>
+    <string name="custom_picture_out_of_memory">画像のサイズに影響され、ローエンドモデルやデバイスに十分なメモリがない場合にメモリオーバーフローが発生しやすくなり、アプリがクラッシュします。</string>
+    <string name="custom_question">カスタム質問</string>
+    <string name="custom_wallpaper">ロック画面の壁紙をカスタムする</string>
+    <string name="custom_wallpaper_explanation">好きな画像をロック画面の壁紙に設定する</string>
+    <string name="custom_wallpaper_explanation2">好きな画像をロック画面の壁紙に設定する</string>
+    <string name="dark_color">暗色</string>
+    <string name="dark_theme">ダークテーマ</string>
+    <string name="day">日</string>
+    <string name="day_hour">%1$d日%2$d時間</string>
+    <string name="days_180">180日</string>
+    <string name="days_30">30日</string>
+    <string name="days_360">一年</string>
+    <string name="days_90">90日</string>
+    <string name="days_lifelong">ライフタイム</string>
+    <string name="days_lifelong_plus">ライフタイムプラス</string>
+    <string name="days_lifelong_update_plus">ライフタイムプラスにアップグレードする</string>
+    <string name="decimal_system">10進数</string>
+    <string name="decrypt_file">ファイルの復号化</string>
+    <string name="decrypt_file_success">%1$dファイルが正常に復元されました。</string>
+    <string name="decrypt_one_file_success">1ファイルが正常に復元されました。</string>
+    <string name="decrypt_restore">復号化</string>
+    <string name="decrypt_restore_file_failed">復号化に失敗しました、ソースファイルのフォルダーが読み取り専用であることを確認してください！</string>
+    <string name="decrypting">復号化処理中…</string>
+    <string name="default_fragment">デフォルトのフラグメント</string>
+    <string name="default_fragment_explanation">アプリ起動後のデフォルトの表示フラグメント</string>
+    <string name="default_wallpaper">デフォルトの壁紙</string>
+    <string name="degrade_to_free_account">ダウングレード</string>
+    <string name="degrade_to_free_account_success">あなたは無料アカウントに格下げされました、すべてのプレミアム機能はリセットされました！</string>
+    <string name="delete">削除</string>
+    <string name="delete_bookmark">ブックマークを削除</string>
+    <string name="delete_bookmark_msg">このブックマークを削除してもよろしいですか？</string>
+    <string name="delete_file">ファイルの削除</string>
+    <string name="delete_file_time_day">%1$d日</string>
+    <string name="delete_file_time_hour">%1$d時間</string>
+    <string name="delete_file_time_minute">%1$d分</string>
+    <string name="delete_file_time_one_day">1日</string>
+    <string name="delete_file_time_one_hour">1時間</string>
+    <string name="delete_file_time_one_minute">1分</string>
+    <string name="delete_intruder">侵入者を削除</string>
+    <string name="delete_intruder_msg">この侵入者のアクセス履歴を削除してもよろしいですか？</string>
+    <string name="delete_multi_file_success">%1$dファイルが削除されました。</string>
+    <string name="delete_note">メモを削除</string>
+    <string name="delete_note_msg">選択したメモを削除してよろしいですか？</string>
+    <string name="delete_one_file_success">1ファイルが削除されました。</string>
+    <string name="delete_origin_file_failed">ソースファイル\"%1$s\"の削除に失敗しました。ファイルは読み取り専用の可能性があります。</string>
+    <string name="desc">降順</string>
+    <string name="detail">詳細</string>
+    <string name="detection_untreated_order">注文が処理されていないことがわかりました。「購入済み？」をクリックしてください。</string>
+    <string name="device_available_storage_not_enough">十分な収納スペースがありません！</string>
+    <string name="device_no_crop_picture">お使いのデバイスはトリミングを提供していません。</string>
+    <string name="dial_need_unlock">ダイヤル後にロック解除する必要がある</string>
+    <string name="dial_need_unlock_explanation">ダイヤラからLockedを起動した後に再度ロック解除する必要があります</string>
+    <string name="disable_intruder_shoot">侵入者のスナップショットを無効にする</string>
+    <string name="divide_by_0">0で割れない</string>
+    <string name="do_not_clear_file_use_clear_app">• クリーンツールを使用するときは、Locked内のファイルをクリーニングしないでください。</string>
+    <string name="do_not_delete_warning">このディレクトリのファイルは非常に重要です削除しないでください！</string>
+    <string name="do_you_like_this_app">このアプリが好きですか？</string>
+    <string name="document">ドキュメント</string>
+    <string name="done">完了</string>
+    <string name="double_click_home">HOMEボタンをダブルタップ</string>
+    <string name="double_click_open_app">タイトルを長押しすると、Lockedが開きます。</string>
+    <string name="download">ダウンロード</string>
+    <string name="download_now">ダウンロード</string>
+    <string name="download_to_phone">デバイスにダウンロード</string>
+    <string name="draggable">ドラッグ</string>
+    <string name="draw_mock_space_pattern">偽スペースのパターンを描く</string>
+    <string name="draw_pattern">パタンを描いてください</string>
+    <string name="draw_pattern_unlock_app">パタンを描いて\"%1$s\"をアンロックする</string>
+    <string name="draw_your_pattern">パタンを描いてください</string>
+    <string name="edit">編集</string>
+    <string name="email">Eメール</string>
+    <string name="email_already_exist">メールアドレスは前に登録されています。</string>
+    <string name="email_illegal">無効なメールアドレス</string>
+    <string name="email_retrieve">メールで</string>
+    <string name="email_use">パスワードを忘れた場合は、電子メールを使用してパスワードをリセットします。</string>
+    <string name="empty_bin">空にする</string>
+    <string name="enable_now">有効にする</string>
+    <string name="encrpt_files_prompt">ボタンをタップして写真、ビデオ、ファイルを暗号化します</string>
+    <string name="encrypt">暗号化</string>
+    <string name="encrypt_download_picture">ブラウザの画像を暗号化する</string>
+    <string name="encrypt_download_picture_explanation">直接にブラウザの画像の暗号化にすることができる</string>
+    <string name="encrypt_file">ファイルの暗号化</string>
+    <string name="encrypt_file_failed">ファイルの暗号化は失敗しました、ファイルが存在するかどうかをご確認してください。</string>
+    <string name="encrypt_file_no_exist">暗号化ファイルが見つかりません。</string>
+    <string name="encrypt_file_storage_path_explanation">暗号化ファイルの保存パスは、デバイスのルートディレクトリの .locked_vault フォルダにあります（フォルダは隠しフォルダです。表示するには、隠しファイルの表示スイッチを開く必要があります）</string>
+    <string name="encrypt_file_success">%1$dファイルが正常に暗号化されました。</string>
+    <string name="encrypt_folder">フォルダの暗号化</string>
+    <string name="encrypt_folder_explanation">フォルダを直接に暗号化できる</string>
+    <string name="encrypt_mode">暗号化モードを選択する</string>
+    <string name="encrypt_mode_detail">暗号化モード：</string>
+    <string name="encrypt_one_file_success">1ファイルが正常に暗号化されました。</string>
+    <string name="encrypt_picture_folder">フォルダを暗号化</string>
+    <string name="encrypt_picture_folder_msg">このフォルダ内の写真は暗号化されます。これらの写真を暗号化してもよろしいですか？</string>
+    <string name="encrypt_sd_files">SDカード内のファイルを暗号化する</string>
+    <string name="encrypt_sd_files_msg">SDカードのルートディレクトリを選択し、SDカード内のファイルを操作するための「Locked」を承認してください。</string>
+    <string name="encrypt_to_vault">ボールトに暗号化</string>
+    <string name="encrypting">暗号化処理中…</string>
+    <string name="encryption_method">暗号化方法</string>
+    <string name="enquiry_every_time">常に尋ねる</string>
+    <string name="enter_4digit_password">4〜8桁のパスワードを入力してください。</string>
+    <string name="enter_edit_mode_prompt">長押しして編集モードに入ります</string>
+    <string name="enter_question">質問を入力してください</string>
+    <string name="enter_select_file_mode_prompt">アイコンを長押しまたはタップしてファイルを選択します</string>
+    <string name="error">エラー！</string>
+    <string name="error_click_already_pay">エラー、後で「購入済み？」をクリックしてください。</string>
+    <string name="error_password">PIN：%1$s</string>
+    <string name="error_password_input_time">誤ったパスワードの数</string>
+    <string name="error_pattern">間違ったパターン</string>
+    <string name="error_retry_later">エラー後でもう一度お試しください。</string>
+    <string name="error_title">エラー</string>
+    <string name="exit">終了する</string>
+    <string name="exit_app">アプリを終了してよろしいですか？</string>
+    <string name="exit_app_delete">アプリを終了した後、復号化された一時ファイルを削除します</string>
+    <string name="exit_ask">アプリ終了の確認</string>
+    <string name="exit_ask_explanation">アプリを終了するには、戻るボタンを押して確認します</string>
+    <string name="exit_browser_msg">ブラウザを終了してよろしいですか？</string>
+    <string name="exiting">終了しています…</string>
+    <string name="export">エクスポート</string>
+    <string name="export_file">ファイルのエクスポート</string>
+    <string name="export_file_before_change_mobile">• デバイスをリセットする前、または新しいデバイスに変更する前に、必ずファイルをバックアップしてください。</string>
+    <string name="export_file_failed">ファイルのエクスポートに失敗しました。外部ストレージが利用可能かどうかをご確認してください。</string>
+    <string name="export_file_success">%1$dファイルが正常にエクスポートされました。エクスポートパスは次のとおりです：デバイスのルートディレクトリの「Locked/Export」フォルダ</string>
+    <string name="export_one_file_success">1ファイルが正常にエクスポートされました。エクスポートパスは次のとおりです：デバイスのルートディレクトリの「Locked/Export」フォルダ</string>
+    <string name="fade">フェード</string>
+    <string name="fake_calculator">電卓</string>
+    <string name="fake_calculator_icon_explanation">「Locked」を「電卓」に偽装します</string>
+    <string name="fake_icon">アイコンの変装</string>
+    <string name="fake_icon_explanation">「Locked」を「Converter」に偽装します</string>
+    <string name="fake_icon_premium">アイコンの変装(プレミアム)</string>
+    <string name="fake_icon_premium_explanation">「Locked」を「BlackHole」に偽装します</string>
+    <string name="fake_icon_setting">アイコンの変装</string>
+    <string name="fake_lock_unlock">変装ロック解除</string>
+    <string name="fake_lock_unlock_explanation">変装ロックを解除した後に再度ロック解除する必要があります</string>
+    <string name="fake_vault">偽のボールト</string>
+    <string name="fallback_menu_item_copy_link">リンクをコピー</string>
+    <string name="fallback_menu_item_open_in_browser">ブラウザで開く</string>
+    <string name="fallback_menu_item_share_link">リンクの共有</string>
+    <string name="faq">ヘルプ</string>
+    <string name="feedback_msg">何かアイデアがあれば教えてください</string>
+    <string name="file">ファイル</string>
+    <string name="file_count">%1$d</string>
+    <string name="file_count_number">%1$d アイテム</string>
+    <string name="file_detail">ファイルの詳細</string>
+    <string name="file_export">ファイルのエクスポート</string>
+    <string name="file_name">ファイル名：</string>
+    <string name="file_name2">ファイル名</string>
+    <string name="file_name_empty">ファイル名を入力してください</string>
+    <string name="file_name_exist">ファイル名はすでに存在しています</string>
+    <string name="file_no_exist_confirm">ファイルが見つかりません（%1$s）.</string>
+    <string name="file_path">パス：</string>
+    <string name="file_prevent_lose">ファイル消失対策のヒント</string>
+    <string name="file_restore">ファイルの回復</string>
+    <string name="file_saved_to">ファイルは%1$sに保存されました</string>
+    <string name="file_size">ファイルサイズ：</string>
+    <string name="find_intruder">侵入者を見つけた</string>
+    <string name="find_intruder_msg">彼はロックを解除しようとしたと自動的に撮影されました。</string>
+    <string name="find_lost_app">アプリを探す</string>
+    <string name="find_lost_app_failed">表示に失敗しました。アプリのパッケージ名が正しいこと、またはアプリが非表示になっていないことを確認してください</string>
+    <string name="find_lost_app_failed_list">表示に失敗しました。デバイス管理者モードが設定されていることを確認するか、自分のデバイスがROOTになっていて、ROOT認証管理に認証を行っているか、アプリケーションが表示されているかを確認してください</string>
+    <string name="find_lost_app_success">アプリは表示されました，ホームまたはデバイスのアプリ一覧に確認を行う</string>
+    <string name="find_lost_app_success_count">%1$d個のアプリは表示されました，ホームまたはデバイスのアプリ一覧に確認を行う</string>
+    <string name="find_lost_file">失われたファイルを探す</string>
+    <string name="find_lost_file_auto">自動検索</string>
+    <string name="find_lost_file_auto_msg">"暗号化ファイルがv1.2以降で暗号化されている場合は、このオプションを使用してください。 
+回復パス: デバイスのルートディレクトリ/Locked/LostFileRestoreフォルダ。"</string>
+    <string name="find_lost_file_manual">手動検索</string>
+    <string name="find_lost_file_method_msg">暗号化されたファイルをデバイスのルートディレクトリのLostFileフォルダに配置してください</string>
+    <string name="find_lost_file_notice_msg">"暗号化されたファイルは復号化されます。 
+
+※ファイルの暗号化モードが非表示の場合は、この方法で復旧することはできません、あなた自身でファイル拡張子を修正してください。たとえば、画像の拡張子を.jpgなどの形式に変更し、ビデオの拡張子を.mp4などの形式に変更します。暗号化ファイルの保存パスは、デバイスのルートディレクトリの .locked_vault フォルダにあります（このフォルダは隠しフォルダなので、表示するには隠しファイルを表示する必要がありますが、Locked フォルダではありません）。"</string>
+    <string name="find_way">方式</string>
+    <string name="finger_identification_failed">指紋が一致しません。%1$d回試すこともできます</string>
+    <string name="finger_identification_failed_one">指紋が一致しません。また、1回試すことができます</string>
+    <string name="fingerprint_lock">指紋</string>
+    <string name="fingerprint_lock_explanation">デバイスの記録された指紋によるアンロックする</string>
+    <string name="fingerprint_show">指紋ロック表示</string>
+    <string name="fingerprint_show_explanation">ロック解除インターフェースに指紋パターンを表示する</string>
+    <string name="fingerprint_unlock">指紋</string>
+    <string name="fingerprint_unlock_explanation">デバイスの記録された指紋によるアンロックする</string>
+    <string name="fingerprinter_hardware_not_supported_android6">Android6.0以下のデバイスの指紋認識はサポートされていません</string>
+    <string name="five_minute">5分</string>
+    <string name="five_time">5回</string>
+    <string name="folder_already_exist">フォルダー名はすでに存在しています</string>
+    <string name="folder_file_detail">%1$s 写真 • %2$s ビデオ • %3$s ファイル</string>
+    <string name="folder_file_detail_default">0 写真 • 0 ビデオ • 0 ファイル</string>
+    <string name="folder_name">フォルダー名</string>
+    <string name="folder_name_with_file_count">%1$s (%2$d)</string>
+    <string name="follow_theme">フォローテーマ</string>
+    <string name="font">フォント</string>
+    <string name="forget_password">パスワードを忘れた</string>
+    <string name="forget_password_has_link">パスワードを忘れた?</string>
+    <string name="found_db_was_deleted">暗号化されたファイル情報を格納しているデータベースファイルがクリーンアップアプリによって削除された可能性があり、その結果、暗号化されたファイルを表示できなくなります。「失われたファイルを探す」機能を使用して暗号化ファイルを取得してみてください。</string>
+    <string name="found_old_encrypted_files_msg">V1.2より前のバージョンで暗号化されたファイルがあることがわかりました。\"手動検索\"オプションを使用してください。</string>
+    <string name="found_order">未完成の注文が見つかりました：%1$s</string>
+    <string name="free_account">無料</string>
+    <string name="free_account_encrypt_file_count_msg">無料アカウントでは、同時に最大100ファイルまでしか非表示にできません。無制限のファイルを非表示にし、その他のプレミアム機能を使用するには、プレミアムアカウントにアップグレードしてください。</string>
+    <string name="free_trial">無料お試し</string>
+    <string name="free_trial_msg">無料で3日間のプレミアムアカウントを取得し、プレミアム機能をお楽しみください！</string>
+    <string name="free_update_account">無料でプレミアムを入手</string>
+    <string name="free_update_account_msg">無料で3日間のプレミアムアカウントを取得し、プレミアム機能をお楽しみください！</string>
+    <string name="free_update_advanced_account">プレミアムアカウントの無料お試し</string>
+    <string name="free_update_success">プレミアムアカウントに無料でアップグレードしました（3日間有効）。</string>
+    <string name="free_version">無料 バージョン</string>
+    <string name="freeze">フリーズ</string>
+    <string name="friend_share">共有</string>
+    <string name="from_browser">ブラウザから</string>
+    <string name="from_camera">カメラから</string>
+    <string name="function">関数</string>
+    <string name="function_background_color">機能エリアの背景色</string>
+    <string name="function_color">追加カラー</string>
+    <string name="function_color_explanation">機能バーの背景色をカスタマイズする</string>
+    <string name="function_text_color">機能エリアのテキスト カラー</string>
+    <string name="gesture_password_and_mock_space_password_same">偽スペースパターンは実際のパターンと同じにすることはできません</string>
+    <string name="gesture_password_has_link"><u>パターン</u></string>
+    <string name="getting_order">注文を受けています…</string>
+    <string name="give_five_star">評価する</string>
+    <string name="give_reputation">Love Us</string>
+    <string name="give_reputation_msg">「Locked」が素晴らしいとお考えの場合、Google Playで評価してください。</string>
+    <string name="go">GO</string>
+    <string name="go_record_finger_failed_msg">ジャンプに失敗しました。記録する指紋設定を開いてください。</string>
+    <string name="go_to_setting">設定へ</string>
+    <string name="google_play">Google Play</string>
+    <string name="grade">評価する</string>
+    <string name="grant">許す</string>
+    <string name="grant_failed">操作に失敗しました</string>
+    <string name="grant_failed_msg">SDカードのルートディレクトリが選択されていません。もう一度お試しください。</string>
+    <string name="grant_permission_on_settings">アプリ管理の権限を付与してください。</string>
+    <string name="grant_phone_permission">デバイス情報を取得する必要があります。電話の許可を与えてください。</string>
+    <string name="grid">グリッド</string>
+    <string name="has_no_front_camera">お使いのデバイスにはフロントカメラがないため、この機能を使用できません</string>
+    <string name="help">ヘルプ</string>
+    <string name="hide">非表示</string>
+    <string name="hide_Icon_last_set_msg">特別な場合には、ダイヤラからのランチャーが機能しないことがあります。Lockedを起動するためのバックアップ方法として他の方法を試してください。</string>
+    <string name="hide_app">アプリの非表示</string>
+    <string name="hide_app_failed">アプリの非表示が失敗しました。デバイス管理者モードを正常に設定したか、またはデバイスがROOTで、ROOT認証管理によって認証されていることを確認してください。</string>
+    <string name="hide_app_icon">アイコンの非表示</string>
+    <string name="hide_app_icon_before_needs_prompt">起動アイコンを隠す前に、次の起動方法を試す必要があります。</string>
+    <string name="hide_app_icon_msg">「アイコンの非表示」機能をオンにすると、プログラムが正常に実行されるようにする必要があります。特別な場合には、ダイヤルアップの起動に失敗することがあります、それを操作し続けますか？</string>
+    <string name="hide_app_icon_premium">アイコンの非表示(プレミアム)</string>
+    <string name="hide_app_success">%1$dのアプリを隠しました</string>
+    <string name="hide_app_unlimited">アプリの隠しは無制限である</string>
+    <string name="hide_app_unlimited_explanation">同時に隠すアプリの数に制限はありません</string>
+    <string name="hide_apps_fake_success">%1$d個のアプリが正常にクリーンアップされました。</string>
+    <string name="hide_apps_success">%1$d個のアプリが正常に非表示になりました。</string>
+    <string name="hide_icon_closed">「アイコンの変装」が無効になっている</string>
+    <string name="hide_icon_closed_msg">「アイコンの変装」は「アイコンの非表示」を有効にすると無効になります。</string>
+    <string name="hide_mode">非表示モード（ROOT）</string>
+    <string name="hide_mode_explanation">冷凍：アプリを無効にします。フリーズ：ほとんどアンインストールされた状態に似ていますが、データを削除しません</string>
+    <string name="hide_one_app_success">1つのアプリを隠しました</string>
+    <string name="hide_system_app_notice">システムアプリを非表示にすると、デバイスが破損する可能性があります。ご注意してください。</string>
+    <string name="hiding_app">隠れています…</string>
+    <string name="hour_minute">%1$d時間%2$d分</string>
+    <string name="how_open_security_question_msg">パスワードを忘れた場合は、電卓に「11223344」と入力して「=」ボタンを押し、セキュリティ保護用の質問の回答を入力してパスワードを取得してください。</string>
+    <string name="how_to_use">使い方</string>
+    <string name="how_to_use_private_camera_msg">"1.写真やビデオを撮ります。
+2.撮影後は必ず「戻る」ボタンをクリックしてボールトに暗号化してください。"</string>
+    <string name="icon_change">アイコン変更</string>
+    <string name="ignore">無視する</string>
+    <string name="image_size">画像サイズ：</string>
+    <string name="import_tips">重要なヒント</string>
+    <string name="important_tips">重要なヒント</string>
+    <string name="incorrect_fingerprint_go_home">指紋が間違っているときにホームに戻る</string>
+    <string name="incorrect_fingerprint_go_home_explanation">指紋を使用して電卓からロックを解除し、指紋が間違っている場合はホームに戻ります</string>
+    <string name="info">情報</string>
+    <string name="info_msg">"1.誤ってLockedをアンインストールした場合、アカウントを登録していない場合は、同じロック解除パスワードを設定して以前の暗号化データの表示を続けます。     
+
+2.暗号化ファイルの保存パスは、デバイスのルートディレクトリの .locked_vault フォルダにあります（フォルダは隠しフォルダです。表示するには、隠しファイルの表示スイッチを開く必要があります     
+
+3.デバイスをリセットする前、または新しいデバイスに変更する前に、必ずファイルをバックアップしてください。     
+
+4.クリーンツールを使用するときは、Locked内のファイルをクリーニングしないでください。"</string>
+    <string name="info_msg_vault">"1.パスワードを忘れた場合は、電卓に「11223344」と入力して「=」ボタンを押し、セキュリティ保護用の質問の回答を入力してパスワードを取得してください。 
+
+2.誤ってLockedをアンインストールした場合、同じロック解除パスワードを設定して以前の暗号化データの表示を続けます。     
+
+3.暗号化ファイルの保存パスは、デバイスのルートディレクトリの .locked_vault フォルダにあります（フォルダは隠しフォルダです。表示するには、隠しファイルの表示スイッチを開く必要があります     
+
+4.デバイスをリセットする前、または新しいデバイスに変更する前に、必ずファイルをバックアップしてください。     
+
+5.クリーンツールを使用するときは、Locked内のファイルをクリーニングしないでください。"</string>
+    <string name="inner_storage">内部ストレージ</string>
+    <string name="input_app_package_name">パッケージ名は必須です</string>
+    <string name="input_email">メールアドレスを入力してください</string>
+    <string name="input_folder_name">フォルダー名を入力してください</string>
+    <string name="input_name">ユーザー名は必須です</string>
+    <string name="input_new_password_please">新しいパスワードを入力してください</string>
+    <string name="input_number4_8">4〜8桁で入力してください</string>
+    <string name="input_number_fourth">4桁で入力してください</string>
+    <string name="input_open_number">起動番号を入力してください</string>
+    <string name="input_open_number_hint">4〜8桁の＃、*キーを入力してください</string>
+    <string name="input_package_name">パッケージ名</string>
+    <string name="input_password">パスワードを入力してください</string>
+    <string name="input_password_please">パスワードを入力してください</string>
+    <string name="input_password_unlock">パスワードを入力してください</string>
+    <string name="input_password_unlock_app">パスワードを入力して\"%1$s\"をアンロックする</string>
+    <string name="input_security_answer">答えは必須です</string>
+    <string name="install_defend">インストール/アンインストールの保護</string>
+    <string name="install_defend_explanation">アプリをインストール/アンインストールする場合はアンロックする必要がある。アンロックした後、3分間以内にアプリのインストール/アンインストール制限がありません</string>
+    <string name="internet_error">ネットワークエラー、ネットワーク設定をご確認してください。</string>
+    <string name="intro_msg_calculator_mode">一般的な電卓に変装します。あなたが秘密のボールトを使っていることを知るのは難しいでしょう</string>
+    <string name="intro_msg_fake_vault">偽のパスワードを入力すると、偽のコンテンツが偽のボールトに表示されます</string>
+    <string name="intro_msg_privacy_browser">プライバシーベースのブラウザを使用すると、痕跡を残さずにWebを閲覧できます。写真をダウンロードしてあなたの秘密のボールトに隠しましょう</string>
+    <string name="intro_msg_secret_notes">秘密の日記をつけるか、あなたの特別なノートに小さなメモを書き留めて、安全なボールトに入れましょう</string>
+    <string name="intro_msg_vault">写真、ビデオ、その他の種類のファイルをすべて安全に非表示にします。隠しファイルは完全に暗号化されています</string>
+    <string name="intruder_not_found">侵入者は見つかりませんでした</string>
+    <string name="intruder_shoot">侵入者のスナップショット</string>
+    <string name="intruder_shoot_explanation">Locked のロック解除を失敗した場合は、フロントカメラを起動して写真を撮る</string>
+    <string name="intruder_shoot_msg_privacy_browser">誰か間違ったパスワードを入力してあなたのプライバシーを侵害しようとすると自動的に侵入者の写真を撮ります</string>
+    <string name="intruder_shoot_premium">侵入者のスナップショット(プレミアム)</string>
+    <string name="invalid_account">あなたのアカウントは異常と検出されました。アカウントをアップグレードしてください。異議がある場合は、開発者に連絡して処理を依頼してください。</string>
+    <string name="just_now">ただ</string>
+    <string name="kitcat_can_not_write_sd_msg">Android 4.4では、SDカードはシステム以外のアプリには書き込みできなくなりました。暗号化が完了したら、元のファイルを手動で削除する必要があります。</string>
+    <string name="last_set">最後のステップ</string>
+    <string name="launch_market_fail">アプリストアを開けません</string>
+    <string name="least_select_one_app">少なくとも1つのアプリを選択してください。</string>
+    <string name="least_select_one_file">少なくとも1つのファイルを選択する</string>
+    <string name="least_select_one_file2">ファイルを選択してください</string>
+    <string name="leave_it">いいえ</string>
+    <string name="left">左</string>
+    <string name="left_lock">アプリを離れるときにロックする</string>
+    <string name="left_lock_explanation">アプリを終了するために戻るボタンまたはホームボタンを押したときに再ロックする</string>
+    <string name="less_character50">50文字以内</string>
+    <string name="lifelong">ライフタイム</string>
+    <string name="lifelong_super">ライフタイムプラス</string>
+    <string name="light_color">明色</string>
+    <string name="light_theme">ライトテーマ</string>
+    <string name="line_space">行間隔        </string>
+    <string name="linear">リスト</string>
+    <string name="list">リスト</string>
+    <string name="load_more_failed">さらにロードに失敗しました</string>
+    <string name="loading">読み込み中…</string>
+    <string name="lock_again">もう一度ロックする</string>
+    <string name="lock_delay">スクリーンオフディレイ</string>
+    <string name="lock_delay_explanation">有効にするには、Lockedを常にバックグラウンドで実行し続ける必要があります</string>
+    <string name="lock_delete">アプリがロックされた後、復号化された一時ファイルを削除します</string>
+    <string name="locked_vault_intruduce">写真、ビデオ、アプリの非表示</string>
+    <string name="login">ログイン</string>
+    <string name="login2">ログイン</string>
+    <string name="login_first">ログインしてください。</string>
+    <string name="login_retry">もう一度ログインしてください。</string>
+    <string name="login_to_validate">ログイン</string>
+    <string name="login_validate">ログイン</string>
+    <string name="logoff">ログアウト</string>
+    <string name="logoff_msg">ログアウトしてもよろしいですか？</string>
+    <string name="logoff_msg_premium">ログアウトすると、すべてのプレミアムアカウント機能設定がリセットされます。ログアウトしてもよろしいですか？</string>
+    <string name="long_tap">長押し</string>
+    <string name="love_it_five_star">評価する</string>
+    <string name="manage_subscriptions">サブスクリプションの管理</string>
+    <string name="meet_pay_problem_contact_us">あなたが支払い問題を抱えているならば、我々に連絡してください。</string>
+    <string name="minute">%1$d分</string>
+    <string name="mock_space_gesture_password_and_gesture_password_same">偽スペースパターンは実際のパターンと同じにすることはできません</string>
+    <string name="mock_space_password">フェイク ボールト</string>
+    <string name="mock_space_password_and_password_same">偽スペースPINは実際のPINと同じにすることはできません</string>
+    <string name="mock_space_password_explanation">フェイクパスワードを使用してアンロックした場合にフェイクコンテンツを表示する</string>
+    <string name="mock_space_password_premium">フェイク ボールト(プレミアム)</string>
+    <string name="mock_space_password_set_success">偽スペースパスワードが正常に設定されました。</string>
+    <string name="more">もっと</string>
+    <string name="more_detail">もっと詳しく</string>
+    <string name="move">移動</string>
+    <string name="move_file_to_recycler_bin_success">%1$dファイルがごみ箱に移動されました。</string>
+    <string name="move_one_file_to_recycler_bin_success">1ファイルがごみ箱に移動されました。</string>
+    <string name="move_to">移動先</string>
+    <string name="move_to_vault">Vaultに移動する</string>
+    <string name="multi_devices_bind">このアカウントは他の3つのデバイスにバインドされています。 まずバインドを解除してください。</string>
+    <string name="my_app">インストール済みアプリ</string>
+    <string name="my_apps">私たちが開発したアプリ</string>
+    <string name="my_birthday">私の誕生日はいつですか？</string>
+    <string name="my_birthplace">私の出身地はどこですか。</string>
+    <string name="my_camera">カメラ</string>
+    <string name="my_father_birthday">父の誕生日はいつですか？</string>
+    <string name="my_file">ファイル</string>
+    <string name="my_mother_birthday">私のお母さんの誕生日はいつですか？</string>
+    <string name="my_picture">ピクチャ</string>
+    <string name="my_video">ビデオ</string>
+    <string name="name">タイトル名</string>
+    <string name="name_unchanged">ユーザー名は変更されません</string>
+    <string name="native_body">本文</string>
+    <string name="native_headline">見出し</string>
+    <string name="native_media_view">メディアビュー</string>
+    <string name="native_mode">ネイティブモード</string>
+    <string name="native_mode_explanation">別のアプリとしてマスクせずにPINまたはパターンを入力するだけでボールトにアクセスできます。あなたのボールトに入るためのより速い方法、しかしより安全ではない</string>
+    <string name="natural">ナチュラル</string>
+    <string name="necessary_permissions">書き込み権限を適用する</string>
+    <string name="necessary_permissions_msg">アプリを適切に使用するには、必要な権限を付与してください。</string>
+    <string name="necessary_permissions_msg2">"アプリを適切に使用するために、必要な許可を付与してください。 
+
+なぜそれが必要なのですか？ 
+外部ストレージへのアクセスが必要なアプリは、Android11以降のすべてのファイルへのアクセスを要求する必要があります。アプリの最新バージョンのターゲットがAndroid11に変更されたため。"</string>
+    <string name="necessary_permissions_msg3">すべてのファイルへのアクセスを許可してください。そうしないと、アプリが正しく動作しません。</string>
+    <string name="necessary_permissions_msg4">"アプリを適切に使用するために、必要な許可を付与してください。 
+
+なぜそれが必要なのですか？ 
+外部ストレージへのアクセスが必要なアプリは、Android11以降のすべてのファイルへのアクセスを要求する必要があります。"</string>
+    <string name="need_blew_permissions">あなたに役立つために次の権限が必要です</string>
+    <string name="need_login">アカウントが異常です。再ログインしてください。</string>
+    <string name="need_login_again">アカウントを再ログインする必要があります</string>
+    <string name="need_login_click_already_payed">アカウントが異常です。再ログインして「購入済み？」をクリックしてください。</string>
+    <string name="need_shortcut_permission">ショートカットが%1$sに作成されました。正しく作成されなかった場合は、Lockedに「ホーム画面へのショートカットの作成」権限が付与されているかどうかを確認してください（サードパーティのランチャーでは利用できません）。</string>
+    <string name="never">しない</string>
+    <string name="new_folder">新しいフォルダー</string>
+    <string name="new_password">新しいパスワード</string>
+    <string name="new_password_same">新しいパスワードは元のパスワードと同じです</string>
+    <string name="next">次へ</string>
+    <string name="no_action">アクションなし</string>
+    <string name="no_advertisement">広告なし</string>
+    <string name="no_advertisement_explanation">広告を表示しない</string>
+    <string name="no_app">アプリなし</string>
+    <string name="no_book_mark">ブックマークなし</string>
+    <string name="no_camera">カメラは使用できません。</string>
+    <string name="no_file">ファイルがありません</string>
+    <string name="no_fingerprinter_enrolled">デバイスがまだ指紋を入力していないか、指紋がオフになっています</string>
+    <string name="no_fingerprinter_hardware">デバイスにフィンガープリントモジュールがないか、デバイスをサポートしていません</string>
+    <string name="no_found_hide_app">隠されたアプリはありません</string>
+    <string name="no_found_hide_app_fake">クリーンアップする必要はありません</string>
+    <string name="no_found_lost_file">LostFileフォルダが見つかりません。</string>
+    <string name="no_found_order">未決注文は見つかりませんでした。</string>
+    <string name="no_good_advice">フィードバック</string>
+    <string name="no_more_data">これ以上のデータはありません</string>
+    <string name="no_more_than_3000_files_folder">1つのフォルダーに含めることができるファイルは3000個までです。</string>
+    <string name="no_need">いいえ</string>
+    <string name="no_need_backup">暗号化ファイルは見つかりませんでした。バックアップは必要ありません。</string>
+    <string name="no_notes">メモはありません</string>
+    <string name="no_open">停止</string>
+    <string name="no_pay_record">支払い記録なし</string>
+    <string name="no_record_fingerprinter_prompt_msg">お使いのデバイスはまだ指紋を記録していない、指紋を記録した後に指紋ロックを有効にすることができます</string>
+    <string name="no_root_permission">不十分な権限</string>
+    <string name="no_root_permission_msg">アプリの非表示機能は、デバイス管理者モードまたはROOTされているデバイスのみをサポートします。あなたのデバイスがルートでない場合は、「チュートリアルを見る」ボタンをクリックしてデバイス管理者を設定してください。お使いのデバイスがルートである場合は、承認のためにルート承認管理にアクセスしてください。</string>
+    <string name="no_set_a_pin">まだPINを設定していません。</string>
+    <string name="no_set_custom_wallpaper">カスタムの壁紙セットはありません。</string>
+    <string name="no_slide">スライドショーを再生する項目はありません。</string>
+    <string name="no_tip">プロンプトなし</string>
+    <string name="none">無し</string>
+    <string name="not_activate_device_admin">デバイス管理者を有効にしていません。</string>
+    <string name="not_fake_calculator">電卓としてアプリのアイコンを偽装していません。</string>
+    <string name="not_login">ログインしていない</string>
+    <string name="not_now">いいえ</string>
+    <string name="not_pay">未払い</string>
+    <string name="not_set_successful">許可の付与に失敗しました。SDカードのルートディレクトリを選択してください</string>
+    <string name="not_yet_considered">いいえ</string>
+    <string name="note">メモ</string>
+    <string name="note_changed_msg">メモが変わりました。メモを保存して終了しますか？</string>
+    <string name="note_content">コンテンツ</string>
+    <string name="notification_error_ssl_cert_invalid">無効なSSL証明書</string>
+    <string name="notifications_permission_confirm">許可</string>
+    <string name="notifications_permission_decline">許可しない</string>
+    <string name="notifications_permission_title">通知の送信をアプリに許可しますか？</string>
+    <string name="number_large">値が大きすぎます。ここを長押しすると結果が表示されます。</string>
+    <string name="number_password_and_mock_space_password_same">PINを偽スペースPINと同じにすることはできません</string>
+    <string name="number_password_has_link"><u>PIN</u></string>
+    <string name="number_unlock">PIN</string>
+    <string name="numeric_background_color">デジタル エリアの背景色</string>
+    <string name="numeric_color">メインカラー</string>
+    <string name="numeric_color_explanation">数字バーの背景色をカスタマイズする</string>
+    <string name="numeric_text_color">デジタル エリアのテキスト カラー</string>
+    <string name="offline_notification_text">タップすると広告を表示します</string>
+    <string name="offline_notification_title">オフライン時に保存した広告を表示します</string>
+    <string name="offline_opt_in_confirm">OK</string>
+    <string name="offline_opt_in_confirmation">ネットワークに接続したときに、リンクが記載された通知が届きます</string>
+    <string name="offline_opt_in_decline">設定しない</string>
+    <string name="offline_opt_in_message">広告主のサイトへのリンクが記載された通知が届きます。</string>
+    <string name="offline_opt_in_title">ネットワークに接続したときに、広告を表示します。</string>
+    <string name="one_folder_hold_at_least">少なくとも1つのフォルダを保管してください。</string>
+    <string name="one_key_fake_hide">清理</string>
+    <string name="one_key_fake_hide_explanation">クリックしてすべて非表示の隠しショートカットを作成します</string>
+    <string name="one_key_hide">すべて非表示</string>
+    <string name="one_key_hide_explanation">クリックしてすべて非表示ショートカットを作成します</string>
+    <string name="one_key_unhide">すべて表示</string>
+    <string name="one_key_unhide_apps_success">%1$d個のアプリが正常に表示されました。</string>
+    <string name="one_minute">1分</string>
+    <string name="one_pass_introduce">"OnePassは、次の両方の要件を満たす簡単なパスワード管理方法を提供します。 
+1.各アカウントに異なるパスワードを割り当てます。 
+2.パスワードは脳内に記録されています。"</string>
+    <string name="one_time">1回</string>
+    <string name="only_digits_password">パスワードに使用できるのは数字だけです。</string>
+    <string name="only_vip_support_encrypt_folder">プレミアムアカウントのみがフォルダの暗号化をサポートし、プレミアムアカウントにアップグレードしてフォルダを暗号化し、その他のプレミアムアカウント機能を使用する</string>
+    <string name="open_accessibility_introduce">ページをスワイプして「Locked」をクリックして、スイッチをオンにします</string>
+    <string name="open_accessibility_introduce_fake">ページをスワイプして「電卓」をクリックして、スイッチをオンにします</string>
+    <string name="open_app_failed_msg">このアプリは起動できません。サービスアプリケーションとアンインストールしたアプリケーションを開くことができません。問題がない場合は、アプリケーションを削除して再度追加してください。</string>
+    <string name="open_fake_calculator_icon_explanation1">「Locked」を「電卓」に偽装します。</string>
+    <string name="open_fake_calculator_icon_explanation2">"
+「Locked」のロックを解除する方法：      
+1.左上のタイトルを長押しします。      
+2.PINを入力し、「=」ボタンを押します（この方法では、PINを設定しているか、ロックモードをタイムPINにする必要があります）。      
+3.指紋によるアクセスをサポートします。"</string>
+    <string name="open_fake_icon">アイコンの変装を有効にする</string>
+    <string name="open_fake_icon_explanation1">「Locked」を「Converter」に偽装します。</string>
+    <string name="open_fake_icon_explanation2">"
+「Locked」のロックを解除する方法：      
+1.左上のタイトルを長押しします。      
+2.10進数モードでロック解除PINを入力し、変換ボタンを押します（この方法では、PINを設定しているか、ロックタイプをタイムPINにする必要があります）。      
+3.指紋によるアクセスをサポートします。"</string>
+    <string name="open_fake_icon_msg">アイコンの変装を有効にしました。Lockedのアイコンは数秒で変更されます。アイコンが変わらない場合は、デバイスを再起動する必要があります。</string>
+    <string name="open_fake_icon_premium_explanation1">"「Locked」を「BlackHole」に偽装します。偽装の後にアプリハイダープログラムとして使用することができます。      
+※注意：アプリリストは内外で分離されています。"</string>
+    <string name="open_fake_icon_premium_explanation2">"
+「Locked」を開く方法： 
+1.左上のタイトルを長押しします。 
+2.指紋によるアクセスをサポートします。"</string>
+    <string name="open_file_app_no_exist">このファイルを開けるアプリケーションはありません。</string>
+    <string name="open_hide_app_icon">アイコンの非表示をオンにする</string>
+    <string name="open_hide_app_icon_explanation">"1.「アイコンの非表示」機能が正常にオンになり、数秒後に「Locked」のアイコンがホーム画面から消えます。長時間消えない場合は、デバイスを再起動する必要があります。          
+
+2.「アイコンの非表示」機能を正常に使用するには、デバイスのアプリケーション保護ホワイトリストに「Locked」を追加する必要があります。また、アプリをクリーンアップしないして、アプリの自動起動を許可します。"</string>
+    <string name="open_hide_app_icon_explanation_xposed">「アイコンの非表示」機能が正常にオンになり、数秒後に「Locked」のアイコンがホーム画面から消えます。長時間消えない場合は、デバイスを再起動する必要があります。</string>
+    <string name="open_intruder_shoot">侵入者のスナップショットを有効にする</string>
+    <string name="open_intruder_shoot_explanation">誰かが間違ったパスワードやパターンを入力すると、自動的にフロントカメラを起動して写真を撮り、侵入者の写真をここに表示します。</string>
+    <string name="open_mock_space_explanation">偽のパスワードでLockedのロックを解除すると、偽のコンテンツが表示されます。これにより、個人情報が効果的に保護されます。</string>
+    <string name="open_mock_space_gesture_password">偽スペースパターンを有効にする</string>
+    <string name="open_mock_space_gesture_password_msg">まず偽スペースのパターンを設定してください</string>
+    <string name="open_mock_space_number_password">偽スペースPINを有効にする</string>
+    <string name="open_mock_space_number_password_msg">まず偽スペースのPINを設定してください</string>
+    <string name="open_overlay_permission">他のアプリ上に重ねて表示の権限を許可してください。</string>
+    <string name="open_with">オープン方式</string>
+    <string name="open_with_browser">ブラウザで開く</string>
+    <string name="operator_background_color">オペレーター エリアの背景色</string>
+    <string name="operator_color">アクセントカラー</string>
+    <string name="operator_color_explanation">アクションバーの背景色をカスタマイズする</string>
+    <string name="operator_text_color">オペレーター エリアのテキスト カラー</string>
+    <string name="order_abnormal">支払いの注文が異常です。開発者に連絡してください。</string>
+    <string name="order_id">注文:%1$s</string>
+    <string name="order_not_pay">未払い</string>
+    <string name="origin_password">元のパスワード</string>
+    <string name="origin_path">元のパス：</string>
+    <string name="other">すべてのファイル</string>
+    <string name="our_email">Eメール: support@secretvault.app</string>
+    <string name="pass">スキップ</string>
+    <string name="password">パスワード</string>
+    <string name="password_already_send">パスワードが送信されました。5分ほど待つ可能性があります</string>
+    <string name="password_already_sent">%1$sお待ちください。</string>
+    <string name="password_alter_success">パスワードは正常に変更されました</string>
+    <string name="password_differ">パスワードが一致しません</string>
+    <string name="password_error">パスワードが正しくありません</string>
+    <string name="password_length_six">パスワードの長さは6文字以上</string>
+    <string name="password_not_matched">パスワードが一致しませんでした。再試行してください。</string>
+    <string name="password_recovery">パスワードの復元</string>
+    <string name="password_recovery2">パスワードの復元</string>
+    <string name="password_unlock"><u>パスワード</u></string>
+    <string name="pattern_differ">パタンが一致しません</string>
+    <string name="pattern_visible">パタンの表示</string>
+    <string name="pay">支払う</string>
+    <string name="pay_cancel">支払いはキャンセルされました。</string>
+    <string name="pay_error">不明なエラーです。別のお支払い方法を選択してください。</string>
+    <string name="pay_interrupt">支払いは中断されました。</string>
+    <string name="pay_money">支払金額：</string>
+    <string name="pay_plan_180_us">US$%1$.2f/180日</string>
+    <string name="pay_plan_360_us">US$%1$.2f/一年</string>
+    <string name="pay_plan_90_us">US$%1$.2f/90日</string>
+    <string name="pay_plan_lifelong_us">US$%1$.2f/ライフタイム</string>
+    <string name="pay_plan_lifelong_us_plus">US$%1$.2f/ライフタイムプラス</string>
+    <string name="pay_price_us">US$%1$.2f</string>
+    <string name="pay_record">支払い記録</string>
+    <string name="pay_success">支払い済み</string>
+    <string name="pay_title">プレミアムへ(%1$s)</string>
+    <string name="paying">支払っています…</string>
+    <string name="permission_btn_next">次に</string>
+    <string name="permission_camera">カメラ</string>
+    <string name="permission_cancel">キャンセル</string>
+    <string name="permission_denied">データの暗号化を使用するには、ストレージの権限へのアクセスする必要があります。そうしないと、%1$sを使用できません。</string>
+    <string name="permission_denied_other">%1$sにアクセスする必要があります。そうしないと、%2$sを使用できなくなります。</string>
+    <string name="permission_denied_with_naac">"%1$sでは%2$sを使用できないため、実行できません。使用する前にアクセス許可を開いてください。
+
+セットアップパス：Apps->%3$s->許可"</string>
+    <string name="permission_dialog_msg">通常の%sを使用するには、次の権限が必要です</string>
+    <string name="permission_dialog_title">スタート %s</string>
+    <string name="permission_ensure">エンター</string>
+    <string name="permission_go_to_setting">設定へ</string>
+    <string name="permission_location">ロケーション</string>
+    <string name="permission_reject">拒む</string>
+    <string name="permission_storage">ストレージ</string>
+    <string name="permission_title">アプライ</string>
+    <string name="phone_status">電話（デバイス端末情報）</string>
+    <string name="phone_time_abnormal">デバイスの時刻が異常です。システム設定で最新の時刻に設定してください。</string>
+    <string name="picture">ピクチャ</string>
+    <string name="picture_encrypt_to_vault_success">写真はボールトに暗号化されました。</string>
+    <string name="picture_name_number">%1$s (%2$d)</string>
+    <string name="please_choose_a_mode">動作モードを選択してください</string>
+    <string name="please_open_app_and_set">最初に設定するためにアプリを開いてください。</string>
+    <string name="please_relogin">申し訳ありませんが、このバージョンにアップグレードした後はアカウントにログインし直す必要があります。</string>
+    <string name="please_specify_an_encryption_method_for_the_files">ファイルの暗号化方法を指定してください</string>
+    <string name="please_wait">お待ちください…</string>
+    <string name="premium">プレミアム（ライフタイム）</string>
+    <string name="premium_version">プレミアム バージョン</string>
+    <string name="press_again_exit">もう一度押すと終了します</string>
+    <string name="primary_color">メインカラー</string>
+    <string name="primary_color_explanation">カスタムテーマのメインカラを設定する</string>
+    <string name="primary_color_premium">メインカラー</string>
+    <string name="privacy_browser">プライバシーブラウザ</string>
+    <string name="privacy_policy">プライバシーポリシー</string>
+    <string name="privacy_policy_2">に同意したとみなされます。</string>
+    <string name="privacy_policy_has_link"><u>プライバシーポリシー</u></string>
+    <string name="probation_account">お試し</string>
+    <string name="probation_account_about_to_expired_msg">あなたの試用期間はもうすぐ切れます。 今すぐプレミアムアカウントにアップグレードしますか？</string>
+    <string name="probation_account_expired">試用期限切れ</string>
+    <string name="probation_account_expired_msg">トライアルアカウントの有効期限が切れました。プレミアムアカウントにアップグレードしますか？</string>
+    <string name="process_lost_file_auto_success_msg">処理が完了しました。回復パスは次のとおり: デバイスのルートディレクトリ/Locked/LostFileRestoreフォルダ。</string>
+    <string name="process_lost_file_success_msg">"処理が完了しました。回復パスは次のとおり: デバイスのルートディレクトリ/Locked/LostFileRestoreフォルダ。 
+
+※ファイルが暗号化される前にアプリは拡張子を知ることができないので、あなた自身でファイル拡張子を修正してください。たとえば、画像の拡張子を.jpgなどの形式に変更し、ビデオの拡張子を.mp4などの形式に変更します。"</string>
+    <string name="processing">処理しています…</string>
+    <string name="prohibit_long_press_tile_unlock">メニューを長押ししてロック解除を禁止する</string>
+    <string name="prohibit_long_press_tile_unlock_explanation">電卓からの長押しメニューでLockedのロック解除を禁止する（他のロック解除方法が設定されていない場合は無効になります）</string>
+    <string name="prohibit_long_press_tile_unlock_msg">一度オンにすると、メニューを長押ししても電卓からに入ることはできなくなります。オンにしてもよろしいですか？</string>
+    <string name="query_failed_retry_later">クエリが失敗しました。しばらくしてからもう一度お試しください。</string>
+    <string name="query_order_failed">注文の問い合わせに失敗しました。しばらくしてからもう一度お試しください。</string>
+    <string name="querying_order">注文は問い合わせ中です…</string>
+    <string name="question">質問 </string>
+    <string name="quick_unlock">等号でロック解除</string>
+    <string name="quick_unlock_explanation">電卓からロック解除パスワードを入力した後、ロックを解除するには「=」ボタンを押す必要があります</string>
+    <string name="random">ランダム</string>
+    <string name="random_keyboard">ランダム キー</string>
+    <string name="random_keyboard_explanation">PIN キーの配置は毎回異なる</string>
+    <string name="random_keyboard_premium">ランダム キー(プレミアム)</string>
+    <string name="random_skin">ランダムカラー</string>
+    <string name="random_skin_explanation">起動時にランダムな色を設定する</string>
+    <string name="rate_5">★5</string>
+    <string name="rate_pivacysafe">評価</string>
+    <string name="rate_us_msg">このアプリがあなたにお役に立てば幸いです。素晴らしいと思われる場合は、5つ星の評価をいただけませんか？これは本当にこのアプリに大いに役立ちます！</string>
+    <string name="read_more">続きを読む</string>
+    <string name="read_now">今読む</string>
+    <string name="record_video">ビデオを録画する</string>
+    <string name="recovery_email">リカバリー メール</string>
+    <string name="recovery_email_explanation">パスワードを忘れた場合は、そのパスワードを次のメールアドレスに送信します。</string>
+    <string name="recovery_send_email_msg">"こんにちは、          
+%1$s          
+
+何か問題があれば、support@secretvault.app に電子メールを送ってください。"</string>
+    <string name="recycle_bin">ごみ箱</string>
+    <string name="recycle_bin_delete_file_prompt">ごみ箱内のファイルは60日後に自動的に削除されます。</string>
+    <string name="recycler_bin_explanation">ファイルが削除された後、自動的にごみ箱に移動する</string>
+    <string name="recycler_bin_no_more_than_3000">リサイクラービンに保存できるファイルは3000個までです。ファイルを完全に削除してもよろしいですか？</string>
+    <string name="register">新規アカウントを作成</string>
+    <string name="register_account">アカウントを作成</string>
+    <string name="register_represent_agree">アカウントを作成すると</string>
+    <string name="release_finger_when_finished">完了したら指を放してください</string>
+    <string name="remember_encrypt_type">私の選択を覚えている</string>
+    <string name="remember_password_msg">プライバシーを確保するために、ボールトにアクセスするためのパスワードを忘れないでください。</string>
+    <string name="remove_black_hole">より無料のアプリを表示しない</string>
+    <string name="remove_black_hole_explanation">サイドバーの[より無料のアプリ]オプションを非表示にする</string>
+    <string name="rename">名前変更</string>
+    <string name="rename_locked_vault_failed">"元のディレクトリの名前が .locked_vault.old に変更されましたが失敗しました。ファイルが使用されている可能性があります。デバイスを再起動してからもう一度お試しください。それでもこのエラーが見つかる場合は、手動で復元してください。復元方法は以下のとおり 
+1.バックアップファイル名を LockedBackup.zip に変更します。 
+2.解凍してください。 
+3.解凍した LockedBackup フォルダの下にあるすべてのファイルをデバイスのルートディレクトリにある .locked_vault フォルダに置き換えます（フォルダは隠しフォルダです。表示するには隠しファイルの表示スイッチを開く必要があります。また、置き換え前に元の .locked_vault フォルダをバックアップして、誤用によって既存のファイルが失われるのを防いでください。 
+4.操作が完了したら、アプリケーション設定の「メモリのクリア」をクリックするか、電話機を再起動してください。"</string>
+    <string name="request_authorize">アプライ</string>
+    <string name="request_usage_access_detail">この機能を使用するには、ユーザー補助をアクセスする必要があります。「はい」をクリックして、設定してください。</string>
+    <string name="reset">リセット</string>
+    <string name="reset_password">パスワードの再設定</string>
+    <string name="reset_password_desc">パスワードを忘れた方には、パスワード再設定の手順を記載したメールに送信いたします。</string>
+    <string name="reset_password_success">登録アドレス宛にパスワードのリセット方法が書かれたメールを送信しました。</string>
+    <string name="restore_and_export">復元とエクスポート</string>
+    <string name="restore_backup">バックアップを復元する</string>
+    <string name="restore_backup_detail">バックアップファイルは、デバイスルートディレクトリのパスLocked/Backups/LockedBackup.dbから読み込まれます</string>
+    <string name="restore_backup_msg">バックアップファイルを使用してデータを復元します。元の .locked_vault ディレクトリは .locked_vault.old に名前変更されます。その後、バックアップファイルを使用して新しい .locked_vault ディレクトリとその暗号化データを作成します。今すぐバックアップを復元しますか？</string>
+    <string name="restore_backup_success">バックアップを正常に復元し、アプリを再起動します。</string>
+    <string name="restore_file">ファイルの復元</string>
+    <string name="restore_file_prompt">ボールトから元の場所にファイルを復元するか、他の操作を実行します。</string>
+    <string name="restore_locked_vault_failed">"
+
+デバイスを再起動してからもう一度お試しください。それでもこのエラーが見つかる場合は、手動で復元してください。復元方法は以下のとおり 
+1.バックアップファイル名を LockedBackup.zip に変更します。 
+2.解凍してください。 
+3.解凍した LockedBackup フォルダの下にあるすべてのファイルをデバイスのルートディレクトリにある .locked_vault フォルダに置き換えます（フォルダは隠しフォルダです。表示するには隠しファイルの表示スイッチを開く必要があります。また、置き換え前に元の .locked_vault フォルダをバックアップして、誤用によって既存のファイルが失われるのを防いでください。 
+4.操作が完了したら、アプリケーション設定の「メモリのクリア」をクリックするか、電話機を再起動してください。"</string>
+    <string name="restore_multi_file_success">%1$dファイルがごみ箱から移出されました。</string>
+    <string name="restore_now">今すぐ修正</string>
+    <string name="restore_one_file_success">1ファイルがごみ箱から移出されました。</string>
+    <string name="restore_to">復元</string>
+    <string name="restoring">復元中…</string>
+    <string name="result_background_color">計算エリアの背景色</string>
+    <string name="result_second_text_color">計算エリアのテキスト アクセントカラー</string>
+    <string name="result_text_color">計算エリアのテキスト メイントカラー</string>
+    <string name="retrieved_files">%1$d個のファイルを正常に取得しました</string>
+    <string name="retry">もう一度お試しください。</string>
+    <string name="retry_later">後でもう一度お試しください。</string>
+    <string name="return_desktop">ホームに戻る</string>
+    <string name="reverse_password">リバースPIN</string>
+    <string name="reverse_password_explanation">現在の時刻は12:34の場合、PIN は4321</string>
+    <string name="right">右</string>
+    <string name="rock_close">シェイク クローズ</string>
+    <string name="rock_close_explanation">端末を振るとすぐに Locked を閉じることができる</string>
+    <string name="rock_close_premium">シェイク クローズ(プレミアム)</string>
+    <string name="roger">OK</string>
+    <string name="rotate">回転</string>
+    <string name="s1">画像の保存</string>
+    <string name="s2">広告が画像ギャラリーに画像を保存することを許可しますか？</string>
+    <string name="s3">許可する</string>
+    <string name="s4">許可しない</string>
+    <string name="s5">カレンダーの予定の作成</string>
+    <string name="s6">広告がカレンダーの予定を作成することを許可しますか？</string>
+    <string name="s7">テスト広告</string>
+    <string name="safe_box">ボールト</string>
+    <string name="safe_box2">ボールト</string>
+    <string name="safe_setting">セキュリティ設定</string>
+    <string name="save">セーブ</string>
+    <string name="save_picture">画像を保存する</string>
+    <string name="save_success">保存しました</string>
+    <string name="screen_monitor_intruduce">Hidden Eyeを使用すると、承認なしに誰があなたのデバイスのロックを解除しようとしたのかを簡単に確認できます。</string>
+    <string name="screen_off_action">画面オフ時のアクション</string>
+    <string name="screen_off_action_explanation">画面オフ時に Locked のステータス</string>
+    <string name="screen_off_after">スクリーンオフ後</string>
+    <string name="screen_off_apps_lock_prompt">画面オフ後、アプリは再びロックされます。</string>
+    <string name="screen_off_rehide_app">スクリーンオフ後、アプリは再び非表示になります</string>
+    <string name="screen_shoot_forbid">スクリーンショットを禁止する</string>
+    <string name="screen_shoot_forbid_explanation">アプリ内のすべてのインターフェースのスクリーンショットをブロックする</string>
+    <string name="screen_shoot_forbid_premium">スクリーンショットを禁止する(プレミアム)</string>
+    <string name="screen_short">スクリーンショット</string>
+    <string name="sd_card">SDカード</string>
+    <string name="search">サーチ</string>
+    <string name="search_menu_title">検索</string>
+    <string name="secret_camera">プライベートカメラ</string>
+    <string name="secret_camera_explanation">クリックしてプライベートカメラショートカットを作成します</string>
+    <string name="secret_camera_setting">プライベートカメラ</string>
+    <string name="secret_notes">秘密のメモ</string>
+    <string name="security_question_set">パスワードの保護</string>
+    <string name="seleck_no_more_than_one">1つだけ選択してください</string>
+    <string name="select_all">すべて選択</string>
+    <string name="select_an_account">アカウントを選択</string>
+    <string name="select_browse_file_way">ファイルの表示方法を選択する</string>
+    <string name="select_folder">フォルダーを選択</string>
+    <string name="select_none">すべて選択しない</string>
+    <string name="select_open_duration">プランを選ぶ</string>
+    <string name="select_pay_way">支払い方法を選んでください</string>
+    <string name="select_picture">画像を選択</string>
+    <string name="select_theme">テーマを選択</string>
+    <string name="select_validate_way">検証方法を選択してください</string>
+    <string name="send">送信する</string>
+    <string name="send_email_to">support@secretvault.appにフィードバックを送ってください。</string>
+    <string name="sending">送信しています…</string>
+    <string name="sent_verification_mail_successfully">確認メールを送信しました</string>
+    <string name="server_maintaining">サーバーは保守しています…</string>
+    <string name="set">セット</string>
+    <string name="set_calculator_password_msg">4〜8桁のパスワードを入力して「=」ボタンを押してください。</string>
+    <string name="set_calculator_password_title">パスワードを設定する</string>
+    <string name="set_cover">カバーを設定する</string>
+    <string name="set_cover_success">カバーの設定を成功しました。</string>
+    <string name="set_gesture_password_msg">最初にパターンを設定してください</string>
+    <string name="set_mock_space_password">偽スペースのPINを設定する</string>
+    <string name="set_number_password_msg">最初にPINを設定してください</string>
+    <string name="set_password_explanation">ロック解除パスワードを設定してください。続行するには「次へ」ボタンをタップしてください。</string>
+    <string name="set_password_explanation2">ロック解除パスワードは、アカウントを登録する前にデータを表示するための唯一の基準です。誤ってLockedをアンインストールした場合は、Lockedを再インストールしてから、同じロック解除パスワードを設定して以前の暗号化データを引き続き表示します。</string>
+    <string name="set_password_explanation2_vault">誤ってLockedをアンインストールした場合は、Lockedを再インストールしてから、同じロック解除パスワードを設定して以前の暗号化データを引き続き表示します。</string>
+    <string name="set_password_explanation_vault">パスワードの保護を設定してください。続行するには「次へ」ボタンをタップしてください。</string>
+    <string name="set_security_question_confirm_msg">このセキュリティ問題を設定してよろしいですか？質問に対する答えを忘れると、暗号化されたデータは失われます。</string>
+    <string name="set_your_password">パスワードを入力してください</string>
+    <string name="setting">設定</string>
+    <string name="share">シェア</string>
+    <string name="share_text_gp">私はLockedを使用しています、それはあなたの写真やビデオなどを隠すことができまして、とても素晴らしいです！あなたにお勧めします。URL：https://play.google.com/store/apps/details?id=com.hld.anzenbokusufake</string>
+    <string name="share_text_gp_fake2">私はLockedを使用しています、それはあなたの写真やビデオなどを隠すことができまして、とても素晴らしいです！あなたにお勧めします。URL：https://play.google.com/store/apps/details?id=com.itsnilith.locked</string>
+    <string name="share_text_gp_lite">私はLockedを使用しています、それはあなたの写真やビデオなどを隠すことができまして、とても素晴らしいです！あなたにお勧めします。URL：https://play.google.com/store/apps/details?id=com.hld.anzenbokusufakelite</string>
+    <string name="share_text_gp_vault">私はLockedを使用しています、それはあなたの写真やビデオなどを隠すことができまして、とても素晴らしいです！あなたにお勧めします。URL：https://play.google.com/store/apps/details?id=com.hld.anzenbokusucal</string>
+    <string name="share_tip_msg">ギャラリーやファイルブラウザから共有することで、写真、ビデオ、その他のファイルを選択してそれらをLockedに暗号化することができます。</string>
+    <string name="shift_out">移出</string>
+    <string name="shortcut_mark">ショートカット</string>
+    <string name="shortcut_mark_detail">ショートカットの右下隅にLockedマークを追加するかどうか</string>
+    <string name="size">文字サイズ</string>
+    <string name="skip_security_question_warning">パスワードを忘れた場合は、秘密の質問でパスワードを取得できます。</string>
+    <string name="slide">スライド</string>
+    <string name="slideshow_interval">スライドショー間隔</string>
+    <string name="slideshow_interval_value">%1$d秒</string>
+    <string name="slideshow_random_play">スライドショー ランダム プレイ</string>
+    <string name="slideshow_transition">スライドショートランジション</string>
+    <string name="slogan">Keep your secrets safe</string>
+    <string name="slogan_bold"><b>>Hide Photos &amp; Videos</b></string>
+    <string name="sort">ソート</string>
+    <string name="sort_by_character">アルファベット</string>
+    <string name="sort_by_create_time">作成時間</string>
+    <string name="sort_by_update_time">更新時間</string>
+    <string name="sort_mode">並び替え</string>
+    <string name="sort_mode_explanation">アプリの隠しインターフェイスアイコンのレイアウト</string>
+    <string name="spare_start_number">起動番号：*#*#1397#*#*</string>
+    <string name="staggered">スタッガード</string>
+    <string name="start_app">アプライ</string>
+    <string name="start_app_failed">アプリを起動できませんでした:%1$s</string>
+    <string name="start_backup">今すぐバックアップ</string>
+    <string name="start_backup_detail">バックアップファイルは、デバイスルートディレクトリのLocked/Backups/LockedBackup.dbに保存されます</string>
+    <string name="start_backup_msg">暗号化されたデータのサイズなどの要因により、処理時間はわずかに長くなる場合があります。今すぐバックアップしますか？</string>
+    <string name="start_download_picture">画像のダウンロードを開始…</string>
+    <string name="start_trial">試用を開始する</string>
+    <string name="start_way">起動モード</string>
+    <string name="start_way_of_browser">ブラウザで起動</string>
+    <string name="start_way_of_browser_explanation">"1）システムブラウザを起動します          
+2）アドレスバーに以下のアドレスを入力してください（長押しするとコピーできます）          
+）file:///sdcard/.locked_vault/locked_vault.html          
+3）「OPEN」ボタンをクリックしてください"</string>
+    <string name="start_way_of_browser_url">file:///sdcard/.locked_vault/locked_vault.html</string>
+    <string name="start_way_of_dial">ダイヤルパッドから起動する（Galaxyは無効です）</string>
+    <string name="start_way_of_dial_explanation">"1）ダイヤルパッドを開く          
+2）起動番号を入力してください          
+3）ダイヤルボタンを押す"</string>
+    <string name="start_way_of_manager_cloud">管理スペースのボタンで起動</string>
+    <string name="start_way_of_manager_cloud_explanation">"1）> システム設定を開く          
+2）> アプリケーション管理を探す          
+3）> Lockedを探す          
+4）> ストレージをクリック          
+5）> 「スペースの管理」ボタンをクリックしてください"</string>
+    <string name="status_bar_background_color">ステータスバーの背景色</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="stop_operate">操作を中止する</string>
+    <string name="storage_not_available_msg">デバイスストレージは利用できません。端末のストレージを確認して、もう一度Lockedを起動してください。</string>
+    <string name="storage_space">ストレージ</string>
+    <string name="success">成功</string>
+    <string name="suggestion_feedback">フィードバック</string>
+    <string name="support_three_devices">3つのデバイスの同時使用をサポート</string>
+    <string name="sure">はい</string>
+    <string name="sure_alter">修正を確認</string>
+    <string name="sure_cancel_decrypt_files">キャンセルしますか？</string>
+    <string name="sure_cancel_encrypt_files">キャンセルしますか？</string>
+    <string name="sure_cancel_export_files">キャンセルしますか？</string>
+    <string name="sure_cancel_restore_files">キャンセルしますか？</string>
+    <string name="sure_clear_up_selected_file_no_restore">ゴミ箱から削除すると、元に戻りません。空にしてもよろしいですか？</string>
+    <string name="sure_delete_selected_file">選択したファイルを削除してもよろしいですか？</string>
+    <string name="sure_delete_selected_file_no_restore">ゴミ箱から削除すると、元に戻りません。削除してもよろしいですか？</string>
+    <string name="sure_delete_selected_folder">このフォルダ内のすべてのファイルを削除してもよろしいですか？</string>
+    <string name="sure_delete_selected_one_file">選択したファイルを削除してもよろしいですか？</string>
+    <string name="sure_export_selected_file">選択したファイルをエクスポートしてもよろしいですか？</string>
+    <string name="sure_export_selected_folder">このフォルダ内のすべてのファイルをエクスポートしてもよろしいですか？</string>
+    <string name="sure_export_selected_one_file">選択したファイルをエクスポートしてもよろしいですか？</string>
+    <string name="sure_restore_selected_file">選択したファイルを復元してもよろしいですか？</string>
+    <string name="sure_restore_selected_folder">このフォルダ内のすべてのファイルを回復してもよろしいですか？</string>
+    <string name="sure_restore_selected_one_file">選択したファイルを復元してもよろしいですか？</string>
+    <string name="sure_second">OK(%1$d)</string>
+    <string name="system_app">システムアプリ</string>
+    <string name="tap">短押し</string>
+    <string name="tell_us_bad_places">このアプリに満足していないところを私たちに伝えるために少し時間がかかることができませんか？</string>
+    <string name="temp_file_delete_mechanism">一時ファイル削除時間</string>
+    <string name="temp_file_delete_mechanism_msg">あなたのプライバシーのために、アプリがロックされた後に復号化された一時ファイルは自動的に消去され、あなたはそれを変更することができます。</string>
+    <string name="thank_feedback">ご意見ありがとうございます。</string>
+    <string name="thanks_five_star">Google Playで5つ星の評価を与えることができるならば、我々はあなたに非常に感謝します！</string>
+    <string name="theme">テーマ</string>
+    <string name="theme_change">テーマ管理</string>
+    <string name="theme_change_explanation">カスタマイズし、あなたのニーズに合わせてアプリの外観を変更する</string>
+    <string name="theme_manager">テーマ管理(プレミアム)</string>
+    <string name="theme_manager_cal">テーマ管理</string>
+    <string name="three_minute">3分</string>
+    <string name="three_time">3回</string>
+    <string name="time_password">タイム PIN</string>
+    <string name="time_password_explanation">現在のシステム時刻はPINである。現在の時刻が12:34の場合、パスワードは1234である</string>
+    <string name="time_password_is">現在のタイムPINは%1$sです</string>
+    <string name="timer_pin_notice">タイムPINは24時間制です。たとえば、現在の時刻が午後1時30分の場合、ロック解除パスワードは1330です。</string>
+    <string name="tip">ヒント</string>
+    <string name="tip_me_how_open_msg">ボールトへの入り方をうまく見つけたようです。 プロンプトをオフにする必要がありますか？</string>
+    <string name="title">タイトル</string>
+    <string name="to_rate">評価する</string>
+    <string name="toolbar_dark_theme">メニューバー ダーク テーマ</string>
+    <string name="top">上</string>
+    <string name="translate_msg">アプリを異なる言語に翻訳していただきありがとうございます</string>
+    <string name="transport_list">転送リスト</string>
+    <string name="trash">ゴミ</string>
+    <string name="try_again">再試行</string>
+    <string name="try_it">試してみる</string>
+    <string name="turn_off">はい</string>
+    <string name="tutorial">チュートリアル</string>
+    <string name="tutorial_reminder">チュートリアルリマインダー</string>
+    <string name="unbind">バインド解除</string>
+    <string name="unbind_account_msg">バインドを解除すると、アカウントはログアウトします。バインドを解除してもよろしいですか？</string>
+    <string name="unbind_advanced_account_msg">バインドを解除すると、アカウントはログアウトし、すべてのプレミアム機能設定がリセットされます。バインドを解除しますか？</string>
+    <string name="unbind_explanation">同じアカウントは、同じデバイスに同時に登録することしかできません。他のデバイスをフラッシュまたはログインする前に、バインドを解除してください。</string>
+    <string name="unbind_explanation_plus">同じアカウントで同時に3つのデバイスへのログインをサポートできます。フラッシュする前にバインドを解除してください。</string>
+    <string name="unbind_simple">アンタイド</string>
+    <string name="unbind_success">バインド解除に成功しました。</string>
+    <string name="unfound_backup_file">バックアップファイルが見つかりません。</string>
+    <string name="unhide_all">すべて削除する</string>
+    <string name="unhide_all_msg">すべてのアプリを表示してリストから除外してもよろしいですか？</string>
+    <string name="unhide_app_failed">アプリの再表示に失敗しました。デバイス所有者モードを正常に設定したこと、またはデバイスがルートであることを確認し、承認するためにルート承認管理に進みます。</string>
+    <string name="unhide_apps_success">%1$d個のアプリが正常に表示され、リストから削除されました。</string>
+    <string name="unhide_first">再表示してください。</string>
+    <string name="unhiding">再表示中…</string>
+    <string name="unhiding_and_removing">隠しリストから削除しています…</string>
+    <string name="unhiding_and_starting">再表示中…</string>
+    <string name="uninstall_me">Lockedをアンインストール</string>
+    <string name="uninstall_me_msg">Lockedをアンインストールする前にすべてのアプリを再表示してください。</string>
+    <string name="uninstall_reinstall_retry">"
+このエラーが常に発生する場合は、アンインストールしてから再インストールして、もう一度やり直してください。"</string>
+    <string name="unknown_error">未知のエラー</string>
+    <string name="unlock_mode">ロックモード</string>
+    <string name="unlock_mode_gesture">パターン</string>
+    <string name="unlock_mode_number">PIN</string>
+    <string name="unlock_mode_setting">ロックモード設定</string>
+    <string name="unlock_mode_time">タイム PIN</string>
+    <string name="unlock_mode_time_premium">タイム PIN(プレミアム)</string>
+    <string name="unlock_wallpaper">ロック画面の壁紙</string>
+    <string name="unregister_email">無効なメールアドレスです。</string>
+    <string name="update">アップグレード</string>
+    <string name="update_account">アップグレード</string>
+    <string name="update_and_restore_account">アップグレード/購入を復元</string>
+    <string name="update_app">更新</string>
+    <string name="update_content">変更履歴：</string>
+    <string name="update_now">アップグレード</string>
+    <string name="update_to_advanced_account">プレミアムにアップグレード</string>
+    <string name="updating_account_info">アカウント情報を更新しています…</string>
+    <string name="upgrading_database">データベースをアップグレードしています…</string>
+    <string name="use_fingerprint_unlock">指紋を使ってロックを解除</string>
+    <string name="use_fingerprint_unlock_spp">指紋を使って%1$s\"のロックを解除</string>
+    <string name="user_agreement">サービス利用規約</string>
+    <string name="user_agreement_has_link"><u>サービス利用規約</u></string>
+    <string name="username_already_exist">ユーザー名は既に存在します。</string>
+    <string name="valid_period">有効期限：%1$s</string>
+    <string name="validate_by_security_question">パスワードの保護を確認する</string>
+    <string name="validate_by_security_question2">パスワードの保護を確認する。</string>
+    <string name="validate_security_question">パスワードの保護を確認する</string>
+    <string name="validating">検証中…</string>
+    <string name="verify_email">メールを確認</string>
+    <string name="verify_success">検証に成功しました</string>
+    <string name="verify_success_draw_pattern">検証に成功しました。このパターンを描画してください</string>
+    <string name="version_update">バージョン更新</string>
+    <string name="vibrate_feedback">バイブレーション フィードバック</string>
+    <string name="video">ビデオ</string>
+    <string name="video_play_method">ビデオ再生モード</string>
+    <string name="video_play_method_explanation">ビデオを開いて再生するには、アプリの内蔵ビデオプレーヤーを使用します</string>
+    <string name="view_app_version">アプリのバージョンを表示する</string>
+    <string name="view_detail">詳細を表示</string>
+    <string name="view_note">メモを見る</string>
+    <string name="view_now">今見る</string>
+    <string name="view_tutorial">チュートリアルを見る</string>
+    <string name="vip_function_explanation">広告なし、スーパー機能、より安全</string>
+    <string name="visit_site">サイトに訪れる</string>
+    <string name="volunteers">ボランティア</string>
+    <string name="wait_operation_complete">現在の操作が完了するのを待ってください。</string>
+    <string name="waring">警告</string>
+    <string name="warm_tip">ヒント</string>
+    <string name="warm_tips_msg">\"%1$s\"機能を安定して使用するには、デバイスのアプリケーション保護ホワイトリストに「Locked」を追加する必要があります。また、アプリをクリーンアップしないして、アプリの自動起動を許可します。</string>
+    <string name="watermark_label_prefix">AdMob -</string>
+    <string name="we_chat">WeChat</string>
+    <string name="welcome_aboard">ようこそ！</string>
+    <string name="welcome_to_privacysafe">Lockedへようこそ</string>
+    <string name="with">および</string>
+    <string name="word_count">カウント：%1$d</string>
+    <string name="yes">はい</string>
+    <string name="your_password_is">あなたのパスワードは%1$sです。</string>
+    <string name="your_password_will_be_send">"パスワードは次のメールアドレスに送信されます。
+
+%1$s"</string>
+    <string name="your_pattern">"あなたのパスワードは%1$s。
+
+ヒント：パターンポイントは%2$dから%3$dの間に配置されています。 
+以下の通り: 
+
+1      2      3 
+
+4      5      6 
+
+7      8      9"</string>
+    <string name="your_pattern2">"あなたのパスワードは%1$s。
+
+ヒント：パターンポイントは%2$dから%3$dの間に配置されています。 
+以下の通り: 
+
+0      1      2 
+
+3      4      5 
+
+6      7      8"</string>
+    <string name="your_timer_password">"あなたのパスワードは現在のシステム時刻です。
+ヒント：タイムPINは24時間制です。たとえば、現在の時刻が午後1時30分の場合、パスワードは1330です。"</string>
+    <string name="your_timer_password_reverse">"あなたのパスワードは現在のシステム時刻で、リバースパスワードです（現在の時刻が12:34の場合、パスワードは4321です）。
+ヒント：タイムPINは24時間制です。たとえば、現在の時刻が午後1時30分の場合、パスワードは1330です。"</string>
+    <string name="zoom">ズーム</string>
+</resources>

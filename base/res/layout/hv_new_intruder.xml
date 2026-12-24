@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/hv_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.cardview.widget.CardView android:layout_margin="5.0dip" style="@style/AppCardView">
+        <LinearLayout style="@style/hv_group">
+            <TextView android:text="@string/find_intruder" style="@style/hv_title_tv" />
+            <TextView android:id="@id/msg_tv" android:text="@string/find_intruder_msg" style="@style/hv_msg_tv" />
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:id="@id/view_now_tv" android:text="@string/view_now" android:layout_alignParentEnd="true" style="@style/hv_btn_tv" />
+                <TextView android:id="@id/not_now_tv" android:text="@string/not_now" android:layout_toStartOf="@id/view_now_tv" style="@style/hv_btn_tv" />
+            </RelativeLayout>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</LinearLayout>

@@ -1,0 +1,28 @@
+.class public final Lhl6;
+.super Ljava/lang/Object;
+.source "Proguard"
+
+# interfaces
+.implements Lay7;
+
+
+# direct methods
+.method public static Wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww(Lel6;)Ljava/util/List;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Lel6;->Wwwwwwwwwwwwwwwwwwwwwwwwwwwww()Ljava/util/List;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    invoke-static {p0}, Liy7;->Wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 6
+    .line 7
+    .line 8
+    return-object p0
+.end method

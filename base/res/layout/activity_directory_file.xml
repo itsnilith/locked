@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/root_layout"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/appbar_layout" />
+    <include layout="@layout/content_recycler_view" />
+    <com.google.android.material.button.MaterialButton android:id="@id/fab_btn" android:text="@string/move_to_vault" app:icon="@mipmap/ic_drawer_apk_lock" style="@style/common_button3" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

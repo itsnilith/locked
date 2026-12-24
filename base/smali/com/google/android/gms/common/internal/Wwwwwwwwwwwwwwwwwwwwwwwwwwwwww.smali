@@ -1,0 +1,24 @@
+.class public interface abstract Lcom/google/android/gms/common/internal/Wwwwwwwwwwwwwwwwwwwwwwwwwwwwww;
+.super Ljava/lang/Object;
+.source "Proguard"
+
+# interfaces
+.implements Landroid/os/IInterface;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/google/android/gms/common/internal/Wwwwwwwwwwwwwwwwwwwwwwwwwwwwww$Wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww;
+    }
+.end annotation
+
+
+# virtual methods
+.method public abstract Wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww()Landroid/accounts/Account;
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+.end method

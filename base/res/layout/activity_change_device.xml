@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:gravity="center_horizontal" android:orientation="vertical" style="@style/root_layout">
+    <include layout="@layout/appbar_layout" />
+    <ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="16sp" android:textColor="@color/primary_text" android:id="@id/change_device_msg_tv" android:paddingTop="22dp" android:paddingBottom="22dp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/change_device_msg" android:paddingStart="20dp" android:paddingEnd="20dp" android:lineSpacingExtra="5dp" android:background="@drawable/locked_surface_card" />
+            <com.google.android.material.button.MaterialButton android:layout_marginTop="30.0dip" android:text="@string/roger" style="@style/common_button2" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

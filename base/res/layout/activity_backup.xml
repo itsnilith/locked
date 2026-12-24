@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/root_layout"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/appbar_layout" />
+    <RelativeLayout android:id="@id/backup_group" style="@style/common_setting_rlyt">
+        <ImageView android:id="@id/backup_iv" style="@style/common_setting_extend_iv" />
+        <TextView android:text="@string/start_backup" style="@style/common_setting_title_tv" />
+        <TextView android:text="@string/start_backup_detail" android:layout_toStartOf="@id/backup_iv" style="@style/common_setting_detail_tv" />
+    </RelativeLayout>
+    <View style="@style/common_setting_divider" />
+    <RelativeLayout android:id="@id/restore_backup_group" style="@style/common_setting_rlyt">
+        <ImageView android:id="@id/restore_backup_iv" style="@style/common_setting_extend_iv" />
+        <TextView android:text="@string/restore_backup" style="@style/common_setting_title_tv" />
+        <TextView android:text="@string/restore_backup_detail" android:layout_toStartOf="@id/restore_backup_iv" style="@style/common_setting_detail_tv" />
+    </RelativeLayout>
+    <View style="@style/common_setting_divider" />
+</LinearLayout>

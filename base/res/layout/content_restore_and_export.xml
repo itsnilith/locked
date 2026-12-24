@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/file_restore_group" style="@style/common_setting_rlyt">
+        <ImageView style="@style/common_setting_extend_iv" />
+        <TextView android:text="@string/file_restore" style="@style/common_setting_single_title_tv" />
+    </RelativeLayout>
+    <View style="@style/common_setting_divider" />
+    <RelativeLayout android:id="@id/file_export_group" style="@style/common_setting_rlyt">
+        <ImageView style="@style/common_setting_extend_iv" />
+        <TextView android:text="@string/file_export" style="@style/common_setting_single_title_tv" />
+    </RelativeLayout>
+    <View style="@style/common_setting_divider" />
+</LinearLayout>

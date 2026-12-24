@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/hv_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.cardview.widget.CardView android:layout_margin="5.0dip" style="@style/AppCardView">
+        <LinearLayout style="@style/hv_group">
+            <TextView android:text="@string/colorful_theme" style="@style/hv_title_tv" />
+            <TextView android:id="@id/msg_tv" android:text="@string/color_theme_msg" style="@style/hv_msg_tv" />
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:id="@id/try_tv" android:text="@string/try_it" android:layout_alignParentEnd="true" style="@style/hv_btn_tv" />
+                <TextView android:id="@id/never_show_tv" android:text="@string/no_tip" android:layout_toStartOf="@id/try_tv" style="@style/hv_btn_tv" />
+            </RelativeLayout>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</LinearLayout>

@@ -1,0 +1,1413 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="Answer">Ответ</string>
+    <string name="Immediately">Мгновенный</string>
+    <string name="Information">Очень важно</string>
+    <string name="_0">0</string>
+    <string name="a_cancel">Отмена</string>
+    <string name="a_install">Установить</string>
+    <string name="a_new_user">Новый пользователь?</string>
+    <string name="a_no">Нет</string>
+    <string name="a_sure">ОК</string>
+    <string name="a_uninstall">Удалить</string>
+    <string name="a_yes">Да</string>
+    <string name="abc_action_bar_home_description">Перейти на главный экран</string>
+    <string name="abc_action_bar_up_description">Перейти вверх</string>
+    <string name="abc_action_menu_overflow_description">Ещё</string>
+    <string name="abc_action_mode_done">Готово</string>
+    <string name="abc_activity_chooser_view_see_all">Показать все</string>
+    <string name="abc_activitychooserview_choose_application">Выберите приложение</string>
+    <string name="abc_capital_off">ВЫКЛ</string>
+    <string name="abc_capital_on">ВКЛ</string>
+    <string name="abc_menu_alt_shortcut_label">Alt +</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl +</string>
+    <string name="abc_menu_delete_shortcut_label">Delete</string>
+    <string name="abc_menu_enter_shortcut_label">Ввод</string>
+    <string name="abc_menu_function_shortcut_label">Fn +</string>
+    <string name="abc_menu_meta_shortcut_label">Meta +</string>
+    <string name="abc_menu_shift_shortcut_label">Shift +</string>
+    <string name="abc_menu_space_shortcut_label">Пробел</string>
+    <string name="abc_menu_sym_shortcut_label">Sym +</string>
+    <string name="abc_prepend_shortcut_label">Меню +</string>
+    <string name="abc_search_hint">Введите запрос</string>
+    <string name="abc_searchview_description_clear">Удалить запрос</string>
+    <string name="abc_searchview_description_query">Поисковый запрос</string>
+    <string name="abc_searchview_description_search">Поиск</string>
+    <string name="abc_searchview_description_submit">Отправить запрос</string>
+    <string name="abc_searchview_description_voice">Голосовой поиск</string>
+    <string name="abc_shareactionprovider_share_with">Поделиться с помощью</string>
+    <string name="abc_shareactionprovider_share_with_application">Поделиться с помощью %s</string>
+    <string name="abc_toolbar_collapse_description">Свернуть</string>
+    <string name="about">О нас</string>
+    <string name="accent_color">Цвет акцента</string>
+    <string name="accent_color_explanation">Установите основной цвет вашей пользовательской темы</string>
+    <string name="accent_color_premium">Цвет акцента</string>
+    <string name="accessibility_abnormal">Доступность ненормальная</string>
+    <string name="accessibility_abnormal_msg">"Обнаружено, что переключатель специальных возможностей был случайно отключен, следующие функции могут работать некорректно: 
+
+
+ \"Блокировка приложения\" 、 \"Установка / удаление Defend\" 
+
+
+Включите переключатель специальных возможностей и добавьте LOCKED в белый список очистки экрана блокировки, не очищайте приложение и не разрешайте его автоматический запуск.
+
+※ Отключите переключатель настройки для соответствующей функции, эта подсказка больше не будет отображаться."</string>
+    <string name="accessibility_service_description">"
+        Пожалуйста, включите кнопку в правом верхнем углу. 
+
+После включения службы вы можете: 
+1.Использовать функцию «Блокировка приложения» в обычном режиме. 
+2.Наблюдайте поведение приложения установки / удаления злонамеренно. 
+3.Запуск LOCKED экрана \"Домой\" будет более стабильным. 
+Мы не используем это для сбора личной информации! 
+
+Для обеспечения стабильного использования добавьте LOCKED в белый список очистки экрана блокировки, не очищайте приложение и не разрешайте автоматический запуск.
+    "</string>
+    <string name="account_abnormal">Аккаунт неверный</string>
+    <string name="account_already_bind">Учетная запись была связана с другим устройством, сначала удалите привязку.</string>
+    <string name="account_email">Связанная электронная почта</string>
+    <string name="account_expenses_success">ваш аккаунт успешно пополнен.</string>
+    <string name="account_info">Информация об аккаунте</string>
+    <string name="account_invalid">Обнаружена аномальная активность аккаунта. Эта учетная запись была понижена до обычной учетной записи. Если вы с эти не согласны - пожалуйста, свяжитесь с нами!</string>
+    <string name="account_or_password_incorrect">Аккаунт или пароль неверны</string>
+    <string name="account_password">Пароль от аккаунта</string>
+    <string name="account_status">Статус аккаунта</string>
+    <string name="account_update_success">Вы успешно обновились до премиум-аккаунта.</string>
+    <string name="add_app">Добавить приложение</string>
+    <string name="add_bookmark">Добавить закладку</string>
+    <string name="add_files_by_share">Добавить файлы с помощью общего доступа</string>
+    <string name="add_files_by_share_msg">Файлы могут быть добавлены в LOCKED в пакетном режиме, путём нажатия \"Поделиться\" их в галерее или в файловом браузере.</string>
+    <string name="add_note">Новая заметка</string>
+    <string name="add_picture">Добавить изображения</string>
+    <string name="add_time">Время добавления：</string>
+    <string name="add_to_vault">Добавить</string>
+    <string name="added_a_bookmark">Закладка добавлена</string>
+    <string name="address_already_copied">URL был скопирован в буфер обмена.</string>
+    <string name="advanced_account">Премиум</string>
+    <string name="advanced_account_about_to_expired_msg">ваш премиальный период действителен в течение %1$d дней, пополнить сейчас?</string>
+    <string name="advanced_account_expired">Премиум истек</string>
+    <string name="advanced_account_expired_msg">Срок действия вашего премиум-аккаунта истек, перезаказать сейчас?</string>
+    <string name="advanced_account_function">Это Премиум-функция</string>
+    <string name="advanced_account_function_msg">Повысьте статус до Премиум-аккаунта, чтобы использовать эту и другие премиум-функции.</string>
+    <string name="advanced_setting">Расширенные</string>
+    <string name="advice">ОБРАТНАЯ СВЯЗЬ</string>
+    <string name="after_exit_app">После выхода</string>
+    <string name="after_lock">БЛОК. Разблокировка приложения недоступна. Пожалуйста, повторите попытку через %1$s минут.</string>
+    <string name="after_lock_one_minute">БЛОК. Разблокировка приложения недоступна. Пожалуйста, повторите попытку через 1 минуту.</string>
+    <string name="after_lock_one_second">БЛОК. Разблокировка приложения недоступна. Пожалуйста, повторите попытку через 1 секунду.</string>
+    <string name="after_lock_second">БЛОК. Разблокировка приложения недоступна. Повторите попытку через %1$s секунд.</string>
+    <string name="after_unlock_update_account">Поскольку заблокированный не был разблокирован, пожалуйста, разблокируйте, а затем обновите учетную запись.</string>
+    <string name="alipay">Alipay</string>
+    <string name="all_encrypted_files_export">Все зашифрованные файлы (кроме файлов в корзине) будут дешифрованы и экспортированы по пути Locked/Export в корневой каталог устройства. Вы уверены, что хотите экспортировать?</string>
+    <string name="all_encrypted_files_restore">Все зашифрованные файлы (кроме файлов в корзине) будут дешифрованы и восстановлены по первоначальному пути. Вы уверены, что хотите восстановить?</string>
+    <string name="allow_fingerprint_unlock_fake">Разрешить вход по отпечатку пальца (Премиум)</string>
+    <string name="allow_fingerprint_unlock_fake_explanation">Отпечаток пальца разрешен для входа в LOCKED через Калькулятор</string>
+    <string name="already_copy_result">Копировать результаты операции</string>
+    <string name="already_expired">Истекло</string>
+    <string name="already_lifelong_account">Вы уже обладаете аккаунтом \"Навсегда\"!</string>
+    <string name="already_new_version">Проверка, пожалуйста, подождите …</string>
+    <string name="already_open">ВКЛ</string>
+    <string name="already_pay"><u>Уже куплено?</u></string>
+    <string name="already_pay_this_produce">Вы уже купили это. Нет необходимости покупать снова.</string>
+    <string name="already_register">Уже есть аккаунт?</string>
+    <string name="already_verify">проверенный</string>
+    <string name="alter_gesture_password">Изменить узор разблокировки</string>
+    <string name="alter_login_password">Изменить пароль для входа</string>
+    <string name="alter_mock_space_number_password">Изменить поддельный PIN-код</string>
+    <string name="alter_mock_space_pattern_password">Изменить поддельный узор</string>
+    <string name="alter_note">Редактировать заметку</string>
+    <string name="alter_number_password">Изменить PIN-код разблокировки</string>
+    <string name="alter_open_number">Изменить номер запуска</string>
+    <string name="alter_success">Настройки успешно обновлены</string>
+    <string name="always_use_first">Всегда используйте первый</string>
+    <string name="answer">Ответ   </string>
+    <string name="answer_error">Неправильный ответ.</string>
+    <string name="anti_lost_notes_msg">Чтобы убедиться, что ваши файлы никогда не будут потеряны, пожалуйста, прочитайте «Важная информация».</string>
+    <string name="app_already_stop">К сожалению, \" %1$s \" остановлен.</string>
+    <string name="app_already_stop_mock">К сожалению, «ххх» остановился.</string>
+    <string name="app_hide">Скрыть приложения</string>
+    <string name="app_hide_setting">Скрыть приложения</string>
+    <string name="app_intro_done_button">Готово</string>
+    <string name="app_intro_skip_button">Пропустить</string>
+    <string name="app_list">Список приложений</string>
+    <string name="app_lock">Блокировка приложения</string>
+    <string name="app_lock_fake">Маскировка блокировки</string>
+    <string name="app_lock_fake_explanation">Показать Подменное диалоговое окно, чтобы другие не пытались прорваться</string>
+    <string name="app_lock_fake_introduce">Длительно зажмите кнопку «ОК».</string>
+    <string name="app_lock_fake_premium">Маскировка блокировки (Премиум)</string>
+    <string name="app_lock_help_part1">«Блокировка приложений» - это доступность для блокировки приложений, нужно убедиться, что переключатель доступности включен и фоновый режим работает.</string>
+    <string name="app_lock_help_part2">"Переключатель специальных возможностей может быть неожиданно выключен, пожалуйста, включите переключатель специальных возможностей. 
+
+Если вы снова откроете переключатель доступности, и он все равно не будет работать, попробуйте выйти из приложения и перезапустить его. Если вы попробуете описанный выше способ, но проблема все равно не решена, необходимо перезагрузить устройство. 
+
+
+Чтобы функция «Блокировка приложения» была стабильной, рекомендуется сделать следующее:"</string>
+    <string name="app_lock_help_part3">EMUI:</string>
+    <string name="app_lock_help_part4">"
+ 『Защищенные приложения』 
+
+1. Открыть настройки 
+
+2. Выбрать настройки батареи 
+
+3. Нажать Очистка экрана блокировки 
+
+4. Найти LOCKED, установить не закрывать"</string>
+    <string name="app_lock_help_part5">"
+ 『Автоматический запуск приложения 』
+
+1.Открыть настройки 
+
+2. Выбрать Приложения 
+
+3. Найти LOCKED
+
+4. Выбрать Разрешения 
+
+5. Выбрать Установить индивидуальные разрешения 
+
+6. Открыть автоматический запуск приложения"</string>
+    <string name="app_lock_mechanism">Опция блокировки</string>
+    <string name="app_lock_mechanism_10seconds">Блокировка через 10 секунд</string>
+    <string name="app_lock_mechanism_1minute">Блокировка через 1 минуту</string>
+    <string name="app_lock_mechanism_30seconds">Блокировка через 30 секунд</string>
+    <string name="app_lock_mechanism_always">Блокировка каждый раз, когда вы запускаете приложение</string>
+    <string name="app_lock_mechanism_explanation">После того, как экран заблокирован</string>
+    <string name="app_lock_mechanism_screen_off">После того, как экран заблокирован</string>
+    <string name="app_lock_open_success">Маскировка включена.</string>
+    <string name="app_lock_setting">Блокировка приложений</string>
+    <string name="app_package_name">Название пакета приложения</string>
+    <string name="app_privacy_policy"><b>Политика конфиденциальности</b></string>
+    <string name="app_restore_path">Корневой каталог вашего устройства/Locked/Restore</string>
+    <string name="app_user_agreement"><b>Условия предоставления услуг</b></string>
+    <string name="app_version">v%1$s</string>
+    <string name="asc">Возрастание</string>
+    <string name="audio">Аудио</string>
+    <string name="authenticate_fingerprinter_abnormal">Распознавание отпечатков пальцев ненормально!</string>
+    <string name="authenticate_fingerprinter_disabled">Отпечаток пальца приостановлен. Попробуйте позже.</string>
+    <string name="auto">Авто</string>
+    <string name="auto_hide_condition">Авто-сокрытие</string>
+    <string name="auto_hide_condition_extension">После показа автоматически скрывается</string>
+    <string name="auto_unbind_msg">Учитывая, что забыли отвязать устройство до перепрошивки или телефон был поврежден, утерян и т.д., каждая учетная запись может быть отвязана 3 раза безоговорочно. По превышению этого количества услуги по отвязки осуществляться не будут. Количество оставшихся отвязок: %1$d</string>
+    <string name="auto_unbind_msg_downgrade">Количество отвязок (3 раза) было израсходовано. Пожалуйста, сначала отвяжите старое устройство. Если вы продолжите отменять привязку, ваша учетная запись будет понижена до обычной учетной записи. Вы уверены, что хотите отвязать?</string>
+    <string name="back">Назад</string>
+    <string name="back_directory">Родительская папка</string>
+    <string name="back_directory_c">..</string>
+    <string name="backup">Резервное копирование</string>
+    <string name="backup_files_regular">• Regularly Пожалуйста, регулярно создавайте резервные копии зашифрованных данных, чтобы избежать потери данных, вызванной потерей смартфона или удалением зашифрованных файлов с помощью приложения для очистки.</string>
+    <string name="backup_more_than_2gb">Автоматическое резервное копирование поддерживает только зашифрованные файлы размером менее 2 ГБ. Когда размер превышает 2 ГБ, пожалуйста, сделайте резервную копию вручную. Для метода резервного копирования, пожалуйста, обратитесь к разделу Миграция устройства.</string>
+    <string name="backup_success">Резервное копирование прошло успешно, рекомендуется загрузить файл резервной копии на сетевой диск для синхронизации.</string>
+    <string name="backuping">"Обработка … 
+
+Это может занять несколько минут. Пожалуйста, НЕ ВЫКЛЮЧАЙТЕ телефон и не используйте другие приложения."</string>
+    <string name="bargain_sale_content_text">Перейти на премиум-аккаунт. Распродажа …</string>
+    <string name="bargain_sale_msg">Планы \"Навсегда\" уже в продаже, мероприятие скоро закончится!</string>
+    <string name="bargain_sale_title">Скидка</string>
+    <string name="before_day">"%d  дней назад"</string>
+    <string name="before_half_hour">полчаса назад</string>
+    <string name="before_hour">"%d  час. назад"</string>
+    <string name="before_month">"%d  мес. назад"</string>
+    <string name="before_year">"%d  год (лет) назад"</string>
+    <string name="binary_system">Двоичный</string>
+    <string name="black_hole_intruduce">BlackHole может заморозить приложения, которые вы редко использовали, и скрыть приложения, которые вы не хотите, чтобы другие видели.</string>
+    <string name="bottom">Вниз</string>
+    <string name="brightness_down">Brightness Down</string>
+    <string name="brightness_up">Brightness Up</string>
+    <string name="browser">Браузер</string>
+    <string name="busy_retry_later">Попробуйте снова.</string>
+    <string name="calculator_mode">Режим Калькулятора</string>
+    <string name="calculator_mode_explanation">Замаскируйте LOCKED под обыкновенный Калькулятор. Интерфейс Калькулятора будет использоваться для входа в хранилище. Иконка и название приложения будут идентичны стандартному Калькулятору. Никто не догадается, что вы используете секретный сейф. Предпочтительный режим работы для большинства пользователей</string>
+    <string name="camera">Камера</string>
+    <string name="can_not_find_file_path">Невозможно получить путь к файлу.</string>
+    <string name="can_not_open">Ошибка, не могу открыть настройки.</string>
+    <string name="can_not_open_need_manually">Не удается открыть настройки, пожалуйста, откройте его вручную.</string>
+    <string name="can_not_reset_password_in_future">Вы не можете сбросить пароль, если пропустите этот шаг. Вы уверены, что хотите пропустить?</string>
+    <string name="can_not_reset_security_question">Вы не можете сбросить пароль, потому что секретный вопрос не задан.</string>
+    <string name="can_not_use_function_msg">Извините, эта функция не поддерживает систему устройства старше 6.0 версии</string>
+    <string name="can_success">Отмена успешна.</string>
+    <string name="cancel">ОТМЕНИТЬ</string>
+    <string name="cancel_device_admin">Отмена администратора устройства</string>
+    <string name="cancel_device_admin_msg">После нажатия «ОК» администратор устройства будет автоматически освобожден. Пожалуйста, убедитесь, что все приложения скрыты перед отменой.</string>
+    <string name="cancel_grant_request_sd_msg">Отмена предоставления доступа LOCKED для работы файлы на SD-карте, когда файлы зашифрованы, приведет к тому, что исходный файл не будет автоматически удален. Необходимо вручную удалить исходные файлы.</string>
+    <string name="capture">Снять фото</string>
+    <string name="capture_encrypt_to_vault_success">Изображение было успешно зашифрована в хранилище.</string>
+    <string name="change_application_icon">Изменить иконку Калькулятора</string>
+    <string name="change_application_icon_explanation">Выбрать иконку Калькулятора</string>
+    <string name="change_data_completed_msg">Миграция зашифрованных данных завершена. Если данные не отображаются, пожалуйста, выйдите из системы и войдите снова.</string>
+    <string name="change_device">Миграция устройства</string>
+    <string name="change_device_msg">"Перенос файлов со старого устройства на новое. 
+
+
+Опция 1 (рекомендуется): 
+
+Резервная копия: 
+
+Скопируйте папку .locked_vault в корневом каталоге устройства (это скрытая папка, необходимо включить отображение скрытых файлов) на свой компьютер или другие носители. 
+
+Восстановление: 
+
+1.Если на ваше новое устройство установлено LOCKED, восстановите или экспортируйте все файлы, чтобы не потерять их.
+
+2.Скопируйте папку .locked_vault в корневой каталог нового устройства. 
+
+3.Перезапустите LOCKED.
+
+Приведенный выше метод также применим для резервного копирования и восстановления того же устройства. 
+
+
+Опция 2 (поддерживает только зашифрованные файлы размером менее 2 ГБ): 
+
+Резервная копия: 
+
+Используйте функцию «Резервное копирование» в настройках приложения для резервного копирования и копирования файла резервной копии на компьютер или другой носитель. 
+
+Восстановление:
+
+1.Если на ваше новое устройство установлено LOCKED, восстановите или экспортируйте все файлы, чтобы не потерять их.
+
+2.Скопируйте файл резервной копии в соответствующий каталог нового устройства. 
+
+3.Используйте функцию «Восстановить резервную копию» в настройках приложения для восстановления.
+    "</string>
+    <string name="change_encrypted_files_info_msg">"Все ваши зашифрованные данные будут зашифрованы в этой учетной записи. 
+
+
+Это может занять несколько минут, особенно если в телефоне много личных файлов."</string>
+    <string name="change_icon_success">Иконка изменена успешно</string>
+    <string name="change_icon_success_msg">Замена иконки приложения может занять несколько минут в зависимости от ланчера телефона. Если новая иконка не появляется, пожалуйста, перезагрузите телефон.</string>
+    <string name="change_language">Изменить язык</string>
+    <string name="change_language_contact_us">Изменить язык</string>
+    <string name="change_name">Изменение имени пользователя</string>
+    <string name="change_password_encrypted_files_info_msg">"Хотите изменить пароль и повторно зашифровать все свои данные? 
+
+
+Это может занять несколько минут, особенно если в телефоне много личных файлов."</string>
+    <string name="change_restart_apply">Изменения вступят в силу после перезапуска приложения.</string>
+    <string name="changing_password_encrypted_files_info_msg">"Повторное шифрование всех данных. 
+
+
+Это может занять несколько минут. Пожалуйста, НЕ выключайте телефон и не используйте другие приложения."</string>
+    <string name="cheap_percent_20">Сэкономьте 20%!</string>
+    <string name="cheap_percent_40">Сэкономьте 40%!</string>
+    <string name="cheap_percent_99">Сэкономьте 99%!</string>
+    <string name="check_again">Проверить еще раз</string>
+    <string name="check_google_store_is_open">Пожалуйста, проверьте подключение к сети, чтобы убедиться, что Google Play Store установлен и открыт.</string>
+    <string name="checked_unhandled_order">Обнаружив, что ваш заказ не обработан, перейдите в интерфейс оплаты, нажмите «Уже куплено?».</string>
+    <string name="checking">Проверка, пожалуйста, подождите …</string>
+    <string name="choose_an_icon">Выберите иконку</string>
+    <string name="choose_an_icon_msg">Пожалуйста, выберите иконку для хранилища, чтобы замаскировать его под Калькулятор</string>
+    <string name="choose_mode">Режим работы</string>
+    <string name="chosen_mode_notice_msg">Обратите внимание, что название приложения LOCKED будет изменено на Калькулятор. Иконка приложения будет изменен через несколько секунд. Если значок не меняется, может потребоваться перезагрузка устройства</string>
+    <string name="chosen_mode_title">Вы выбрали режим работы. Позже возможно его изменить через меню настроек</string>
+    <string name="clear_cache">Очистить кэш</string>
+    <string name="clear_cache_msg">Вы уверены, что хотите очистить кэш браузера?</string>
+    <string name="clear_cash">Очистить кэш</string>
+    <string name="clear_memory">Очистка памяти</string>
+    <string name="clear_up">Опустошить</string>
+    <string name="clear_up_intruder">Пусто</string>
+    <string name="clear_up_intruder_msg">Вы уверены, что очистить все фото взломщиков?</string>
+    <string name="click_header_login">Нажмите Аватар для входа</string>
+    <string name="click_home">Нажмите кнопку ДОМОЙ</string>
+    <string name="click_represent_agree">Нажав кнопку «СОЗДАТЬ ХРАНИЛИЩЕ», вы соглашаетесь с</string>
+    <string name="close">Закрыть</string>
+    <string name="close_fake_icon">Отключить маскировку иконки</string>
+    <string name="close_fake_icon_msg">Маскировка иконки успешно отключена. Значок приложения LOCKED будет изменен через несколько секунд. Если значок не меняется, может потребоваться перезагрузка устройство.</string>
+    <string name="close_hide_app_icon">Показать значок приложения</string>
+    <string name="close_hide_app_icon_explanation">Значок приложения восстановлен успешно. Иконка LOCKED появится на главном экране через несколько секунд. Если значок не появляется, может потребоваться перезагрузить устройство.</string>
+    <string name="close_mock_space_gesture_password">Отключить поддельный узор</string>
+    <string name="close_mock_space_number_password">Отключить поддельный PIN</string>
+    <string name="cold">Охлаждение</string>
+    <string name="color_theme_msg">Выберите новую тему, наслаждайтесь совершенно новым опытом.</string>
+    <string name="colored_navigation_bar">Цветная панель навигации</string>
+    <string name="colored_navigation_bar_explanation">Независимо от того, окрашена ли панель навигации системы темой</string>
+    <string name="colorful_theme">Красочная тема</string>
+    <string name="colors">Цвет</string>
+    <string name="common_google_play_services_enable_button">Включить</string>
+    <string name="common_google_play_services_enable_text">Для работы приложения \"%1$s\" требуется включить сервисы Google Play.</string>
+    <string name="common_google_play_services_enable_title">Включите сервисы Google Play</string>
+    <string name="common_google_play_services_install_button">Установить</string>
+    <string name="common_google_play_services_install_text">Для работы приложения \"%1$s\" требуется установить сервисы Google Play.</string>
+    <string name="common_google_play_services_install_title">Установите сервисы Google Play</string>
+    <string name="common_google_play_services_notification_channel_name">Доступность сервисов Google Play</string>
+    <string name="common_google_play_services_notification_ticker">Ошибка сервисов Google Play</string>
+    <string name="common_google_play_services_unknown_issue">Приложению \"%1$s\" не удается подключиться к сервисам Google Play. Повторите попытку.</string>
+    <string name="common_google_play_services_unsupported_text">Для работы с приложением \"%1$s\" требуются сервисы Google Play. Они не поддерживаются на вашем устройстве.</string>
+    <string name="common_google_play_services_update_button">Обновить</string>
+    <string name="common_google_play_services_update_text">Чтобы запустить приложение \"%1$s\", обновите сервисы Google Play.</string>
+    <string name="common_google_play_services_update_title">Обновите сервисы Google Play</string>
+    <string name="common_google_play_services_updating_text">Сервисы Google Play, необходимые для работы приложения \"%1$s\", в настоящий момент обновляются.</string>
+    <string name="common_google_play_services_wear_update_text">Версия сервисов Google Play устарела. Они автоматически обновятся в ближайшее время.</string>
+    <string name="common_open_on_phone">Открыть на телефоне</string>
+    <string name="common_setting">Основные</string>
+    <string name="common_signin_button_text">Войти</string>
+    <string name="common_signin_button_text_long">Войти через аккаунт Google</string>
+    <string name="confirm_admin_administrator">Пожалуйста, подтвердите, если администратор устройства установлен</string>
+    <string name="confirm_new_password">Подтвердите новый пароль</string>
+    <string name="confirm_new_password_differ">Подтверждение пароля не совпадает</string>
+    <string name="confirm_old_pattern">Подтвердите сохраненный узор</string>
+    <string name="confirm_password">Подтвердите Пароль</string>
+    <string name="confirm_password_msg">Введите пароль еще раз и нажмите кнопку «=» для подтверждения войти в LOCKED.</string>
+    <string name="confirm_your_password">Подтвердите свой пароль</string>
+    <string name="confirm_your_pattern">Нарисуйте узор еще раз, чтобы подтвердить</string>
+    <string name="confirming_root">ROOT авторизация подтверждается …</string>
+    <string name="connect_at_least_4_points">Подключите как минимум 4 точки</string>
+    <string name="constant">КОНСТАНТЫ</string>
+    <string name="contact_us">Связаться с нами</string>
+    <string name="continue_to">Продолжить</string>
+    <string name="continue_to_pay">Перезаказ</string>
+    <string name="copy_adb_cmd">Копировать команду ADB</string>
+    <string name="copy_success">Скопировано успешно.</string>
+    <string name="copy_toast_msg">Ссылка скопирована в буфер обмена.</string>
+    <string name="create">СОЗДАТЬ</string>
+    <string name="create_folder_limit">Неограниченное количество зашифрованных файлов</string>
+    <string name="create_folder_limit_explanation">Количество одновременно шифруемых файлов не ограничено</string>
+    <string name="create_new_folder">Новая папка</string>
+    <string name="create_time">Время создания：</string>
+    <string name="create_time2">Создано: %1$s</string>
+    <string name="create_update_time">"Последнее обновление: %1$s
+Создано: %2$s"</string>
+    <string name="create_vault">СОЗДАТЬ ХРАНИЛИЩЕ</string>
+    <string name="credit">Credit</string>
+    <string name="current_encrypt_mode_explanation">Полный: шифрует все биты файла. Подходит для небольших файлов для высокого уровня безопасности. Упрощенный: обрабатывает только имена файлов. Подходит для больших файлов с невысоким уровнем необходимой безопасности.</string>
+    <string name="current_open_number">Текущий номер ланчера %1$s , нажмите здесь, чтобы изменить.</string>
+    <string name="custom_app_hide_wallpaper">Пользовательские обои (Премиум)</string>
+    <string name="custom_color">Пользовательский цвет</string>
+    <string name="custom_define">Пользовательский</string>
+    <string name="custom_picture">Пользовательское изображение (Премиум)</string>
+    <string name="custom_picture_out_of_memory">В зависимости от размера изображения, переполнение памяти может легко произойти на младших моделях или когда на устройстве недостаточно памяти, что приведет к сбою в работе приложения.</string>
+    <string name="custom_question">Пользовательский вопрос</string>
+    <string name="custom_wallpaper">Пользовательские обои</string>
+    <string name="custom_wallpaper_explanation">Установить любую картинку в качестве обоев экрана блокировки или фонового рисунка «Скрыть приложение»</string>
+    <string name="custom_wallpaper_explanation2">Установить любую картинку в качестве обоев экрана блокировки</string>
+    <string name="dark_color">Темный цвет</string>
+    <string name="dark_theme">Темная тема</string>
+    <string name="day">дней</string>
+    <string name="day_hour">%1$d дней %2$d часов</string>
+    <string name="days_180">180 дней</string>
+    <string name="days_30">30 дней</string>
+    <string name="days_360">Один год</string>
+    <string name="days_90">90 дней</string>
+    <string name="days_lifelong">Навсегда</string>
+    <string name="days_lifelong_plus">Навсегда PLUS</string>
+    <string name="days_lifelong_update_plus">Апргрейд до Навсегда PLUS</string>
+    <string name="decimal_system">Десятичный</string>
+    <string name="decrypt_file">Дешифровать файл</string>
+    <string name="decrypt_file_success">Файлы %1$d были успешно восстановлены.</string>
+    <string name="decrypt_one_file_success">Один файл был успешно восстановлен.</string>
+    <string name="decrypt_restore">Отобразить</string>
+    <string name="decrypt_restore_file_failed">Не удалось восстановить файл! Каталог, в котором находится исходный файл, может быть доступен только для чтения.</string>
+    <string name="decrypting">Дешифровка …</string>
+    <string name="default_fragment">Фрагмент по умолчанию</string>
+    <string name="default_fragment_explanation">Фрагмент отображения по умолчанию после запуска приложения</string>
+    <string name="default_wallpaper">Обои по умолчанию</string>
+    <string name="degrade_to_free_account">Даунгрейд</string>
+    <string name="degrade_to_free_account_success">Ваш акаунт был понижен до бесплатной учетной записи, все премиум-функции аннулированы!</string>
+    <string name="delete">Удалить</string>
+    <string name="delete_bookmark">Удалить закладку</string>
+    <string name="delete_bookmark_msg">Вы уверены, что хотите удалить эту закладку?</string>
+    <string name="delete_file">Удалить файл</string>
+    <string name="delete_file_time_day">%1$d дней</string>
+    <string name="delete_file_time_hour">%1$d часов</string>
+    <string name="delete_file_time_minute">%1$d минут</string>
+    <string name="delete_file_time_one_day">1 день</string>
+    <string name="delete_file_time_one_hour">1 час</string>
+    <string name="delete_file_time_one_minute">1 минута</string>
+    <string name="delete_intruder">Удалить злоумышленника</string>
+    <string name="delete_intruder_msg">Вы уверены, что хотите удалить фото взломщика?</string>
+    <string name="delete_multi_file_success">%1$d файлы были успешно удалены.</string>
+    <string name="delete_note">Удалить заметку</string>
+    <string name="delete_note_msg">Вы уверены, что хотите удалить выбранные заметки?</string>
+    <string name="delete_one_file_success">Один файл был успешно удален.</string>
+    <string name="delete_origin_file_failed">Не удалось удалить исходный файл \"%1$s\", файл может быть доступен только для чтения.</string>
+    <string name="desc">Убывание</string>
+    <string name="detail">Подробности</string>
+    <string name="detection_untreated_order">Если ваш заказ не обработан, нажмите \"Уже куплено?\"</string>
+    <string name="device_available_storage_not_enough">Недостаточно места для хранения!</string>
+    <string name="device_no_crop_picture">Ваше устройство не обеспечивает обрезку.</string>
+    <string name="dial_need_unlock">Нужно разблокировать после набора</string>
+    <string name="dial_need_unlock_explanation">Нужно снова разблокировать после запуска LOCKED из набора номера</string>
+    <string name="dial_open_request_usage_access_detail">Чтобы обеспечить более стабильный запуск LOCKED из домашнего экрана требуется доступ к настройкам «Доступность». Пожалуйста, нажмите «OK» для установки.</string>
+    <string name="disable_intruder_shoot">Отключить Селфи взломщика</string>
+    <string name="divide_by_0">На 0 делить нельзя</string>
+    <string name="do_not_clear_file_use_clear_app">• Не очищайте файлы в LOCKED при использовании специальных инструментов.</string>
+    <string name="do_not_delete_warning">_Файлы в этом каталоге очень важные. Пожалуйста, не удаляйте!</string>
+    <string name="do_you_like_this_app">Вам нравится это приложение?</string>
+    <string name="document">Документ</string>
+    <string name="donate">Пожертвовать</string>
+    <string name="donate_detail">Если хотите, вы можете купить чашечку кофе разработчикам~</string>
+    <string name="done">Готово</string>
+    <string name="double_click_home">Дважды нажмите ДОМОЙ</string>
+    <string name="double_click_open_app">Нажмите и удерживайте заголовок, чтобы открыть LOCKED.</string>
+    <string name="download">Скачать</string>
+    <string name="download_now">Скачать</string>
+    <string name="download_to_phone">Загрузить на устройство</string>
+    <string name="draggable">Тянуть</string>
+    <string name="draw_mock_space_pattern">Нарисовать поддельный узор</string>
+    <string name="draw_pattern">Нарисуйте узор</string>
+    <string name="draw_pattern_unlock_app">Нарисуйте узор, чтобы разблокировать \" %1$s \"</string>
+    <string name="draw_your_pattern">Нарисуй узор, чтобы разблокировать</string>
+    <string name="edit">Редактировать</string>
+    <string name="email">Почта</string>
+    <string name="email_already_exist">Электронная почта была зарегистрирована</string>
+    <string name="email_illegal">Неверный адрес электронной почты</string>
+    <string name="email_retrieve">По электронной почте</string>
+    <string name="email_use">Электронная почта используется для сброса пароля.</string>
+    <string name="empty_bin">Пусто</string>
+    <string name="enable_now">Включить сейчас</string>
+    <string name="encrpt_files_prompt">Нажмите кнопку, чтобы зашифровать фотографии, видео и файлы</string>
+    <string name="encrypt">Полный</string>
+    <string name="encrypt_file">Зашифровать файл</string>
+    <string name="encrypt_file_failed">Зашифрованный файл отсутствует.</string>
+    <string name="encrypt_file_no_exist">Зашифрованные файлы не найдены.</string>
+    <string name="encrypt_file_storage_path_explanation">Хранилище зашифрованного файла находится в папке по адресу .locked_vault корневого каталога устройства (это скрытая папка, необходимо включить опцию отображения скрытых файлов), не удаляйте файлы в этой папке.</string>
+    <string name="encrypt_file_success">Файлы %1$d были успешно зашифрованы.</string>
+    <string name="encrypt_folder">Зашифровать папку</string>
+    <string name="encrypt_folder_explanation">Папка может быть зашифрована напрямую</string>
+    <string name="encrypt_mode">Выберите метод шифрования</string>
+    <string name="encrypt_mode_detail">Метод шифрования:</string>
+    <string name="encrypt_one_file_success">Один файл был успешно зашифрован.</string>
+    <string name="encrypt_picture_folder">Зашифровать папку</string>
+    <string name="encrypt_picture_folder_msg">Изображения в этой папке будут зашифрованы. Вы уверены, что хотите их зашифровать?</string>
+    <string name="encrypt_sd_files">Зашифруйте файлы на SD-карте</string>
+    <string name="encrypt_sd_files_msg">Пожалуйста, выберите корневой каталог SD-карты для предоставления заблокированных файлов и операций с ними</string>
+    <string name="encrypt_to_vault">Зашифровать в хранилище</string>
+    <string name="encrypting">Шифрование …</string>
+    <string name="encryption_method">Метод шифрования</string>
+    <string name="enquiry_every_time">Всегда спрашивать</string>
+    <string name="enter_4digit_password">Пожалуйста, введите 4–8-значный пароль.</string>
+    <string name="enter_edit_mode_prompt">Длительное нажатие для входа в режим редактирования</string>
+    <string name="enter_introduce_info">"Для входа в хранилище 
+
+нажмите и удерживайте 
+
+кнопку МЕНЮ"</string>
+    <string name="enter_introduce_info_key">НАЖАТЬ | УДЕРЖИВАТЬ</string>
+    <string name="enter_question">Пожалуйста, введите свой вопрос</string>
+    <string name="enter_select_file_mode_prompt">Длительно нажмите или коснитесь значка, чтобы выбрать файл</string>
+    <string name="error">Ошибка!</string>
+    <string name="error_click_already_pay">Ошибка, пожалуйста, нажмите \"Уже куплено?\" потом.</string>
+    <string name="error_msg">Ошибка: %1$s</string>
+    <string name="error_password">PIN-код: %1$s</string>
+    <string name="error_password_input_time">Неверные записи пароля</string>
+    <string name="error_pattern">Неправильный узор</string>
+    <string name="error_retry_later">Ошибка, повторите попытку позже.</string>
+    <string name="error_title">Ошибка</string>
+    <string name="exit">Выход</string>
+    <string name="exit_app">Вы уверены, что выйти из приложения?</string>
+    <string name="exit_app_delete">Удалить дешифрованные временные файлы после выхода из приложения</string>
+    <string name="exit_ask">Подтвердить выход из приложения</string>
+    <string name="exit_ask_explanation">Подтвердите, нажав кнопку «Назад», выход из приложения.</string>
+    <string name="exit_browser_msg">Вы уверены, что хотите выйти из браузера?</string>
+    <string name="exiting">Выход …</string>
+    <string name="export">Экспорт</string>
+    <string name="export_file">Экспорт файла</string>
+    <string name="export_file_before_change_mobile">• Не забудьте сделать резервную копию ваших файлов до восстановления заводских настроек или перехода на новое устройство.</string>
+    <string name="export_file_failed">Не удалось экспортировать.</string>
+    <string name="export_file_success">Файлы %1$d были дешифрованы и экспортированы по пути Locked/Export в корневом каталоге устройства.</string>
+    <string name="export_one_file_success">Один файл был расшифрован и экспортирован по пути Locked/Export в корневой каталог устройства.</string>
+    <string name="fade">Затухание</string>
+    <string name="fake_calculator">Калькулятор</string>
+    <string name="fake_calculator_icon_explanation">Замаскируйте LOCKED под калькулятор.</string>
+    <string name="fake_icon">Маскировка иконки</string>
+    <string name="fake_icon_explanation">Замаскируйте LOCKED под конвертер.</string>
+    <string name="fake_icon_premium">Маскировка иконки (Премиум)</string>
+    <string name="fake_icon_premium_explanation">Замаскируйте LOCKED под \"BlackHole\"</string>
+    <string name="fake_icon_setting">Маскировка иконки</string>
+    <string name="fake_lock_unlock">Блокировка Маскировки</string>
+    <string name="fake_lock_unlock_explanation">Необходимо разблокировать снова</string>
+    <string name="fake_vault">Подменное хранилище</string>
+    <string name="fallback_menu_item_copy_link">Копировать ссылку</string>
+    <string name="fallback_menu_item_open_in_browser">Открыть в браузере</string>
+    <string name="fallback_menu_item_share_link">Отправить ссылку</string>
+    <string name="faq">Часто задаваемые вопросы</string>
+    <string name="fast_backward">Fast Backward</string>
+    <string name="fast_forward">Fast Forward</string>
+    <string name="feedback_msg">Если у вас есть предложения или идеи, пожалуйста, сообщите нам</string>
+    <string name="file">Файл</string>
+    <string name="file_count">%1$d</string>
+    <string name="file_count_number">%1$d файлов</string>
+    <string name="file_detail">Сведения о файле</string>
+    <string name="file_export">Экспорт файла</string>
+    <string name="file_name">Название：</string>
+    <string name="file_name2">Имя файла</string>
+    <string name="file_name_empty">Имя файла обязательно</string>
+    <string name="file_name_exist">Имя файла уже существует</string>
+    <string name="file_no_exist_confirm">Не удается найти файл (%1$s).</string>
+    <string name="file_path">Путь к файлу：</string>
+    <string name="file_prevent_lose">Важная информация</string>
+    <string name="file_restore">Восстановление файла</string>
+    <string name="file_saved_to">Файл сохранен в: %1$s</string>
+    <string name="file_size">Размер файла：</string>
+    <string name="find_intruder">Нашел злоумышленника</string>
+    <string name="find_intruder_msg">Этот парень попытается разблокировать ваш LOCKED.</string>
+    <string name="find_lost_app">Отозвать приложение</string>
+    <string name="find_lost_app_failed">Отзыв не удался. Пожалуйста, подтвердите правильность имени пакета приложения, либо же приложение не скрыто.</string>
+    <string name="find_lost_app_failed_list">Не удалось отозвать. Убедитесь, что вы успешно настроили режим «Владелец устройства» или что ваше устройство является ROOT и перейдите к управлению авторизацией ROOT для авторизации, или приложение не скрыто.</string>
+    <string name="find_lost_app_success">Отзыв успешен, приложение было скрыто, перейдите на рабочий стол или список приложений устройства для подтверждения.</string>
+    <string name="find_lost_app_success_count">Отзыв успешен, %1$d приложений было скрыто, перейдите на рабочий стол или список приложений устройства для подтверждения.</string>
+    <string name="find_lost_file">Восстановить утерянные файлы</string>
+    <string name="find_lost_file_auto">Автоматический поиск</string>
+    <string name="find_lost_file_auto_msg">"Используйте эту опцию, если зашифрованный файл зашифрован с версией 1.2 или новее. 
+Путь восстановления: папка Locked/LostFileRestore в корневом каталоге устройства."</string>
+    <string name="find_lost_file_manual">Ручной поиск</string>
+    <string name="find_lost_file_method_msg">Поместите зашифрованные файлы в папку LostFile в корневом каталоге устройства. Вы готовы?</string>
+    <string name="find_lost_file_notice_msg">"Зашифрованные файлы будут дешифрованы. 
+
+
+※ Если режим шифрования файла скрыт, Вы не сможете использовать этот метод для восстановления. Вам необходимо изменить расширение зашифрованного файла. Например, измените расширение изображения на формат, например .JPG, и измените расширение видео на формат, например .MP4. Путь к хранилищу зашифрованного файла находится в папке .locked_vault корневого каталога вашего устройства (*это скрытая папка, необходимо включить в файловом менеджере опцию отображения скрытых файлов*)."</string>
+    <string name="find_way">Получить Путь</string>
+    <string name="finger_identification_failed">Не удалось распознать отпечаток пальца, у вас есть еще %1$d попыток.</string>
+    <string name="finger_identification_failed_one">Невозможно распознать отпечаток пальца, у вас есть еще 1 попытка.</string>
+    <string name="fingerprint_lock">Отпечаток пальца (Премиум)</string>
+    <string name="fingerprint_lock_explanation">Использовать отпечаток пальца при разблокировке</string>
+    <string name="fingerprint_show">Дисплей блокировки отпечатков пальцев</string>
+    <string name="fingerprint_show_explanation">Интерфейс разблокировки отображает мод отпечатка пальца</string>
+    <string name="fingerprint_unlock">Разблокировка отпечатком пальца</string>
+    <string name="fingerprint_unlock_explanation">Разблокировать приложение зарегистрированным отпечатком</string>
+    <string name="fingerprinter_hardware_not_supported_android6">Временно не поддерживает распознавание отпечатков пальцев Android 6.0 или более поздней версии.</string>
+    <string name="five_minute">5 минут</string>
+    <string name="five_time">5 раз</string>
+    <string name="folder_already_exist">Такая папка уже существует</string>
+    <string name="folder_file_detail">%1$s Фотографий • %2$s Видео • %3$s Файлов</string>
+    <string name="folder_file_detail_default">0 Фотографий • 0 Видео • 0 Файлов</string>
+    <string name="folder_name">Имя папки</string>
+    <string name="folder_name_with_file_count">%1$s (%2$d)</string>
+    <string name="follow_theme">Следовать теме</string>
+    <string name="font">"Шрифт "</string>
+    <string name="forget_password">Забыли пароль</string>
+    <string name="forget_password_has_link">Забыли пароль?</string>
+    <string name="found_db_was_deleted">Файл базы данных, в котором хранится информация о зашифрованном файле, мог быть удален приложением очистки, что привело к невозможности отображения зашифрованных файлов. Пожалуйста, попробуйте восстановить зашифрованные файлы с помощью функции «Восстановить утерянные файлы».</string>
+    <string name="found_new_version">Доступна новая версия LOCKED %1$s .</string>
+    <string name="found_old_encrypted_files_msg">Обнаружено, что у вас есть файлы, зашифрованные с версией до V1.2, пожалуйста, используйте опцию \"Ручной поиск\".</string>
+    <string name="found_order">Найден незаконченный заказ: %1$s</string>
+    <string name="free_account">Бесплатно</string>
+    <string name="free_account_encrypt_file_count_msg">Бесплатная учетная запись может скрывать до 100 файлов одновременно. Повысьте статус до премиум-аккаунта, чтобы скрыть неограниченное количество файлов и использовать другие премиум-функции.</string>
+    <string name="free_account_hide_app_count_msg">Бесплатная учетная запись может скрывать только до 10 приложений одновременно. Повысьте статус до премиум-аккаунта, чтобы скрыть неограниченное количество приложений и использовать другие премиум-функции.</string>
+    <string name="free_trial">ПОПРОБУЙТЕ БЕСПЛАТНО</string>
+    <string name="free_trial_msg">Получите премиум-аккаунт на 3 дня бесплатно, насладитесь премиум-функциями!</string>
+    <string name="free_update_account">Получите Премиум бесплатно</string>
+    <string name="free_update_account_msg">Получите премиум-аккаунт на 3 дня бесплатно, наслайждайтесь премиум-функциями!</string>
+    <string name="free_update_advanced_account">ПОЛУЧИТЬ ПРЕМИУМ БЕСПЛАТНО</string>
+    <string name="free_update_success">Вы обновили премиум-аккаунт бесплатно (действует в течение 3 дней).</string>
+    <string name="free_version">Бесплатная версия</string>
+    <string name="freeze">Заморозка</string>
+    <string name="friend_share">Поделиться</string>
+    <string name="from_browser">Из браузера</string>
+    <string name="from_camera">С камеры</string>
+    <string name="function">ФУНКЦИИ</string>
+    <string name="function_background_color">Цвет фона функциональной области</string>
+    <string name="function_color">Дополнительный цвет</string>
+    <string name="function_color_explanation">Установите функцию цвета калькулятора</string>
+    <string name="function_text_color">Цвет текста функциональной области</string>
+    <string name="gesture_password_and_mock_space_password_same">Образец узора разблокировки такой же, как и узор поддельного</string>
+    <string name="gesture_password_has_link"><u>УЗОР</u></string>
+    <string name="getting_order">Получение заказа…</string>
+    <string name="give_five_star">ОЦЕНИТЬ</string>
+    <string name="give_reputation">Оценить</string>
+    <string name="go">ВПЕРЕД</string>
+    <string name="go_record_finger_failed_msg">Перейти не удалось, пожалуйста, откройте настройки отпечатков пальцев для записи.</string>
+    <string name="go_to_setting">Перейти к настройкам</string>
+    <string name="google_play">Google Play</string>
+    <string name="grade">Оценить</string>
+    <string name="grant">Грант</string>
+    <string name="grant_failed">Доступ предоставлен.</string>
+    <string name="grant_failed_msg">Корневой каталог SD-карты не был выбран, повторите попытку.</string>
+    <string name="grant_permission_on_settings">Пожалуйста, предоставьте разрешения в управлении приложением.</string>
+    <string name="grant_phone_permission">Для функционирования программы необходимо получить информацию об устройстве. Пожалуйста, предоставьте доступ к телефону.</string>
+    <string name="grid">Сетка</string>
+    <string name="has_no_front_camera">Эта функция нуждается во фронтальной камере.</string>
+    <string name="help">Помощь</string>
+    <string name="help_translate_explanation">Помочь с переводом</string>
+    <string name="hide">Упрощенный</string>
+    <string name="hide_Icon_last_set_msg">В некоторых особых случаях ланчер может не работать. Пожалуйста, попробуйте любой другой способ в качестве резервного способа запуска LOCKED.</string>
+    <string name="hide_app">Скрыть приложения</string>
+    <string name="hide_app_failed">Не удалось скрыть приложение, убедитесь, что вы успешно настроили режим «Владелец устройства» или что ваше устройство обладает ROOT, и перейдите к управлению авторизацией ROOT для авторизации.</string>
+    <string name="hide_app_icon">Скрыть значок приложения</string>
+    <string name="hide_app_icon_before_needs_prompt">Пожалуйста, попробуйте следующие методы в первую очередь.</string>
+    <string name="hide_app_icon_msg">Используя функцию «Скрыть значок приложения», вы должны убедиться, что приложение не закрыто. В некоторых особых случаях ланчер может быть недействительным, продолжить ли работу?</string>
+    <string name="hide_app_icon_premium">Скрыть значок приложения (Премиум)</string>
+    <string name="hide_app_success">%1$d приложений успешно скрыты.</string>
+    <string name="hide_app_unlimited">Скрыть неограниченное количество приложений</string>
+    <string name="hide_app_unlimited_explanation">Нет ограничений по количеству одновременно скрытых приложений</string>
+    <string name="hide_apps_fake_success">%1$d приложений было успешно очищено.</string>
+    <string name="hide_apps_success">%1$d приложения были успешно скрыты.</string>
+    <string name="hide_icon_closed">«Маскировка иконки» отключена</string>
+    <string name="hide_icon_closed_msg">«Маскировка иконки» будет отключена после включения «Скрыть значок приложения».</string>
+    <string name="hide_mode">Режим скрытия (ROOT)</string>
+    <string name="hide_mode_explanation">Охлаждение: отключить приложение. Заморозка: почти деинсталированное состояние, но без удаления данных</string>
+    <string name="hide_one_app_success">Одно приложение было успешно скрыто.</string>
+    <string name="hide_system_app_notice">Скрытые системные приложения могут поломать устройство. Делайте на свой страх и риск.</string>
+    <string name="hiding_app">Прячем…</string>
+    <string name="hour_minute">%1$d часов %2$d минут</string>
+    <string name="how_open_security_question_msg">Если вы забыли свой пароль, просто введите число «11223344» в Калькуляторе и нажмите кнопку «=». Затем восстановите пароль, введя ответ на секретный вопрос.</string>
+    <string name="how_to_use">Как пользоваться</string>
+    <string name="how_to_use_private_camera_msg">"1. Сделайте фото или видео. 
+2. Обязательно нажмите кнопку \"Назад\", чтобы зашифровать хранилище после съемки."</string>
+    <string name="icon_change">Изменение иконки</string>
+    <string name="ignore">Игнорировать</string>
+    <string name="ignore_color">: aesthetic_ignore</string>
+    <string name="image_size">Размер изображения：</string>
+    <string name="import_tips">Важные советы</string>
+    <string name="important_info1">1.Если вы случайно удалили LOCKED, необходимо переустановить приложение. Если ранее вы не зарегистрировали учетную запись, введите тот же пароль разблокировки, чтобы продолжить просмотр предыдущих зашифрованных данных.</string>
+    <string name="important_info2">2. Хранилище шифрованных файлов находится в папке .locked_vault корневого каталога вашего устройства (это скрытая папка, необходимо включить опцию отображения скрытых элементов в файловом менеджере). Пожалуйста, не удаляйте файлы в этой папке.</string>
+    <string name="important_info3">3. Не забудьте сделать резервную копию файлов перед сбросом устройства к заводским настройкам или переходом на новое устройство.</string>
+    <string name="important_info4">4. Не чистите файлы LOCKED с использованием сторонних инструментов.</string>
+    <string name="important_tips">Важные советы</string>
+    <string name="incorrect_fingerprint_go_home">Перейти на главный экран при отказе отпечатка пальца</string>
+    <string name="incorrect_fingerprint_go_home_explanation">Перейти на главный экран, если распознавание отпечатка пальца не удается из интерфейса маскировки</string>
+    <string name="info">Инфо</string>
+    <string name="info_msg">"1.Если вы случайно удалили LOCKED, необходимо переустановить приложение. Если вы не зарегистрировали учетную запись, введите тот же пароль разблокировки, чтобы продолжить просмотр предыдущих зашифрованных данных.
+
+
+2.Хранилище зашифрованных файлов находится в папке .locked_vault корневого каталога вашего устройства (это скрытая папка, необходимо включить опцию просмотра скрытых файлов), не удаляйте файлы в этой папке. 
+
+
+3.Сделайте резервную копию файлов до восстановления заводских настроек или перехода на новое устройство. 
+
+
+4.Не чистите файлы в LOCKED при использовании сторонних инструментов."</string>
+    <string name="info_msg_vault">"1.В случае, если вы забыли свой пароль, можно восстановить его, введя «11223344» в Калькуляторе и нажав кнопку «=», а затем восстановить свой пароль, введя ответ на свой секретный вопрос. 
+
+
+2.Если вы случайно удалили LOCKED, необходимо заново установить приложение, а затем ввести тот же пароль разблокировки, чтобы продолжить просмотр предыдущих зашифрованных данных.
+
+
+3.Хранилище зашифрованных файлов находится в папке .locked_vault корневого каталога вашего устройства (это скрытая папка, необходимо включить опцию просмотра скрытых файлов), не удаляйте файлы в этой папке.
+
+
+4.Не забудьте сделать резервную копию перед сбросом к заводским настройкам или переходом на новое устройство. 
+
+
+5.Не чистите файлы в LOCKED при использовании сторонних инструментов."</string>
+    <string name="inner_storage">Внутренняя память</string>
+    <string name="input_app_package_name">Название пакета обязательно</string>
+    <string name="input_email">Адрес почты обязателен</string>
+    <string name="input_folder_name">Имя папки обязательно</string>
+    <string name="input_name">Имя пользователя обязательно</string>
+    <string name="input_new_password_please">Пароль обязателен</string>
+    <string name="input_number4_8">Пожалуйста, введите 4~8 цифр</string>
+    <string name="input_number_fourth">Пароль обязателен</string>
+    <string name="input_number_sign">Пожалуйста, введите первый # ключ</string>
+    <string name="input_open_number">Номер запуска обязательно</string>
+    <string name="input_open_number_hint">Пожалуйста, введите 4~8 цифр, #, * символы</string>
+    <string name="input_package_name">Имя пакета</string>
+    <string name="input_password">Пароль обязателен</string>
+    <string name="input_password_please">Пароль обязателен</string>
+    <string name="input_password_unlock">Введите пароль</string>
+    <string name="input_password_unlock_app">Введите пароль, чтобы разблокировать \" %1$s \"</string>
+    <string name="input_security_answer">Ответ обязателен</string>
+    <string name="install_defend">Установить / удалить Defend</string>
+    <string name="install_defend_explanation">Приложение должно быть разблокировано, когда оно установлено / удалено, и может быть свободно установлено / удалено через три минуты после разблокировки.</string>
+    <string name="internet_error">Ваша сеть недоступна, проверьте настройки сети.</string>
+    <string name="intro_msg_calculator_mode">Замаскируйте LOCKED под обычный Калькулятор. Никому и в голову не придет, что вы пользуетесь секретным сейфом</string>
+    <string name="intro_msg_fake_vault">Ввод заранее установленного SOS-пароля инициирует вход в подменное хранилище с фейковым содержимым</string>
+    <string name="intro_msg_privacy_browser">Браузер на основе принципов конфиденциальности позволяет просматривать веб-страницы, не оставляя каких-либо следов. Скачивайте файлы и мгновенно скрывайте их в своем секретном хранилище</string>
+    <string name="intro_msg_secret_notes">Ведите секретный дневник, записывайте небольшие заметки в свой секретный блокнот и держите их в зашифрованном хранилище</string>
+    <string name="intro_msg_vault">Скрывайте приватные фотографии, личные видео и любые другие важные файлы! Они помещаются в секретное хранилище и надежно шифруются</string>
+    <string name="intruder_not_found">Нет фото злоумышленников</string>
+    <string name="intruder_shoot">Селфи взломщика</string>
+    <string name="intruder_shoot_explanation">Если пароль для разблокировки LOCKED введен неправильно, будет сделана фотография злоумышленника</string>
+    <string name="intruder_shoot_msg_privacy_browser">Автоматически делает снимок злоумышленника во время попытки проникнуть в секретное хранилище</string>
+    <string name="intruder_shoot_premium">Селфи взломщика (Премиум)</string>
+    <string name="invalid_account">Обнаружена аномальная активность аккаунта. Пожалуйста, повысьте статус своего аккаунта. Если у вас есть какие-либо возражения, пожалуйста, свяжитесь с нами!</string>
+    <string name="just_now">прямо сейчас</string>
+    <string name="key_password3">CnUI</string>
+    <string name="kitcat_can_not_write_sd_msg">В Android 4.4 SD-карта больше не может быть записана для несистемных приложений. После завершения шифрования необходимо вручную удалить исходный файл.</string>
+    <string name="last_set">Последний шаг</string>
+    <string name="launch_market_fail">Не могу открыть рынок приложений!</string>
+    <string name="least_select_one_app">Пожалуйста, выберите хотя бы одно приложение.</string>
+    <string name="least_select_one_file">Пожалуйста, выберите хотя бы один файл.</string>
+    <string name="least_select_one_file2">Пожалуйста, выберите файл.</string>
+    <string name="leave_it">ОСТАВИТЬ</string>
+    <string name="left">Налево</string>
+    <string name="left_lock">Блокировка при выходе из приложения</string>
+    <string name="left_lock_explanation">Блокировка при нажатии кнопки «Назад» или «HOME»</string>
+    <string name="less_character50">Менее 50 букв</string>
+    <string name="lifelong">Навсегда</string>
+    <string name="lifelong_super">Навсегда PLUS</string>
+    <string name="light_color">Светлый цвет</string>
+    <string name="light_theme">Светлая тема</string>
+    <string name="line_space">Межстрочный интервал</string>
+    <string name="linear">Список</string>
+    <string name="list">Список</string>
+    <string name="load_more_failed">загрузить больше не удалось</string>
+    <string name="loading">Загрузка …</string>
+    <string name="lock_again">Снова заблокировать</string>
+    <string name="lock_delay">Задержка выключения экрана</string>
+    <string name="lock_delay_explanation">Необходимо, чтобы LOCKED всегда работал в фоновом режиме для того, чтобы эффект вступил в силу</string>
+    <string name="lock_delete">Удалить дешифрованные временные файлы после того, как приложение будет заблокировано</string>
+    <string name="login">АВТОРИЗОВАТЬСЯ</string>
+    <string name="login2">ВОЙТИ</string>
+    <string name="login_first">Пожалуйста, сначала войдите.</string>
+    <string name="login_retry">Пожалуйста, войдите снова.</string>
+    <string name="login_to_validate">Войдите, чтобы подтвердить</string>
+    <string name="login_validate">Войдите, чтобы подтвердить</string>
+    <string name="logoff">Выход</string>
+    <string name="logoff_msg">Вы уверены, что хотите выйти из своего аккаунта?</string>
+    <string name="logoff_msg_premium">После выхода все настройки премиум-функции будут сброшены. Вы уверены, что хотите выйти из своего аккаунта?</string>
+    <string name="long_tap">Долгое нажатие</string>
+    <string name="manage_subscriptions">Управление подписками</string>
+    <string name="meet_pay_problem_contact_us">Если у вас есть проблемы с оплатой, пожалуйста, свяжитесь с нами незамедлительно.</string>
+    <string name="minute">%1$d минут</string>
+    <string name="mock_space_gesture_password_and_gesture_password_same">Поддельный шаблон такой же, как и шаблон разблокировки</string>
+    <string name="mock_space_password">Подменное хранилище</string>
+    <string name="mock_space_password_and_password_same">Поддельный PIN-код совпадает с PIN-кодом разблокировки</string>
+    <string name="mock_space_password_explanation">Имитация содержимого при разблокировке LOCKED с использованием подложного пароля</string>
+    <string name="mock_space_password_premium">Подменное хранилище (Премиум)</string>
+    <string name="mock_space_password_set_success">Установлено успешно</string>
+    <string name="more">Больше</string>
+    <string name="more_detail">Подробнее</string>
+    <string name="move">Переместить</string>
+    <string name="move_file_to_recycler_bin_success">Файлы %1$d были перемещены в корзину.</string>
+    <string name="move_one_file_to_recycler_bin_success">Один файл был перемещен в корзину.</string>
+    <string name="move_to">Переместить в</string>
+    <string name="move_to_vault">Спрятать</string>
+    <string name="multi_devices_bind">Этот аккаунт был привязан к трем другим устройствам. Пожалуйста, сначала отвяжите это.</string>
+    <string name="my_app">Установленные приложения</string>
+    <string name="my_apps">Наши приложения</string>
+    <string name="my_birthday">Когда мой день рождения?</string>
+    <string name="my_birthplace">Какое место моего рождения?</string>
+    <string name="my_camera">Камера</string>
+    <string name="my_father_birthday">Когда День рождения моего отца?</string>
+    <string name="my_file">Файлы</string>
+    <string name="my_mother_birthday">Когда у моей мамы День рождения?</string>
+    <string name="my_picture">Фотографии</string>
+    <string name="my_video">Видео</string>
+    <string name="name">Имя</string>
+    <string name="name_unchanged">Имя пользователя не изменено</string>
+    <string name="native_body">Текст</string>
+    <string name="native_headline">Заголовок</string>
+    <string name="native_media_view">Просмотр мультимедиа</string>
+    <string name="native_mode">Стандартный режим</string>
+    <string name="native_mode_explanation">Войти в свое хранилище можно с помощью пароля, при этом не маскируя LOCKED под другое приложение. Более быстрый способ добраться до своего хранилища, но чуть менее безопасный</string>
+    <string name="natural">Обычный</string>
+    <string name="necessary_permissions">Применить разрешение на запись</string>
+    <string name="necessary_permissions_msg">Чтобы обеспечить правильное использование приложения, предоставьте необходимое разрешение.</string>
+    <string name="necessary_permissions_msg2">"Чтобы обеспечить правильное использование приложения, предоставьте необходимое разрешение. 
+
+Почему это требуется? 
+Os aplicativos que requerem acesso ao armazenamento externo devem solicitar acesso a todos os arquivos a partir do Android 11. Поскольку цель последней версии приложения была изменена на Android 11."</string>
+    <string name="necessary_permissions_msg3">Пожалуйста, авторизуйте разрешение на доступ ко всем файлам, иначе приложение не сможет работать должным образом.</string>
+    <string name="necessary_permissions_msg4">"Чтобы обеспечить правильное использование приложения, предоставьте необходимое разрешение. 
+
+Почему это требуется? 
+Os aplicativos que requerem acesso ao armazenamento externo devem solicitar acesso a todos os arquivos a partir do Android 11."</string>
+    <string name="need_blew_permissions">LOCKED для работы необходим доступ к следующим разрешениям.</string>
+    <string name="need_login">Аккаунт неверный, пожалуйста, войдите снова!</string>
+    <string name="need_login_again">Вам необходимо повторно войти в свой аккаунт</string>
+    <string name="need_login_click_already_payed">Аккаунт неверный, необходимо повторно войти в систему, а затем нажать «Уже куплено?».</string>
+    <string name="need_shortcut_permission">Ярлык был создан для %1$s. Если он не был успешно создан, проверьте, предоставлено ли разрешение «Создание ярлыков на рабочем столе» (Недоступно для стороннего лаунчера).</string>
+    <string name="never">Никогда</string>
+    <string name="new_app_release">Мы выпустили новое приложение ~</string>
+    <string name="new_folder">Новая папка</string>
+    <string name="new_password">Новый пароль</string>
+    <string name="new_password_same">Новый пароль совпадает с текущим паролем</string>
+    <string name="next">ДАЛЕЕ</string>
+    <string name="no_action">Бездействие</string>
+    <string name="no_advertisement">Без рекламы</string>
+    <string name="no_advertisement_explanation">Избавьтесь от этой назойливой рекламы</string>
+    <string name="no_app">Нет приложения</string>
+    <string name="no_book_mark">Нет закладок</string>
+    <string name="no_camera">Нет камеры</string>
+    <string name="no_file">Файлов нет</string>
+    <string name="no_fingerprinter_enrolled">Ваше устройство еще не записало отпечаток пальца или отпечаток был закрыт.</string>
+    <string name="no_fingerprinter_hardware">Ваше устройство не имеет модуля распознавания отпечатков пальцев или устройство не поддерживается.</string>
+    <string name="no_found_hide_app">Нет скрытых приложений.</string>
+    <string name="no_found_hide_app_fake">В очистке нет необходимости.</string>
+    <string name="no_found_lost_file">Не могу найти папку LostFile.</string>
+    <string name="no_found_order">Не найдено отложенных заказов!</string>
+    <string name="no_ignore_color">: aesthetic_no_ignore</string>
+    <string name="no_more_data">Нет больше данных</string>
+    <string name="no_more_than_3000_files_folder">В одной папке может быть не более 2000 файлов.</string>
+    <string name="no_need">Нет</string>
+    <string name="no_need_backup">Зашифрованные файлы не найдены, резервное копирование не требуется.</string>
+    <string name="no_notes">Нет заметки</string>
+    <string name="no_open">ВЫКЛ</string>
+    <string name="no_pay_record">Нет записей об оплате</string>
+    <string name="no_record_fingerprinter_prompt_msg">Ваше устройство еще не записало отпечаток пальца. Разблокировка по отпечатку пальца может быть включена после соответствующей установки. Перейти к настройке?</string>
+    <string name="no_root_permission">Недостаточно разрешений</string>
+    <string name="no_root_permission_msg">Функция App Hide поддерживает только режим владельца устройства или rooted устройства. Если ваше устройство не является rooted, нажмите кнопку «Просмотр учебника», чтобы установить как Администратор устройства. Если устройство с наличием root, перейдите в Управлением авторизациями root.</string>
+    <string name="no_set_a_pin">Вы еще не установили PIN-код.</string>
+    <string name="no_set_custom_wallpaper">Нет пользовательских обоев.</string>
+    <string name="no_slide">Нет объектов для показа слайдов.</string>
+    <string name="no_tip">НЕ ПОКАЗЫВАТЬ</string>
+    <string name="none">Нет</string>
+    <string name="not_activate_device_admin">Вы не активировали Администратор устройства.</string>
+    <string name="not_fake_calculator">Вы не замаскировали иконку приложения под Калькулятор.</string>
+    <string name="not_login">Неизвестный пользователь</string>
+    <string name="not_now">НЕ СЕЙЧАС</string>
+    <string name="not_pay">Неоплачено</string>
+    <string name="not_set_successful">Доступ не удался. Пожалуйста, выберите корневой каталог SD-карты.</string>
+    <string name="not_supported">Не поддерживается. Но скоро будет…</string>
+    <string name="not_verify">Не подтверждено</string>
+    <string name="not_yet_considered">НЕ СЕЙЧАС</string>
+    <string name="note">Заметки</string>
+    <string name="note_changed_msg">Заметка изменена. Сохранить заметку и выйти?</string>
+    <string name="note_content">Ваша заметка</string>
+    <string name="notification_error_ssl_cert_invalid">Неверный сертификат SSL</string>
+    <string name="notifications_permission_confirm">Разрешить</string>
+    <string name="notifications_permission_decline">Запретить</string>
+    <string name="notifications_permission_title">Разрешить приложению отправлять уведомления?</string>
+    <string name="number_large">Значение слишком велико, нажмите и удерживайте здесь, чтобы отобразить результат.</string>
+    <string name="number_password_and_mock_space_password_same">PIN-код разблокировки совпадает с поддельным PIN-кодом</string>
+    <string name="number_password_has_link"><u>PIN-код</u></string>
+    <string name="number_unlock">PIN-код</string>
+    <string name="numeric_background_color">Цвет фона цифровой области</string>
+    <string name="numeric_color">Основной цвет</string>
+    <string name="numeric_color_explanation">Установите цвет для чисел калькулятора</string>
+    <string name="numeric_text_color">Цвет текста цифровой области</string>
+    <string name="offline_notification_text">Чтобы открыть его, нажмите на уведомление.</string>
+    <string name="offline_notification_title">Вы хотели посмотреть объявление, когда были офлайн</string>
+    <string name="offline_opt_in_confirm">ОК</string>
+    <string name="offline_opt_in_confirmation">Вы получите уведомление со ссылкой, когда появится подключение к Интернету.</string>
+    <string name="offline_opt_in_decline">Нет, спасибо</string>
+    <string name="offline_opt_in_message">Когда вы подключитесь к Интернету, мы отправим вам уведомление со ссылкой на сайт рекламодателя.</string>
+    <string name="offline_opt_in_title">Посмотрите объявление, когда будете в Сети</string>
+    <string name="one_folder_hold_at_least">Сохраните хотя бы одну папку.</string>
+    <string name="one_key_fake_hide">Очистить</string>
+    <string name="one_key_fake_hide_explanation">Нажмите, чтобы создать скрытый ярлык на рабочем столе</string>
+    <string name="one_key_hide">Скрыть все</string>
+    <string name="one_key_hide_explanation">Нажмите, чтобы создать скрыть все ярлыки на рабочем столе</string>
+    <string name="one_key_unhide">Показать все</string>
+    <string name="one_key_unhide_apps_success">Приложения %1$d были успешно отображены.</string>
+    <string name="one_minute">1 минута</string>
+    <string name="one_pass_introduce">"OnePass предоставляет простой метод управления паролями, который удовлетворяет обоим из следующих требований: 
+
+1.Назначьте разные пароли для каждой учетной записи; 
+
+2.Надежно сохраните пароль."</string>
+    <string name="one_time">Однократно</string>
+    <string name="only_digits_password">только цифры разрешены для пароля.</string>
+    <string name="only_vip_support_encrypt_folder">Только премиум-аккаунт может шифровать папки. Повысьте статус до премиум-аккаунт для шифрования папок и использования других премиум-функций.</string>
+    <string name="open_accessibility_introduce">Найдите на экране приложение LOCKED и включите его.</string>
+    <string name="open_accessibility_introduce_fake">Найдите на экране приложение Калькулятор и включите его.</string>
+    <string name="open_app_failed_msg">Это приложение не может быть запущено. Служебное приложение и удаленное приложение не могут быть открыты. Если такой проблемы нет, удалите приложение и добавьте его заново.</string>
+    <string name="open_fake_calculator_icon_explanation1">Замаскируйте LOCKED под калькулятор.</string>
+    <string name="open_fake_calculator_icon_explanation2">"
+Метод открытия LOCKED：
+
+1.Длительно нажмите заголовок слева вверху.
+
+2.Введите PIN-код разблокировки и нажмите кнопку '=' (для этого метода необходимо установить PIN-код разблокировки или тип блокировки - PIN-код по времени). 
+
+3.Поддержка доступа по отпечатку пальца."</string>
+    <string name="open_fake_icon">Включить маскировку иконки</string>
+    <string name="open_fake_icon_explanation1">Замаскируйте LOCKED под конвертер.</string>
+    <string name="open_fake_icon_explanation2">"
+Метод открытия LOCKED：
+
+1.Длительно нажмите заголовок слева вверху. 
+
+2.Введите PIN-код разблокировки в десятичном режиме и нажмите кнопку конвертера (для этого метода необходимо установить PIN-код разблокировки или тип блокировки - «PIN-код по времени»). 
+
+3.Поддержка доступа по отпечатку пальца."</string>
+    <string name="open_fake_icon_msg">Иконка успешно замаскирована. Значок приложения LOCKED будет изменен через несколько секунд. Если значок не меняется, может потребоваться перезагрузка устройство.</string>
+    <string name="open_fake_icon_premium_explanation1">"Замаскируйте LOCKED как \"Черную дыру\". Маскировку можно использовать как обычное приложение для замораживания, чтобы защитить конфиденциальность, одновременно повышая удобство скрытых приложений.
+
+※ Примечание: скрытый список приложений изолирован внутри и снаружи."</string>
+    <string name="open_fake_icon_premium_explanation2">"
+Метод открытия LOCKED：
+
+1.Длительно нажмите на заголовок слева вверху. 
+
+2.Поддержка доступа по отпечатку пальца."</string>
+    <string name="open_file_app_no_exist">Нет приложения, чтобы открыть этот файл.</string>
+    <string name="open_hide_app_icon">Скрыть значок приложения</string>
+    <string name="open_hide_app_icon_explanation">"1. Значок приложения скрыт успешно. Текущая иконка LOCKED исчезнет с главного экрана через несколько секунд. Если значок не исчезает, может потребоваться перезагрузить устройство.
+
+
+2.Чтобы обеспечить стабильное использование, добавьте LOCKED в белый список очистки экрана блокировки, не очищайте приложение и не разрешайте его автоматический запуск."</string>
+    <string name="open_hide_app_icon_explanation_xposed">Значок приложения скрыт успешно. Иконка LOCKED исчезнет на главном экране через несколько секунд. Если значок не исчезает, может потребоваться перезагрузить устройство.</string>
+    <string name="open_intruder_shoot">Включить Селфи взломщика</string>
+    <string name="open_intruder_shoot_explanation">Если пароль для разблокировки LOCKED введен неверно, будет сделана фотография злоумышленника, которая будет сохранена здесь</string>
+    <string name="open_mock_space_explanation">Показывать поддельное содержимое при разблокировке LOCKED с использованием поддельного пароля.</string>
+    <string name="open_mock_space_gesture_password">Включить поддельный узор</string>
+    <string name="open_mock_space_gesture_password_msg">Пожалуйста, сначала установите поддельный узор.</string>
+    <string name="open_mock_space_number_password">Включить поддельный PIN</string>
+    <string name="open_mock_space_number_password_msg">Пожалуйста, сначала установите поддельный PIN-код.</string>
+    <string name="open_overlay_permission">Разрешите отображение окна над другими приложениями.</string>
+    <string name="open_with">Открыть с помощью</string>
+    <string name="open_with_browser">Открыть с помощью браузера</string>
+    <string name="operator_background_color">Цвет фона рабочей области</string>
+    <string name="operator_color">Акцент Цвет</string>
+    <string name="operator_color_explanation">Установите оператор цвета калькулятора</string>
+    <string name="operator_text_color">Цвет текста рабочей области</string>
+    <string name="order_abnormal">Ненормальный заказ, пожалуйста, свяжитесь с разработчиком!</string>
+    <string name="order_id">Заказ:%1$s</string>
+    <string name="order_not_pay">Неоплаченный.</string>
+    <string name="origin_password">Текущий пароль</string>
+    <string name="origin_path">Исходный путь：</string>
+    <string name="other">Все файлы</string>
+    <string name="our_email">Почта: support@secretvault.app</string>
+    <string name="pass">ПРОПУСТИТЬ</string>
+    <string name="password">Пароль</string>
+    <string name="password_already_send">Пароль был отправлен! Вы можете получить письмо в течение 5 минут.</string>
+    <string name="password_already_sent">Пожалуйста, подождите %1$s .</string>
+    <string name="password_alter_success">Настройки успешно обновлены</string>
+    <string name="password_differ">Пароль не совпадает</string>
+    <string name="password_error">Неправильный пароль</string>
+    <string name="password_length_six">Пароль должен содержать не менее 6 символов</string>
+    <string name="password_not_matched">Пароль не совпадает. Попробуйте снова.</string>
+    <string name="password_recovery">Восстановление пароля</string>
+    <string name="password_recovery2">Восстановление пароля</string>
+    <string name="password_unlock"><u>ПАРОЛЬ</u></string>
+    <string name="pattern_differ">Узор не совпадает</string>
+    <string name="pattern_visible">Видимый узор</string>
+    <string name="pay">Оплатить</string>
+    <string name="pay_cancel">Платеж был отменен.</string>
+    <string name="pay_error">Неизвестная ошибка, выберите другой способ оплаты.</string>
+    <string name="pay_interrupt">Платеж был прерван.</string>
+    <string name="pay_money">Количество:</string>
+    <string name="pay_plan_180_us">US$%1$.2f / 180 дней</string>
+    <string name="pay_plan_360_us">US$%1$.2f / Год</string>
+    <string name="pay_plan_90_us">US$%1$.2f / 90 дней</string>
+    <string name="pay_plan_lifelong_us">US$%1$.2f / Навсегда</string>
+    <string name="pay_plan_lifelong_us_plus">US$%1$.2f / Навсегда PLUS</string>
+    <string name="pay_price_us">US$%1$.2f</string>
+    <string name="pay_record">Записи о платежах</string>
+    <string name="pay_success">оплаченный</string>
+    <string name="pay_title">Перейти на Премиум(%1$s)</string>
+    <string name="paying">Платеж</string>
+    <string name="permission_btn_next">ПРЕДОСТАВИТЬ</string>
+    <string name="permission_camera">Камера</string>
+    <string name="permission_cancel">Отменить</string>
+    <string name="permission_denied">Нам необходим доступ к хранилищу, чтобы обеспечить использование шифрования данных. В противном случае вы не сможете использовать %1$s .</string>
+    <string name="permission_denied_other">Нам нужен доступ к %1$s , в противном случае вы не сможете использовать %2$s .</string>
+    <string name="permission_denied_with_naac">"\"Поскольку %1$s не может использовать %2$s , не может нормально работать, пожалуйста, откройте разрешения перед использованием. 
+
+Путь установки: Приложения-> %3$s -> Разрешения\"."</string>
+    <string name="permission_dialog_msg">Для использования %s вам необходимы следующие разрешения.</string>
+    <string name="permission_dialog_title">Начать %s</string>
+    <string name="permission_ensure">Войти</string>
+    <string name="permission_go_to_setting">Перейти к настройке</string>
+    <string name="permission_location">Место нахождения</string>
+    <string name="permission_reject">Запретить</string>
+    <string name="permission_storage">Место хранения</string>
+    <string name="permission_title">Применить</string>
+    <string name="phone_status">Телефон</string>
+    <string name="phone_time_abnormal">Время устройства ненормально, перейдите в настройки системы, чтобы установить верное время.</string>
+    <string name="picture">Фото</string>
+    <string name="picture_encrypt_to_vault_success">Изображение было успешно зашифрована в хранилище.</string>
+    <string name="picture_name_number">%1$s (%2$d)</string>
+    <string name="please_choose_a_mode">Пожалуйста, выберите режим</string>
+    <string name="please_open_app_and_set">Пожалуйста, откройте приложение, чтобы настроить его.</string>
+    <string name="please_relogin">Извините, вам нужно будет снова войти в свою учетную запись после обновления до этой версии.</string>
+    <string name="please_specify_an_encryption_method_for_the_files">Пожалуйста, укажите метод шифрования для файлов</string>
+    <string name="please_wait">Пожалуйста, подождите…</string>
+    <string name="premium">Премиум (Навсегда)</string>
+    <string name="premium_version">Премиум версия</string>
+    <string name="press_again_exit">Нажмите еще раз, чтобы выйти</string>
+    <string name="primary_color">Основной цвет</string>
+    <string name="primary_color_explanation">Установите основной цвет вашей пользовательской темы</string>
+    <string name="primary_color_premium">Основной цвет</string>
+    <string name="privacy_browser">Приватный браузер</string>
+    <string name="privacy_policy">Политика приватности</string>
+    <string name="privacy_policy_has_link"><u>Политика приватности</u></string>
+    <string name="probation_account">Пробная</string>
+    <string name="probation_account_about_to_expired_msg">Пробный период аккаунта истекает. Желаете перейти на премиум-аккаунт?</string>
+    <string name="probation_account_expired">Пробное время истекло</string>
+    <string name="probation_account_expired_msg">Срок действия вашего пробного аккаунта истек.</string>
+    <string name="process_lost_file_auto_success_msg">Обработка завершена, путь восстановления: папка Locked/LostFileRestore в корневом каталоге устройства.</string>
+    <string name="process_lost_file_success_msg">"Обработка завершена, путь восстановления: папка Locked/LostFileRestore в корневом каталоге устройства. 
+
+
+※ Поскольку приложение не может знать расширение до того, как файл зашифрован, поэтому, пожалуйста, измените расширение файла самостоятельно. Например, измените расширение изображения на формат, например .JPG, и измените расширение видео на формат, например .MP4."</string>
+    <string name="processing">Обработка…</string>
+    <string name="prohibit_long_press_tile_unlock">Запретить разблокировку долгим нажатием меню</string>
+    <string name="prohibit_long_press_tile_unlock_explanation">Запретить разблокировку меню LOCKED длительным нажатием в калькуляторе (это будет недействительно, если не выбран другой метод ввода)</string>
+    <string name="prohibit_long_press_tile_unlock_msg">После включения вы не сможете войти в меню LOCKED длительным нажатием из замаскированного интерфейса. вы уверены, что хотите включить его?</string>
+    <string name="query_failed_retry_later">Запрос не выполнен, повторите попытку позже.</string>
+    <string name="query_order_failed">Запрос заказа не выполнен. Пожалуйста, попробуйте позже.</string>
+    <string name="querying_order">Заказ запрашивается …</string>
+    <string name="question">Вопрос </string>
+    <string name="quick_unlock">Разблокировать через знак \"равно\"</string>
+    <string name="quick_unlock_explanation">Использовать нажатие \"равно\" после ввода пароля, чтобы разблокировать Калькулятор</string>
+    <string name="random">Случайный</string>
+    <string name="random_keyboard">Произвольный пароль</string>
+    <string name="random_keyboard_explanation">Пароль будет отличаться каждый раз</string>
+    <string name="random_keyboard_premium">Клавиатура с произвольным паролем (Премиум)</string>
+    <string name="random_skin">Случайная тема</string>
+    <string name="random_skin_explanation">Установить случайный цвет при запуске</string>
+    <string name="rate_5">ОЦЕНИТЬ</string>
+    <string name="rate_pivacysafe">Оцените нас!</string>
+    <string name="rate_us_msg">Мы искренне надеемся, что это приложение вам понравилось. Если это так, пожалуйста, дайте нам 5 звезд и хороший отзыв в Google Play! Нам это действительно поможет!</string>
+    <string name="read_more">Узнать больше</string>
+    <string name="read_now">ПРОЧИТЕ СЕЙЧАС</string>
+    <string name="recent">Недавние</string>
+    <string name="record_video">Снять видео</string>
+    <string name="recovery_email">Восстановление электронной почты</string>
+    <string name="recovery_email_explanation">В случае, если вы забыли свой пароль, мы отправим его по указанному ниже адресу электронной почты.</string>
+    <string name="recovery_send_email_msg">"Уважаемый пользователь, 
+%1$s
+
+Если у вас возникли проблемы, пожалуйста, напишите нам: support@secretvault.app"</string>
+    <string name="recycle_bin">Корзина</string>
+    <string name="recycle_bin_delete_file_prompt">Файлы будут автоматически удалены через 60 дней.</string>
+    <string name="recycler_bin_explanation">После удаления файл автоматически перемещается в корзину</string>
+    <string name="recycler_bin_no_more_than_3000">В мусорной корзине может быть не более 1000 файлов. Вы уверены, что хотите удалить файлы навсегда?</string>
+    <string name="register">Подписаться</string>
+    <string name="register_account">РЕГИСТРАЦИЯ</string>
+    <string name="register_represent_agree">Продолжение означает, что вы прочитали и согласились с нашими</string>
+    <string name="release_finger_when_finished">Отпустите палец, когда закончите</string>
+    <string name="remember_encrypt_type">Запомнить выбор</string>
+    <string name="remember_password_msg">Чтобы обеспечить конфиденциальность, необходимо запомнить свой пароль для доступа к вашему хранилищу!</string>
+    <string name="remove_black_hole">Не показывать больше приложений</string>
+    <string name="remove_black_hole_explanation">Скрыть параметр «Больше приложений» на боковой панели</string>
+    <string name="rename">Переименовать</string>
+    <string name="rename_locked_vault_failed">"Переименование исходного каталога в .locked_vault.old не удалось. Файл может быть использован. Пожалуйста, перезагрузите телефон и попробуйте снова. Если вы все еще встречаете эту ошибку, пожалуйста, восстановите вручную. Метод восстановления выглядит следующим образом: 
+
+1.Измените имя файла резервной копии на LockedBackup.zip. 
+
+2.Распакуйте его. 
+
+3.Скопируйте и замените все файлы в разархивированной папке LockedBackup в папку .locked_vault в корневом каталоге устройства (это скрытая папка, необходимо включить отображение скрытых файлов), и перед заменой создайте резервную копию исходной папки .locked_vault, предотвратите неправильное использование и потерю существующих файлов. 
+
+4.После завершения операции, пожалуйста, нажмите «Очистить память» в настройках приложения или перезагрузите телефон."</string>
+    <string name="request_authorize">Применить</string>
+    <string name="request_usage_access_detail">Эта функция требует доступа к настройке «Доступность», пожалуйста, нажмите «ОК», чтобы установить нужные разрешения.</string>
+    <string name="reset">Сброс</string>
+    <string name="reset_password">Сброс пароля</string>
+    <string name="reset_password_desc">Введите адрес электронной почты, чтобы запросить новый пароль.</string>
+    <string name="reset_password_success">Запрос прошел успешно. Проверьте электронную почту и перейдите по ссылке, приведенной для сброса пароля.</string>
+    <string name="restore_and_export">Восстановление и экспорт</string>
+    <string name="restore_backup">Восстановить резервную копию</string>
+    <string name="restore_backup_detail">Файл резервной копии будет считан из пути Locked/Backups/LockedBackup.db в корневом каталоге устройства.</string>
+    <string name="restore_backup_msg">Мы будем использовать файл резервной копии для восстановления данных. Исходный каталог .locked_vault будет переименован в .locked_vault.old. Затем мы будем использовать файл резервной копии для создания нового каталога .locked_vault и его зашифрованных данных. Восстановить резервные копии сейчас?</string>
+    <string name="restore_backup_success">Восстановление резервной копии успешно, перезапустите приложение.</string>
+    <string name="restore_file">Восстановить файл</string>
+    <string name="restore_file_prompt">Восстановить файлы из хранилища в их исходное местоположение или выполните другие операции</string>
+    <string name="restore_locked_vault_failed">"
+
+Пожалуйста, перезагрузите телефон и попробуйте снова. Если вы все еще встречаете эту ошибку, пожалуйста, восстановите вручную. Метод восстановления выглядит следующим образом: 
+
+1.Измените имя файла резервной копии на LockedBackup.zip. 
+
+2.Распакуйте его. 
+
+3.Скопируйте и замените все файлы в разархивированной папке LockedBackup в папку .locked_vault в корневом каталоге устройства (это скрытая папка, необходимо включить отображение скрытых файлов), и перед заменой создайте резервную копию исходной папки .locked_vault, предотвратите неправильное использование и потерю существующих файлов. 
+
+4.После завершения операции, пожалуйста, нажмите «Очистить память» в настройках приложения или перезагрузите телефон."</string>
+    <string name="restore_multi_file_success">Файлы %1$d были удалены из корзины.</string>
+    <string name="restore_now">ИСПРАВИТЬ СЕЙЧАС</string>
+    <string name="restore_one_file_success">Один файл был удален из корзины.</string>
+    <string name="restore_to">Восстановить в</string>
+    <string name="restoring">Восстановление …</string>
+    <string name="result_background_color">Цвет фона области расчета</string>
+    <string name="result_second_text_color">Вычислительная область Текст Акцент Цвет</string>
+    <string name="result_text_color">Основной цвет текста области расчета</string>
+    <string name="retrieved_files">Успешно восстановлено %1$d файлов</string>
+    <string name="retry">Пожалуйста, попробуйте еще раз.</string>
+    <string name="retry_later">Пожалуйста, попробуйте позже.</string>
+    <string name="return_desktop">Перейти на главный экран</string>
+    <string name="reverse_password">Обратный пароль</string>
+    <string name="reverse_password_explanation">Если текущее время 12:34, пароль 4321</string>
+    <string name="reward_author">Пожертвовать</string>
+    <string name="right">Направо</string>
+    <string name="rock_close">Встряхивание</string>
+    <string name="rock_close_explanation">Встряхнуть телефон для перехода на домашний экран</string>
+    <string name="rock_close_premium">Встряхивание (Премиум)</string>
+    <string name="roger">ПОНЯТНО</string>
+    <string name="rotate">Поворот</string>
+    <string name="s1">Сохранить изображение</string>
+    <string name="s2">Разрешить объявлению сохранить изображение в галерее?</string>
+    <string name="s3">Разрешить</string>
+    <string name="s4">Отклонить</string>
+    <string name="s5">Создать мероприятие</string>
+    <string name="s6">Разрешить объявлению создать мероприятие в календаре?</string>
+    <string name="s7">Тестовое объявление</string>
+    <string name="safe_box">Хранилище</string>
+    <string name="safe_box2">Мое хранилище</string>
+    <string name="safe_setting">Сейф</string>
+    <string name="save">Сохранить</string>
+    <string name="save_picture">Сохранить изображение</string>
+    <string name="save_success">Сохранено</string>
+    <string name="screen_monitor_intruduce">Скрытый глаз позволяет легко увидеть, кто пытался разблокировать ваше устройство без вашего разрешения.</string>
+    <string name="screen_off_action">Выключение экрана</string>
+    <string name="screen_off_action_explanation">Статус LOCKED после блокировки экрана</string>
+    <string name="screen_off_after">После выключения экрана</string>
+    <string name="screen_off_apps_lock_prompt">Приложение будет заблокировано после блокировки экрана.</string>
+    <string name="screen_off_rehide_app">Приложение будет скрыто после отключения экрана.</string>
+    <string name="screen_shoot_forbid">Запретить скриншоты</string>
+    <string name="screen_shoot_forbid_explanation">Блокировать скриншоты всех интерфейсов в приложении</string>
+    <string name="screen_shoot_forbid_premium">Запретить скриншоты (Премиум)</string>
+    <string name="screen_short">Скриншоты</string>
+    <string name="sd_card">SD Card</string>
+    <string name="search">Поиск</string>
+    <string name="search_menu_title">Поиск</string>
+    <string name="secret_album">Секретный альбом</string>
+    <string name="secret_camera">Приватная камера</string>
+    <string name="secret_camera_explanation">Нажмите, чтобы создать ярлык на рабочем столе для Приватной камеры, которая может делать фотографии и автоматически шифровать их в хранилище</string>
+    <string name="secret_camera_setting">Приватная камера</string>
+    <string name="secret_notes">Секретные заметки</string>
+    <string name="security_question_set">Секретный Вопрос</string>
+    <string name="seleck_no_more_than_one">Выберите не более одного.</string>
+    <string name="select_all">Выбрать все</string>
+    <string name="select_an_account">Выберите аккаунт</string>
+    <string name="select_browse_file_way">Выбрать файлы из</string>
+    <string name="select_folder">Выберите папку</string>
+    <string name="select_none">Убрать выделение со всего</string>
+    <string name="select_open_duration">Выберите план</string>
+    <string name="select_pay_way">Выберите метод оплаты</string>
+    <string name="select_picture">Выберите изображение</string>
+    <string name="select_theme">Выберите тему</string>
+    <string name="select_validate_way">Выберать метод проверки</string>
+    <string name="send">ОТПРАВИТЬ</string>
+    <string name="send_email_to">Пожалуйста, отправьте отзыв на support@secretvault.app.</string>
+    <string name="sending">Отправка…</string>
+    <string name="sent_verification_mail_successfully">Письмо с подтверждением отправлено успешно</string>
+    <string name="server_maintaining">Сервер обслуживается …</string>
+    <string name="set">Установить</string>
+    <string name="set_calculator_password_msg">Пожалуйста, установите 4–8-значный пароль в Калькуляторе и нажмите кнопку «=» для подтверждения.</string>
+    <string name="set_calculator_password_title">Установить пароль приложения</string>
+    <string name="set_cover">Установить обложку</string>
+    <string name="set_cover_success">Обложка установлена.</string>
+    <string name="set_gesture_password_msg">Пожалуйста, сначала установите шаблон разблокировки.</string>
+    <string name="set_mock_space_password">Выберите поддельный PIN-код</string>
+    <string name="set_number_password_msg">Пожалуйста, сначала установите PIN-код разблокировки.</string>
+    <string name="set_password_explanation">Пожалуйста, установите пароль разблокировки и нажмите кнопку «ДАЛЕЕ», чтобы продолжить.</string>
+    <string name="set_password_explanation2">Пароль разблокировки - это единственный способ просмотреть зашифрованные данные перед регистрацией учетной записи. Если Вы случайно удалили LOCKED, необходимо переустановить приложение, а затем ввести тот же пароль, чтобы продолжить просмотр предыдущих зашифрованных данных.</string>
+    <string name="set_password_explanation2_vault">Пароль разблокировки - единственный способ просмотреть зашифрованные данные. Если вы случайно удалили LOCKED, необходимо переустановить приложение, а затем ввести тот же пароль, чтобы получить доступ к предыдущим зашифрованным данным.</string>
+    <string name="set_password_explanation_vault">Пожалуйста, установите защиту паролем и нажмите кнопку «ДАЛЕЕ», чтобы продолжить.</string>
+    <string name="set_security_question_confirm_msg">Вы уверены, что хотите установить этот секретный вопрос? Если вы забудете ответ на вопрос, ваши зашифрованные данные будут потеряны.</string>
+    <string name="set_your_password">Выберите пароль для разблокировки</string>
+    <string name="setting">Настройки</string>
+    <string name="share">Поделиться</string>
+    <string name="share_text_gp">"Привет! Я использую LOCKED. Он хорошенько прячет мои фотографии, видео и файлы. Это действительно отличное приложение! МАСТ ХЭВ 100%!!! Скачать: https://play.google.com/store/apps/details?id=com.itsnilith.locked
+    "</string>
+    <string name="share_text_gp_fake2">"Привет! Я использую LOCKED. Он хорошенько прячет мои фотографии, видео и файлы. Это действительно отличное приложение! МАСТ ХЭВ 100%!!! Скачать: https://play.google.com/store/apps/details?id=com.itsnilith.locked
+    "</string>
+    <string name="share_text_gp_lite">"Привет! Я использую LOCKED. Он хорошенько прячет мои фотографии, видео и файлы. Это действительно отличное приложение! МАСТ ХЭВ 100%!!! Скачать: https://play.google.com/store/apps/details?id=com.itsnilith.locked
+    "</string>
+    <string name="share_text_gp_vault">"Привет! Я использую LOCKED. Он хорошенько прячет мои фотографии, видео и файлы. Это действительно отличное приложение! МАСТ ХЭВ 100%!!! Скачать: https://play.google.com/store/apps/details?id=com.itsnilith.locked
+    "</string>
+    <string name="share_text_gp_vault_hiraton">"Привет! Я использую LOCKED. Он хорошенько прячет мои фотографии, видео и файлы. Это действительно отличное приложение! МАСТ ХЭВ 100%!!! Скачать: https://play.google.com/store/apps/details?id=com.itsnilith.locked
+    "</string>
+    <string name="share_tip_msg">Нажав \"Поделиться\" из галереи или файлового браузера, вы можете выбрать фотографии, видео и другие файлы и зашифровать их в LOCKED.</string>
+    <string name="shift_out">Переместить из</string>
+    <string name="shortcut_mark">Ярлык</string>
+    <string name="shortcut_mark_detail">Добавлять ли метку LOCKED в правом нижнем углу ярлыка</string>
+    <string name="size">Размер текста       </string>
+    <string name="skip_security_question_warning">Если забудете свой пароль, нужно будет ответить на секретный вопрос. Следует установить такой вопрос, ответ на который можете легко запомнить. Если вы забудете и пароль, и ответ на секретный вопрос, зашифрованные данные могут быть потеряны</string>
+    <string name="slide">Слайд-шоу</string>
+    <string name="slideshow_interval">Интервал слайд-шоу</string>
+    <string name="slideshow_interval_value">%1$d сек</string>
+    <string name="slideshow_random_play">Слайд-шоу Случайное шоу</string>
+    <string name="slideshow_transition">Слайдшоу переход</string>
+    <string name="slogan">Храните свои секреты в безопасности</string>
+    <string name="slogan_bold"><b>Скрыть фото и видео</b></string>
+    <string name="sort">Сортировать</string>
+    <string name="sort_by_character">Письмом</string>
+    <string name="sort_by_create_time">Дата создания</string>
+    <string name="sort_by_update_time">Последние изменения</string>
+    <string name="sort_mode">Сортировать по</string>
+    <string name="sort_mode_explanation">Приложение Скрыть фрагмент раскладки</string>
+    <string name="spare_start_number">Номер ланчера - *#*#1397#*#*</string>
+    <string name="staggered">Разнесенная сетка</string>
+    <string name="start_app">Применить</string>
+    <string name="start_app_failed">Не удалось запустить приложение: %1$s</string>
+    <string name="start_backup">Резервное копирование</string>
+    <string name="start_backup_detail">Файл резервной копии будет сохранен в Locked/Backups/LockedBackup.db в корневом каталоге устройства.</string>
+    <string name="start_backup_msg">Из-за таких факторов, как размер зашифрованных данных, время обработки может быть немного больше. Сделать резервную копию?</string>
+    <string name="start_download_picture">Начало загрузки изображения…</string>
+    <string name="start_trial">ПОПРОБУЙТЕ БЕСПЛАТНО</string>
+    <string name="start_way">Методы запуска</string>
+    <string name="start_way_of_browser">Запуск из браузера</string>
+    <string name="start_way_of_browser_explanation">"
+        1) Откройте файл: ///sdcard/.locked_vault/locked_vault.html в системном браузере
+
+2)Нажмите кнопку ОТКРЫТЬ"</string>
+    <string name="start_way_of_browser_url">Файл: ///sdcard/.locked_vault/locked_vault.html</string>
+    <string name="start_way_of_dial">Ланчер (недействительно для Galaxy)</string>
+    <string name="start_way_of_dial_explanation">"
+        1) Открыть диалер
+
+2) Введите номер ланчера
+
+3) Нажмите клавишу вызова"</string>
+    <string name="start_way_of_manager_cloud">Запуск с помощью кнопки «Управление свободным местом»</string>
+    <string name="start_way_of_manager_cloud_explanation">"
+        1)> Открыть настройки 
+
+2)> Найти приложения 
+
+3)> Найти LOCKED
+
+4)> Выбрать Хранилище 
+
+5)> Нажать кнопку «Управление свободным местом»"</string>
+    <string name="status_bar_background_color">Цвет фона строки состояния</string>
+    <string name="status_bar_notification_info_overflow">>999</string>
+    <string name="stop_operate">Остановить операцию</string>
+    <string name="storage_not_available_msg">Устройство хранения недоступно! Пожалуйста, проверьте хранилище вашего устройства и запустите LOCKED снова.</string>
+    <string name="storage_space">Storage</string>
+    <string name="success">Успешно</string>
+    <string name="suggestion_feedback">Обратная связь</string>
+    <string name="support_three_devices">Поддерживает одновременное использование 3 устройств</string>
+    <string name="sure">ОК</string>
+    <string name="sure_alter">Готово</string>
+    <string name="sure_cancel_decrypt_files">Вы уверены, что хотите отменить?</string>
+    <string name="sure_cancel_encrypt_files">Вы уверены, что хотите отменить?</string>
+    <string name="sure_cancel_export_files">Вы уверены, что хотите отменить?</string>
+    <string name="sure_cancel_restore_files">Вы уверены, что хотите отменить?</string>
+    <string name="sure_clear_up_selected_file_no_restore">Удаление файлов из корзины неопратимо. Вы уверены, что хотите это сделать?</string>
+    <string name="sure_delete_selected_file">Вы уверены, что хотите удалить эти файлы?</string>
+    <string name="sure_delete_selected_file_no_restore">Удаление файлов из корзины является необратимо. Вы уверены, что хотите удалить?</string>
+    <string name="sure_delete_selected_folder">Файлы в этой папке будут удалены. Вы уверены, что хотите удалить эту папку?</string>
+    <string name="sure_delete_selected_one_file">Вы уверены, что хотите удалить этот файл?</string>
+    <string name="sure_export_selected_file">Вы уверены, что хотите экспортировать эти файлы?</string>
+    <string name="sure_export_selected_folder">Экспортировать все файлы в этой папке?</string>
+    <string name="sure_export_selected_one_file">Вы уверены, что хотите экспортировать этот файл?</string>
+    <string name="sure_restore_selected_file">Вы уверены, что хотите восстановить эти файлы?</string>
+    <string name="sure_restore_selected_folder">Восстановить все файлы в этой папке?</string>
+    <string name="sure_restore_selected_one_file">Вы уверены, что хотите восстановить этот файл?</string>
+    <string name="sure_second">OK(%1$d)</string>
+    <string name="system_app">Системные приложения</string>
+    <string name="tap">Короткое нажатие</string>
+    <string name="tell_us_bad_places">Можете ли вы потратить некоторое драгоценное время, рассказывая нам, где вы не удовлетворены?</string>
+    <string name="temp_file_delete_mechanism">Время удаления временных файлов</string>
+    <string name="temp_file_delete_mechanism_msg">Для вашей конфиденциальности расшифрованный временный файл будет очищен автоматически после блокировки приложения, и вы можете изменить его.</string>
+    <string name="thank_feedback">Спасибо за ваш отзыв!</string>
+    <string name="thanks_five_star">Мы будем очень признательны, если вы дадите нам пять звезд в Google Play.</string>
+    <string name="theme">Тема</string>
+    <string name="theme_change">Менеджер тем оформления</string>
+    <string name="theme_change_explanation">Настройте внешний вид приложения так, как вы хотите</string>
+    <string name="theme_manager">Менеджер Темы (Премиум)</string>
+    <string name="theme_manager_cal">Менеджер тем</string>
+    <string name="three_minute">3 минуты</string>
+    <string name="three_time">Три раза</string>
+    <string name="time_password">ПИН-код по времени</string>
+    <string name="time_password_explanation">Пароль разблокировки - текущее системное время. Если текущее время 12:34, пароль 1234</string>
+    <string name="time_password_is">PIN-код текущего времени составляет %1$s</string>
+    <string name="timer_pin_notice">Обратите внимание, что PIN-код по времени имеет 24-часовой формат. Например, если текущее время - 13:30, то пароль разблокировки - 1330.</string>
+    <string name="tip">Подсказки</string>
+    <string name="tip_me_how_open_msg">Нужно ли вам напомнить в следующий раз, как открывать сейф?</string>
+    <string name="title">Заголовок</string>
+    <string name="to_rate">ОЦЕНИТЬ</string>
+    <string name="toolbar_dark_theme">Строка меню Темная тема</string>
+    <string name="top">Наверх</string>
+    <string name="translate_msg">Мы ценим вашу помощь в переводе приложения на разные языки</string>
+    <string name="trash">Корзина</string>
+    <string name="try_again">Попробуйте еще раз</string>
+    <string name="try_it">ПОПРОБОВАТЬ</string>
+    <string name="turn_off">ВЫКЛЮЧИТЬ</string>
+    <string name="tutorial">Обучение</string>
+    <string name="tutorial_reminder">Напоминание об обучении</string>
+    <string name="unable_open_db">Unable to open the database file, you may need to restart your phone.</string>
+    <string name="unbind">Отвязать</string>
+    <string name="unbind_account_msg">После отмены привязки ваша учетная запись выйдет из системы. Вы уверены, что хотите отменить привязку?</string>
+    <string name="unbind_advanced_account_msg">После отмены привязки ваша учетная запись выйдет из системы и все настройки премиум-функций будут сброшены. Вы уверены, что хотите отвязать?</string>
+    <string name="unbind_explanation">Одну и ту же учетную запись можно зарегистрировать только на одном устройстве одновременно. Пожалуйста, отсоедините, прежде чем прошивать или входить в систему на других устройствах.</string>
+    <string name="unbind_explanation_plus">Одна и та же учетная запись может поддерживать вход на 3 устройствах одновременно. Пожалуйста, отсоедините, прежде чем прошить.</string>
+    <string name="unbind_simple">UNBIND</string>
+    <string name="unbind_success">Отвязка прошла успешно.</string>
+    <string name="unfound_backup_file">Файл резервной копии не найден.</string>
+    <string name="unhide_all">Удалить все</string>
+    <string name="unhide_all_msg">Вы уверены, что хотите отобразить все приложения и убрать их из списка?</string>
+    <string name="unhide_app_failed">Не удалось отобразить приложение, убедитесь, что вы успешно настроили режим «Владелец устройства» или что ваше устройство - ROOT, и перейдите к управлению авторизацией ROOT для авторизации.</string>
+    <string name="unhide_apps_success">Приложения %1$d были успешно отображены и удалены из списка.</string>
+    <string name="unhide_first">Пожалуйста, сначала отобразите.</string>
+    <string name="unhiding">"Отмена скрытия… "</string>
+    <string name="unhiding_and_removing">Удаление из скрытого списка …</string>
+    <string name="unhiding_and_starting">Обнаружение и запуск …</string>
+    <string name="uninstall_me">Удалить приложение</string>
+    <string name="uninstall_me_msg">Пожалуйста, отобразите все приложения перед удалением заблокированных, иначе их можно потерять.</string>
+    <string name="uninstall_reinstall_retry">"
+Если эта ошибка возникает постоянно, пожалуйста, удалите, переустановите и попробуйте снова."</string>
+    <string name="unknown_error">Неизвестная ошибка.</string>
+    <string name="unlock_mode">Тип блокировки</string>
+    <string name="unlock_mode_gesture">Узор</string>
+    <string name="unlock_mode_number">PIN-код</string>
+    <string name="unlock_mode_setting">Тип блокировки</string>
+    <string name="unlock_mode_time">PIN-код по времени</string>
+    <string name="unlock_mode_time_premium">PIN-код по времени (Премиум)</string>
+    <string name="unlock_wallpaper">Обои экрана блокировки</string>
+    <string name="unregister_email">Незарегистрированный адрес электронной почты.</string>
+    <string name="update">ОБНОВИТЬ</string>
+    <string name="update_account">Перейти на Премиум</string>
+    <string name="update_and_restore_account">Перейти на Премиум / Восстановить покупки</string>
+    <string name="update_app">Обновить</string>
+    <string name="update_content">Changelog:</string>
+    <string name="update_now">ПОВЫСИТЬ СТАТУС</string>
+    <string name="update_to_advanced_account">Перейти на Премиум</string>
+    <string name="updating_account_info">Обновление информации об аккаунте…</string>
+    <string name="upgrading_database">Обновление базы данных…</string>
+    <string name="use_fingerprint_unlock">Используйте отпечаток пальца для разблокировки</string>
+    <string name="use_fingerprint_unlock_spp">Используйте отпечаток пальца, чтобы разблокировать \" %1$s \"</string>
+    <string name="user_agreement">Условия Обслуживания</string>
+    <string name="user_agreement_has_link"><u>Условия использования</u></string>
+    <string name="username_already_exist">Имя пользователя уже существует.</string>
+    <string name="valid_period">Дата истечения срока действия: %1$s</string>
+    <string name="validate_by_security_question">Подтвердить защиту паролем</string>
+    <string name="validate_by_security_question2">Подтвердите защиту паролем.</string>
+    <string name="validate_security_question">Подтвердить защиту паролем</string>
+    <string name="validate_success_msg">Проверка прошла успешно, пароль разблокировки удален. Пожалуйста, сбросьте его.</string>
+    <string name="validating">Проверка…</string>
+    <string name="verify_email">Отправить письмо с подтверждением</string>
+    <string name="verify_success">Подтверждение успешно</string>
+    <string name="verify_success_draw_pattern">Проверка успешна. Пожалуйста, нарисуйте этот узор.</string>
+    <string name="version_update">Проверить наличие обновлений</string>
+    <string name="vibrate_feedback">Тактильная обратная связь</string>
+    <string name="video">Видео</string>
+    <string name="video_play_method">Режим воспроизведения видео</string>
+    <string name="video_play_method_explanation">Использовать встроенный видеоплеер приложения, чтобы открыть видео и воспроизвести его</string>
+    <string name="view_app_version">Просмотреть версию приложения</string>
+    <string name="view_detail">ПОСМОТРЕТЬ ДЕТАЛИ</string>
+    <string name="view_note">Посмотреть заметку</string>
+    <string name="view_now">ПОСМОТРЕТЬ</string>
+    <string name="view_tutorial">Посмотреть обучение</string>
+    <string name="vip_function_explanation">Без рекламы, расширенный функционал, выше безопасность!</string>
+    <string name="visit_site">ПОСЕТИТЬ САЙТ</string>
+    <string name="volume_down">Volume Down</string>
+    <string name="volume_up">Volume Up</string>
+    <string name="volunteers">Волонтеры</string>
+    <string name="wait_operation_complete">Пожалуйста, дождитесь завершения текущей операции.</string>
+    <string name="waring">Подсказки</string>
+    <string name="warm_tip">Подсказки</string>
+    <string name="warm_tips_msg">Чтобы обеспечить стабильное использование функции «%1$s», добавьте LOCKED в белый список очистки экрана блокировки, не очищайте приложение и не разрешайте его автоматический запуск.</string>
+    <string name="watermark_label_prefix">AdMob –</string>
+    <string name="we_chat">WeChat</string>
+    <string name="welcome_aboard">Добро пожаловать на борт!</string>
+    <string name="welcome_to_privacysafe">Добро пожаловать в LOCKED</string>
+    <string name="with"> | </string>
+    <string name="word_count">Количество: %1$d</string>
+    <string name="yes">Да</string>
+    <string name="your_password_is">Ваш пароль %1$s</string>
+    <string name="your_password_will_be_send">"Ваш пароль будет отправлен на следующий электронный адрес: 
+
+%1$s"</string>
+    <string name="your_pattern">"Ваш пароль: %1$s . 
+
+Советы: точки узора расположены от %2$d до %3$d . 
+
+Как здесь: 
+    
+
+1      2      3
+    
+
+4      5      6
+    
+
+7      8      9
+    "</string>
+    <string name="your_pattern2">"Ваш пароль: %1$s . 
+
+Советы: точки узора расположены от %2$d до %3$d . 
+
+Как здесь: 
+    
+
+0      1      2
+    
+
+3      4      5
+    
+
+6      7      8
+    "</string>
+    <string name="your_timer_password">"Ваш пароль - текущее системное время. 
+Советы ：Обратите внимание, что временной PIN-код имеет 24-часовой формат. Например, если текущее время - 13:30, то пароль разблокировки - 1330."</string>
+    <string name="your_timer_password_reverse">"Ваш пароль соответствует текущему системному времени и является обратным паролем (если текущее время 12:34, пароль 4321). 
+Примечание ：Обратите внимание, что PIN-код времени имеет 24-часовой формат. Например, если текущее время - 13:30, то пароль разблокировки - 1330."</string>
+    <string name="zoom">Увеличение</string>
+</resources>

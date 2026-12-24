@@ -1,0 +1,33 @@
+.class public final synthetic Lws2;
+.super Ljava/lang/Object;
+.source "Proguard"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<K:",
+        "Ljava/lang/Object;",
+        "V:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;"
+    }
+.end annotation
+
+
+# direct methods
+.method public static synthetic Wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww(Lcom/applovin/exoplayer2/common/a/h;)Ljava/util/Collection;
+    .locals 0
+
+    .line 1
+    invoke-interface {p0}, Lcom/applovin/exoplayer2/common/a/h;->a()Ljava/util/Set;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method

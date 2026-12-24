@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/unlock_mode_group" style="@style/common_setting_rlyt">
+        <ImageView style="@style/common_setting_extend_iv" />
+        <TextView android:text="@string/unlock_mode" style="@style/common_setting_single_title_tv" />
+        <TextView android:id="@id/current_lock_mode_tv" style="@style/common_setting_detail_right_tv" />
+    </RelativeLayout>
+    <View style="@style/common_setting_divider" />
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/number_unlock_group" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:id="@id/number_random_keyboard_group" android:visibility="gone" style="@style/common_setting_rlyt">
+                <Switch android:id="@id/number_random_keyboard_switch" style="@style/common_setting_switch" />
+                <TextView android:text="@string/random_keyboard_premium" style="@style/common_setting_title_tv" />
+                <TextView android:text="@string/random_keyboard_explanation" android:layout_toStartOf="@id/number_random_keyboard_switch" style="@style/common_setting_detail_tv" />
+            </RelativeLayout>
+            <View android:visibility="gone" style="@style/common_setting_divider" />
+            <RelativeLayout android:id="@id/alter_number_password_group" style="@style/common_setting_rlyt">
+                <ImageView style="@style/common_setting_extend_iv" />
+                <TextView android:text="@string/alter_number_password" style="@style/common_setting_single_title_tv" />
+            </RelativeLayout>
+            <View style="@style/common_setting_divider" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/time_unlock_group" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:id="@id/reverse_password_group" style="@style/common_setting_rlyt">
+                <Switch android:id="@id/reverse_password_switch" style="@style/common_setting_switch" />
+                <TextView android:text="@string/reverse_password" style="@style/common_setting_title_tv" />
+                <TextView android:text="@string/reverse_password_explanation" android:layout_toStartOf="@id/reverse_password_switch" style="@style/common_setting_detail_tv" />
+            </RelativeLayout>
+            <View style="@style/common_setting_divider" />
+            <RelativeLayout android:id="@id/time_random_keyboard_group" android:visibility="gone" style="@style/common_setting_rlyt">
+                <Switch android:id="@id/time_random_keyboard_switch" style="@style/common_setting_switch" />
+                <TextView android:text="@string/random_keyboard_premium" style="@style/common_setting_title_tv" />
+                <TextView android:text="@string/random_keyboard_explanation" android:layout_toStartOf="@id/time_random_keyboard_switch" style="@style/common_setting_detail_tv" />
+            </RelativeLayout>
+            <View android:visibility="gone" style="@style/common_setting_divider" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/gesture_unlock_group" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:id="@id/vibrate_feedback_group" style="@style/common_setting_rlyt">
+                <Switch android:id="@id/vibrate_feedback_switch" style="@style/common_setting_switch" />
+                <TextView android:text="@string/vibrate_feedback" style="@style/common_setting_title_tv" />
+            </RelativeLayout>
+            <View style="@style/common_setting_divider" />
+            <RelativeLayout android:id="@id/pattern_visible_group" style="@style/common_setting_rlyt">
+                <Switch android:id="@id/pattern_visible_switch" style="@style/common_setting_switch" />
+                <TextView android:text="@string/pattern_visible" style="@style/common_setting_title_tv" />
+            </RelativeLayout>
+            <View style="@style/common_setting_divider" />
+            <RelativeLayout android:id="@id/alter_gesture_password_group" style="@style/common_setting_rlyt">
+                <ImageView style="@style/common_setting_extend_iv" />
+                <TextView android:text="@string/alter_gesture_password" style="@style/common_setting_single_title_tv" />
+            </RelativeLayout>
+            <View style="@style/common_setting_divider" />
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

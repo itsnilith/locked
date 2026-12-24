@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:id="@id/folder_name_tv" android:drawablePadding="10.0dip" style="@style/custom_dialog_content2"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

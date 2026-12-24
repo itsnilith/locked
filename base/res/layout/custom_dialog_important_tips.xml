@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/custom_dialog_group2"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:text="@string/Information" style="@style/custom_dialog_title" />
+    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:src="@mipmap/ic_attention" />
+    <TextView android:id="@id/important_info_tv" android:text="@string/important_info1" style="@style/custom_dialog_content" />
+    <ImageView android:id="@id/important_tips_iv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:src="@mipmap/ic_important_tips1" />
+    <TextView android:id="@id/roger_tv" android:text="@string/next" style="@style/custom_dialog_btn" />
+</LinearLayout>

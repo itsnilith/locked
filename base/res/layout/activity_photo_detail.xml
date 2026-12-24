@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/black" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.hld.anzenbokusu.widgets.PullBackLayout android:layout_gravity="center" android:id="@id/pull_back_layout" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.hld.anzenbokusu.widgets.PhotoViewPager android:id="@id/viewpager" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </com.hld.anzenbokusu.widgets.PullBackLayout>
+    <include layout="@layout/progress_loading_dark" />
+    <androidx.appcompat.widget.Toolbar style="@style/trans_toolbar" />
+</FrameLayout>

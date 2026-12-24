@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/native_outer_view" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="10.0sp" android:textColor="@color/secondary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="AD" android:paddingStart="2.0dip" />
+    <ImageView android:id="@id/native_icon_image" android:background="@null" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_centerVertical="true" android:layout_marginStart="15.0dip" android:layout_alignParentStart="true" />
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_title_description" android:paddingTop="15.0dip" android:paddingBottom="15.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="15.0dip" android:layout_toEndOf="@id/native_icon_image">
+        <TextView android:textStyle="bold" android:textColor="@color/primary_text" android:ellipsize="end" android:id="@id/native_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="1" />
+        <TextView android:textColor="@color/secondary_text" android:ellipsize="end" android:id="@id/native_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="2" />
+    </LinearLayout>
+    <com.mopub.nativeads.MediaLayout android:id="@id/native_media_layout" android:background="@null" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="200.0dip" android:layout_marginLeft="10.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="10.0dip" android:scaleType="centerCrop" android:layout_below="@id/ll_title_description" android:layout_alignParentStart="true" />
+    <ImageView android:id="@id/native_privacy_information_icon_image" android:padding="5.0dip" android:layout_width="25.0dip" android:layout_height="25.0dip" android:layout_alignParentEnd="true" />
+</RelativeLayout>

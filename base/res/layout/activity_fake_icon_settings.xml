@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout app:layout_behavior="@string/appbar_scrolling_view_behavior" style="@style/root_layout"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/appbar_layout" />
+    <ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:id="@id/change_cal_icon_group" style="@style/common_setting_rlyt">
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/calculator_iv_group" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_alignParentEnd="true">
+                    <ImageView android:layout_gravity="center" android:id="@id/calculator_iv" android:padding="5.0dip" android:layout_width="38.0dip" android:layout_height="38.0dip" android:src="@mipmap/ic_calculator2" />
+                    <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_more_down" android:layout_marginStart="5.0dip" />
+                </LinearLayout>
+                <TextView android:text="@string/change_application_icon" style="@style/common_setting_title_tv" />
+                <TextView android:text="@string/change_application_icon_explanation" android:layout_toStartOf="@id/calculator_iv_group" style="@style/common_setting_detail_tv" />
+            </RelativeLayout>
+            <View style="@style/common_setting_divider" />
+            <RelativeLayout android:id="@id/incorrect_fingerprint_go_home_group" style="@style/common_setting_rlyt">
+                <Switch android:id="@id/incorrect_fingerprint_go_home_switch" style="@style/common_setting_switch" />
+                <TextView android:text="@string/incorrect_fingerprint_go_home" style="@style/common_setting_title_tv" />
+                <TextView android:text="@string/incorrect_fingerprint_go_home_explanation" android:layout_toStartOf="@id/incorrect_fingerprint_go_home_switch" style="@style/common_setting_detail_tv" />
+            </RelativeLayout>
+            <View style="@style/common_setting_divider" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

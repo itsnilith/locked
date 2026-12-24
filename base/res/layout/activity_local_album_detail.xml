@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/root_layout"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/background" style="@style/root_layout">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <include layout="@layout/appbar_layout" />
+            <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <include layout="@layout/content_recycler_view" />
+                <include layout="@layout/progress_loading" />
+            </FrameLayout>
+        </LinearLayout>
+        <com.google.android.material.button.MaterialButton android:id="@id/fab_btn" android:text="@string/move_to_vault" app:icon="@mipmap/ic_drawer_apk_lock" style="@style/common_button3" />
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</LinearLayout>

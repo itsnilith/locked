@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="?android:selectableItemBackground" android:padding="@dimen/item_margin" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_gravity="center" android:id="@id/folder_iv_group" android:layout_width="50.0dip" android:layout_height="50.0dip">
+        <ImageView android:id="@id/folder_iv" android:layout_width="50.0dip" android:layout_height="50.0dip" android:src="@mipmap/ic_folder" />
+        <View android:background="@color/night_mask" android:layout_width="50.0dip" android:layout_height="50.0dip" />
+        <ImageView android:id="@id/file_selected_iv" android:visibility="gone" android:layout_width="50.0dip" android:layout_height="50.0dip" android:layout_marginEnd="@dimen/item_margin" />
+    </FrameLayout>
+    <TextView android:textColor="@color/primary_text" android:ellipsize="end" android:gravity="center_vertical" android:layout_gravity="center" android:id="@id/folder_name_tv" android:padding="@dimen/item_margin" android:layout_width="0.0dip" android:layout_height="wrap_content" android:lines="1" android:layout_weight="1.0" android:layout_marginStart="5.0dip" />
+    <TextView android:textColor="@color/primary_text" android:ellipsize="end" android:gravity="center_vertical" android:layout_gravity="center" android:id="@id/file_count_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:layout_marginStart="5.0dip" />
+    <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_extension_right" />
+</LinearLayout>

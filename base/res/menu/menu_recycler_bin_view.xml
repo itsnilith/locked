@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@mipmap/ic_action_edit" android:id="@id/edit" android:orderInCategory="1" android:title="@string/edit" app:showAsAction="never" />
+    <item android:icon="@mipmap/ic_action_trash" android:id="@id/clear_up" android:orderInCategory="2" android:title="@string/empty_bin" app:showAsAction="never" />
+</menu>

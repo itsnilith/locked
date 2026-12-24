@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:text="@string/our_email" style="@style/settings_single_tv_no_expand" />
+    <LinearLayout android:orientation="vertical" android:id="@id/contact_gp_group" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <include layout="@layout/divider_my" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/contact_chinese_group" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <include layout="@layout/divider_my" />
+        <TextView android:text="@string/our_qq" style="@style/settings_single_tv_no_expand" />
+        <include layout="@layout/divider_my" />
+        <TextView android:text="@string/our_wechat" style="@style/settings_single_tv_no_expand" />
+        <include layout="@layout/divider_my" />
+        <TextView android:text="@string/our_qq_group" style="@style/settings_single_tv_no_expand" />
+        <include layout="@layout/divider_my" />
+    </LinearLayout>
+</LinearLayout>

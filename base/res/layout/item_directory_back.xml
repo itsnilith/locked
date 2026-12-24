@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="?android:selectableItemBackground" android:padding="@dimen/item_margin" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/folder_iv" android:layout_width="50.0dip" android:layout_height="50.0dip" android:src="@mipmap/ic_folder2" android:layout_marginEnd="@dimen/item_margin" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginStart="5.0dip">
+        <TextView android:textColor="@color/primary_text" android:id="@id/folder_back_tv1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/back_directory_c" />
+        <TextView android:textColor="@color/secondary_text" android:id="@id/folder_back_tv2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="@string/back_directory" />
+    </LinearLayout>
+</LinearLayout>

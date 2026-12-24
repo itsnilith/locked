@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="?selectableItemBackground" android:padding="@dimen/item_margin" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/file_iv_flyt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_alignParentStart="true">
+        <ImageView android:id="@id/file_iv" android:layout_width="50.0dip" android:layout_height="50.0dip" android:scaleType="centerCrop" android:layout_marginEnd="@dimen/item_margin" />
+        <View android:background="@color/night_mask" android:layout_width="50.0dip" android:layout_height="50.0dip" />
+        <ImageView android:id="@id/file_selected_iv" android:visibility="gone" android:layout_width="50.0dip" android:layout_height="50.0dip" android:layout_marginEnd="@dimen/item_margin" />
+    </FrameLayout>
+    <TextView android:textSize="@dimen/big_small" android:textColor="@color/secondary_text" android:layout_gravity="end" android:id="@id/file_size_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_marginStart="@dimen/item_margin" android:layout_marginEnd="@dimen/item_margin" android:layout_alignParentEnd="true" />
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_marginStart="5.0dip" android:layout_toStartOf="@id/file_size_tv" android:layout_toEndOf="@id/file_iv_flyt">
+        <TextView android:textSize="@dimen/big_small" android:textColor="@color/primary_text" android:ellipsize="end" android:id="@id/file_name_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" />
+        <TextView android:textSize="@dimen/big_small" android:textColor="@color/secondary_text" android:ellipsize="end" android:id="@id/file_create_time_tv" android:paddingTop="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" />
+    </LinearLayout>
+</RelativeLayout>

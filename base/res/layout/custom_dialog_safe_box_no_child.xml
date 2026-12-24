@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/custom_dialog_group"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/title_tv" android:text="@string/calculator" style="@style/custom_dialog_title" />
+    <TextView android:id="@id/rename_tv" android:text="@string/rename" style="@style/custom_dialog_content" />
+    <TextView android:id="@id/delete_tv" android:text="@string/delete" style="@style/custom_dialog_content2" />
+</LinearLayout>

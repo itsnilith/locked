@@ -1,0 +1,33 @@
+# Signing and private material
+keystore.jks
+*.jks
+*.keystore
+
+# Generated APK/build output
+*.apk
+*.idsig
+unsigned.apk
+aligned.apk
+base/build/
+base/original/
+base/unknown/META-INF/*.SF
+base/unknown/META-INF/*.RSA
+patchkit/
+/local-ui-backup/
+/ui-check/
+__pycache__/
+
+# Original/reference packages and local tools
+orig.apk
+apktool.jar
+jdk/
+bt/
+fontwork/
+
+# Device diagnostics and screenshots
+bugreport/
+/*.png
+/*.zip
+
+# Local metadata
+.DS_Store

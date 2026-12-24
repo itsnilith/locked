@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="array_sort">
+        <item>Nombre</item>
+        <item>Fecha de agregación</item>
+        <item>Fecha de creación</item>
+        <item>Tamaño</item>
+    </string-array>
+    <string-array name="operate_folder">
+        <item>Renombrar</item>
+        <item>Eliminar</item>
+        <item>Restaurar</item>
+        <item>Mover</item>
+        <item>Exportar</item>
+        <item>Establecer como portada</item>
+    </string-array>
+    <string-array name="operate_folder_child_empty">
+        <item>Renombrar</item>
+        <item>Eliminar</item>
+    </string-array>
+    <string-array name="operate_hide_app">
+        <item>Abrir</item>
+        <item>Ocultar</item>
+        <item>Quitar de la lista</item>
+        <item>Crear un atajo en la pantalla de inicio</item>
+        <item>Agregar a favoritos</item>
+        <item>Información de la aplicación</item>
+    </string-array>
+    <string-array name="operate_hide_app_sort_mode">
+        <item>Abrir</item>
+        <item>Ocultar</item>
+        <item>Quitar de la lista</item>
+        <item>Crear un atajo en la pantalla de inicio</item>
+        <item>Información de la aplicación</item>
+    </string-array>
+    <string-array name="operate_hide_app_unlove">
+        <item>Abrir</item>
+        <item>Ocultar</item>
+        <item>Quitar de la lista</item>
+        <item>Crear un atajo en la pantalla de inicio</item>
+        <item>Quitar de favoritos</item>
+        <item>Información de la aplicación</item>
+    </string-array>
+    <string-array name="operate_unhide_app">
+        <item>Abrir</item>
+        <item>Desocultar</item>
+        <item>Quitar de la lista</item>
+        <item>Crear un atajo en la pantalla de inicio</item>
+        <item>Agregar a favoritos</item>
+        <item>Información de la aplicación</item>
+    </string-array>
+    <string-array name="operate_unhide_app_sort_mode">
+        <item>Abrir</item>
+        <item>Desocultar</item>
+        <item>Quitar de la lista</item>
+        <item>Crear un atajo en la pantalla de inicio</item>
+        <item>Información de la aplicación</item>
+    </string-array>
+    <string-array name="operate_unhide_app_unlove">
+        <item>Abrir</item>
+        <item>Desocultar</item>
+        <item>Quitar de la lista</item>
+        <item>Crear un atajo en la pantalla de inicio</item>
+        <item>Quitar de favoritos</item>
+        <item>Información de la aplicación</item>
+    </string-array>
+</resources>

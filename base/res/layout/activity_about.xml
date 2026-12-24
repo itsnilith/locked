@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" style="@style/root_layout">
+    <include layout="@layout/appbar_layout" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+        <LinearLayout android:orientation="vertical" android:padding="24dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/logo_iv" android:layout_width="72dp" android:layout_height="72dp" android:layout_gravity="center_horizontal" android:layout_marginTop="24dp" android:src="@drawable/ic_logo_locked" />
+            <TextView android:id="@id/version_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_horizontal" android:layout_marginTop="12dp" android:text="@string/app_version" android:textColor="@color/secondary_text" android:textSize="14sp" app:fontFamily="@font/inter_medium" android:fontFamily="@font/inter_medium" />
+            <TextView android:id="@+id/about_author_tv" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="28dp" android:padding="18dp" android:background="@drawable/locked_surface_card" android:text="@string/about_author" android:textColor="@color/itsnilith_text" android:textSize="18sp" android:fontFamily="@font/inter_semibold" />
+            <TextView android:id="@+id/about_license_tv" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:padding="18dp" android:background="@drawable/locked_surface_card" android:text="@string/locked_terms" android:textColor="@color/secondary_text" android:textSize="14sp" android:lineSpacingExtra="3dp" app:fontFamily="@font/inter_regular" android:fontFamily="@font/inter_regular" />
+            <TextView android:id="@id/copyright_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_horizontal" android:layout_marginTop="24dp" android:text="@string/copyright" android:textColor="@color/itsnilith_text_secondary" android:textSize="12sp" android:visibility="gone" />
+            <TextView android:id="@id/contact_us_tv" android:visibility="gone" android:layout_width="0dp" android:layout_height="0dp" android:text="@string/contact_us" />
+            <RelativeLayout android:id="@id/subscribe_number_group" android:visibility="gone" android:layout_width="0dp" android:layout_height="0dp">
+                <ImageView android:id="@id/subscribe_number_iv" android:layout_width="0dp" android:layout_height="0dp" />
+                <TextView android:id="@id/subscriber_tv" android:layout_width="0dp" android:layout_height="0dp" />
+            </RelativeLayout>
+            <TextView android:id="@id/version_update_tv" android:visibility="gone" android:layout_width="0dp" android:layout_height="0dp" android:text="@string/version_update" />
+            <TextView android:id="@id/suggestion_feedback_tv" android:visibility="gone" android:layout_width="0dp" android:layout_height="0dp" android:text="@string/suggestion_feedback" />
+            <LinearLayout android:id="@id/help_translate_explanation_tv" android:visibility="gone" android:layout_width="0dp" android:layout_height="0dp" />
+            <TextView android:id="@id/my_apps_tv" android:visibility="gone" android:layout_width="0dp" android:layout_height="0dp" android:text="@string/about_author" />
+            <TextView android:id="@id/android_links_tv" android:visibility="gone" android:layout_width="0dp" android:layout_height="0dp" android:text="@string/about_author" />
+            <TextView android:id="@id/user_agreement_tv" android:visibility="gone" android:layout_width="0dp" android:layout_height="0dp" />
+            <TextView android:id="@id/privacy_policy_tv" android:visibility="gone" android:layout_width="0dp" android:layout_height="0dp" />
+            <TextView android:id="@id/visit_site_btn" android:visibility="gone" android:layout_width="0dp" android:layout_height="0dp" android:text="@string/visit_site" />
+            <LinearLayout android:id="@id/user_agreement_group" android:visibility="gone" android:layout_width="0dp" android:layout_height="0dp" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

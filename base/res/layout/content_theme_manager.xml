@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <RelativeLayout android:id="@id/primary_theme_group" style="@style/common_setting_rlyt">
+            <ImageView android:id="@id/primary_theme_iv" android:background="@drawable/bg_theme_primary_color" style="@style/theme_manager_color_iv" />
+            <TextView android:text="@string/primary_color_premium" style="@style/common_setting_title_tv" />
+            <TextView android:text="@string/primary_color_explanation" android:layout_toStartOf="@id/primary_theme_iv" style="@style/common_setting_detail_tv" />
+        </RelativeLayout>
+        <View style="@style/common_setting_divider" />
+        <RelativeLayout android:id="@id/accent_theme_group" style="@style/common_setting_rlyt">
+            <ImageView android:id="@id/accent_theme_iv" android:background="@drawable/bg_theme_accent_color" style="@style/theme_manager_color_iv" />
+            <TextView android:text="@string/accent_color_premium" style="@style/common_setting_title_tv" />
+            <TextView android:text="@string/accent_color_explanation" android:layout_toStartOf="@id/accent_theme_iv" style="@style/common_setting_detail_tv" />
+        </RelativeLayout>
+        <View style="@style/common_setting_divider" />
+        <RelativeLayout android:id="@id/colored_navigation_bar_group" style="@style/common_setting_rlyt">
+            <Switch android:id="@id/colored_navigation_bar_switch" android:checked="false" style="@style/common_setting_switch" />
+            <TextView android:text="@string/colored_navigation_bar" style="@style/common_setting_title_tv" />
+            <TextView android:text="@string/colored_navigation_bar_explanation" android:layout_toStartOf="@id/colored_navigation_bar_switch" style="@style/common_setting_detail_tv" />
+        </RelativeLayout>
+        <View style="@style/common_setting_divider" />
+        <RelativeLayout android:id="@id/random_skin_group" style="@style/common_setting_rlyt">
+            <Switch android:id="@id/random_skin_switch" android:checked="false" style="@style/common_setting_switch" />
+            <TextView android:text="@string/random_skin" style="@style/common_setting_title_tv" />
+            <TextView android:text="@string/random_skin_explanation" android:layout_toStartOf="@id/random_skin_switch" style="@style/common_setting_detail_tv" />
+        </RelativeLayout>
+        <View style="@style/common_setting_divider" />
+    </LinearLayout>
+</ScrollView>

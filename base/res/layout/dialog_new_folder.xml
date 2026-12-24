@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/dialog_et_llyt"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.textfield.TextInputLayout android:id="@id/new_folder_et_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" app:hintTextAppearance="@style/TextInputLayout">
+        <com.google.android.material.textfield.TextInputEditText android:id="@id/new_folder_et" android:hint="@string/folder_name" android:textCursorDrawable="@drawable/cursor_et" style="@style/dialog_et" />
+    </com.google.android.material.textfield.TextInputLayout>
+</LinearLayout>

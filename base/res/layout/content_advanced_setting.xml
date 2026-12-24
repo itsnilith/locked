@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@id/install_defend_group" style="@style/common_setting_rlyt">
+            <Switch android:id="@id/install_defend_switch" style="@style/common_setting_switch" />
+            <TextView android:text="@string/install_defend" style="@style/common_setting_title_tv" />
+            <TextView android:text="@string/install_defend_explanation" android:layout_toStartOf="@id/install_defend_switch" style="@style/common_setting_detail_tv" />
+        </RelativeLayout>
+        <View android:id="@id/install_defend_line" style="@style/common_setting_divider" />
+        <RelativeLayout android:id="@id/screen_shoot_forbid_group" style="@style/common_setting_rlyt">
+            <Switch android:id="@id/screen_shoot_forbid_switch" style="@style/common_setting_switch" />
+            <TextView android:text="@string/screen_shoot_forbid_premium" style="@style/common_setting_title_tv" />
+            <TextView android:text="@string/screen_shoot_forbid_explanation" android:layout_toStartOf="@id/screen_shoot_forbid_switch" style="@style/common_setting_detail_tv" />
+        </RelativeLayout>
+        <View style="@style/common_setting_divider" />
+    </LinearLayout>
+</ScrollView>

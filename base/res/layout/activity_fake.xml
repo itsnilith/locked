@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/white_light" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/big_small" android:textColor="@color/primary_text_light" android:id="@id/system_tv" android:padding="@dimen/button_margin" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/decimal_system" />
+    <TextView android:textSize="30.0sp" android:textColor="@color/primary_text_light" android:gravity="center" android:layout_gravity="center" android:id="@id/input_tv" android:padding="@dimen/widget_margin" android:layout_width="fill_parent" android:layout_height="180.0dip" />
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TableLayout android:gravity="center" android:id="@id/number_keyboard_tlyt" android:background="#ff2196f3" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingStart="40.0dip" android:paddingEnd="40.0dip">
+            <include layout="@layout/keyboard_converter" />
+            <include layout="@layout/keyboard_converter" />
+            <include layout="@layout/keyboard_converter" />
+            <TableRow>
+                <ImageButton android:id="@id/revoke_btn" android:src="@mipmap/ic_action_back" style="@style/number_password_iv" />
+                <Space style="@style/number_password_space" />
+                <Button android:text="@string/_0" style="@style/number_password_tv" />
+                <Space style="@style/number_password_space" />
+                <ImageButton android:id="@id/transform_btn" android:src="@mipmap/ic_transform" style="@style/number_password_iv" />
+            </TableRow>
+        </TableLayout>
+        <View android:background="@drawable/shadow_tool_bar" android:layout_width="fill_parent" android:layout_height="4.0dip" />
+    </FrameLayout>
+</LinearLayout>

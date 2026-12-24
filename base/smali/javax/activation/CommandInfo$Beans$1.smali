@@ -1,0 +1,55 @@
+.class Ljavax/activation/CommandInfo$Beans$1;
+.super Ljava/lang/Object;
+.source "Proguard"
+
+# interfaces
+.implements Ljava/security/PrivilegedAction;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Ljavax/activation/CommandInfo$Beans;->instantiate(Ljava/lang/ClassLoader;Ljava/lang/String;)Ljava/lang/Object;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# direct methods
+.method constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public run()Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    :try_start_0
+    invoke-static {}, Ljava/lang/ClassLoader;->getSystemClassLoader()Ljava/lang/ClassLoader;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+    :try_end_0
+    .catch Ljava/lang/SecurityException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 5
+    goto :goto_0
+
+    .line 6
+    :catch_0
+    const/4 v0, 0x0
+
+    .line 7
+    :goto_0
+    return-object v0
+.end method

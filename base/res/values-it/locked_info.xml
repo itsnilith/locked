@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locked_offline">La beta funziona offline. Conserva una copia separata dei file importanti. Il recupero via email non è disponibile.</string>
+    <string name="locked_terms">Modifiche di itsnilith · AGPL-3.0-only. Il codice originale e le risorse di terzi mantengono le rispettive licenze.</string>
+    <string name="locked_skip_notice">Se salti questo passaggio e dimentichi la password, potresti perdere l’accesso ai file.</string>
+</resources>

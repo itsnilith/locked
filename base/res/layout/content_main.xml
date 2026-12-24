@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:theme="@style/Theme.AppCompat" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:gravity="center" android:id="@id/drawer_right" android:background="@color/colorCalculatorFunction" android:layout_width="20.0dip" android:layout_height="fill_parent" android:src="@mipmap/ic_arrow_left" android:elevation="4.0dip" />
+    <LinearLayout android:orientation="vertical" android:id="@id/bar_numeric_llyt" android:background="@color/colorCalculatorNumeric" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="3.0">
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+            <Button android:id="@id/number7_btn" android:text="7" style="@style/calculator_tv" />
+            <Button android:id="@id/number8_btn" android:text="8" style="@style/calculator_tv" />
+            <Button android:id="@id/number9_btn" android:text="9" style="@style/calculator_tv" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+            <Button android:id="@id/number4_btn" android:text="4" style="@style/calculator_tv" />
+            <Button android:id="@id/number5_btn" android:text="5" style="@style/calculator_tv" />
+            <Button android:id="@id/number6_btn" android:text="6" style="@style/calculator_tv" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+            <Button android:id="@id/number1_btn" android:text="1" style="@style/calculator_tv" />
+            <Button android:id="@id/number2_btn" android:text="2" style="@style/calculator_tv" />
+            <Button android:id="@id/number3_btn" android:text="3" style="@style/calculator_tv" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+            <Button android:id="@id/number0_btn" android:text="0" style="@style/calculator_tv" />
+            <Button android:id="@id/number_dot_btn" android:text="." style="@style/calculator_tv" />
+            <Button android:id="@id/number_equal_btn" android:text="=" style="@style/calculator_tv" />
+        </LinearLayout>
+    </LinearLayout>
+    <View android:background="#ff707070" android:layout_width="0.5dip" android:layout_height="fill_parent" />
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0px" android:layout_height="fill_parent" android:layout_weight="1.0">
+        <FrameLayout android:id="@id/delete" android:background="@color/colorCalculatorOperator" android:layout_width="fill_parent" android:layout_height="wrap_content" android:foreground="?selectableItemBackgroundBorderless">
+            <TextView android:textSize="24.0sp" android:textColor="@color/colorWhite" android:layout_gravity="center" android:id="@id/delete_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DEL" android:fontFamily="@font/inter_regular" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/colorWhite" android:layout_gravity="right" android:id="@id/clr_tv" android:paddingTop="6.0dip" android:paddingRight="12.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="CLR" />
+        </FrameLayout>
+        <GridView android:id="@id/bar_operator" android:background="@color/colorCalculatorOperator" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:listSelector="?selectableItemBackgroundBorderless" />
+    </LinearLayout>
+</LinearLayout>

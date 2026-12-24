@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" style="@style/root_layout"
+  xmlns:android="http://schemas.android.com/apk/res/android" android:background="@color/itsnilith_surface">
+    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_tutorial_browser" />
+    <TextView android:textSize="27.0sp" android:textColor="@color/itsnilith_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="110.0dip" android:text="@string/privacy_browser" />
+    <TextView android:textSize="@dimen/big_small2" android:textColor="@color/itsnilith_text" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:text="@string/intro_msg_privacy_browser" android:layout_marginStart="60.0dip" android:layout_marginEnd="60.0dip" />
+</LinearLayout>

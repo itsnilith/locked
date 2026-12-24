@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@id/alter_mock_space_gesture_password" android:orderInCategory="100" android:title="@string/alter_mock_space_pattern_password" app:showAsAction="never" />
+    <item android:id="@id/alter_mock_space_number_password" android:orderInCategory="200" android:title="@string/alter_mock_space_number_password" app:showAsAction="never" />
+</menu>

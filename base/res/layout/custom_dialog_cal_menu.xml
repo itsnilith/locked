@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/background" android:background="@drawable/bg_my_dialog_light" style="@style/custom_dialog_group"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textColor="@color/secondary_text_light" android:id="@id/title_tv" android:text="@string/calculator" style="@style/custom_dialog_title" />
+    <TextView android:textColor="@color/primary_text_light" android:id="@id/theme_manager_cal_tv" android:text="@string/dark_theme" style="@style/custom_dialog_content" />
+    <TextView android:textColor="@color/primary_text_light" android:id="@id/contact_us_tv" android:text="@string/contact_us" style="@style/custom_dialog_content2" />
+</LinearLayout>

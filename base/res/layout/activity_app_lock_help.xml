@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout style="@style/root_layout"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/appbar_layout" />
+    <ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <LinearLayout android:orientation="vertical" android:padding="@dimen/parent_margin" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/big_small" android:textColor="@color/primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/app_lock_help_part1" />
+            <TextView android:textSize="@dimen/big_small" android:textColor="@color/capture" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/widget_margin" android:text="@string/app_lock_help_part2" />
+            <TextView android:textSize="@dimen/big_small" android:textColor="@color/primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/widget_margin" android:text="@string/app_lock_help_part3" />
+            <TextView android:textSize="@dimen/big_small" android:textColor="@color/primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/app_lock_help_part4" android:layout_marginStart="10.0dip" />
+            <TextView android:textSize="@dimen/big_small" android:textColor="@color/primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/app_lock_help_part5" android:layout_marginStart="10.0dip" />
+            <Button android:layout_marginTop="30.0dip" android:text="@string/roger" style="@style/common_button" />
+        </LinearLayout>
+    </ScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

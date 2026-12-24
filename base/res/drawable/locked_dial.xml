@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="144dp" android:height="144dp" android:viewportWidth="144" android:viewportHeight="144">
+    <path android:pathData="M72,4a68,68 0,1 0,0 136a68,68 0,1 0,0 -136" android:fillColor="@color/primary_text" />
+    <path android:pathData="M72,22a50,50 0,1 0,0 100a50,50 0,1 0,0 -100" android:fillColor="@color/itsnilith_surface" />
+    <path android:pathData="M72.00,17.00L72.00,10.00" android:fillColor="@android:color/transparent" android:strokeColor="@color/itsnilith_surface" android:strokeWidth="1.6" />
+    <path android:pathData="M82.07,14.88L82.77,10.94" android:fillColor="@android:color/transparent" android:strokeColor="@color/itsnilith_surface" android:strokeWidth="1.6" />
+    <path android:pathData="M91.84,17.50L93.21,13.74" android:fillColor="@android:color/transparent" android:strokeColor="@color/itsnilith_surface" android:strokeWidth="1.6" />
+    <path android:pathData="M99.50,24.37L103.00,18.31" android:fillColor="@android:color/transparent" android:strokeColor="@color/itsnilith_surface" android:strokeWidth="1.6" />
+    <path android:pathData="M109.28,27.57L111.85,24.51" android:fillColor="@android:color/transparent" android:strokeColor="@color/itsnilith_surface" android:strokeWidth="1.6" />
+    <path android:pathData="M116.43,34.72L119.49,32.15" android:fillColor="@android:color/transparent" android:strokeColor="@color/itsnilith_surface" android:strokeWidth="1.6" />
+    <path android:pathData="M119.63,44.50L125.69,41.00" android:fillColor="@android:color/transparent" android:strokeColor="@color/itsnilith_surface" android:strokeWidth="1.6" />
+    <path android:pathData="M126.50,52.16L130.26,50.79" android:fillColor="@android:color/transparent" android:strokeColor="@color/itsnilith_surface" android:strokeWidth="1.6" />
+    <path android:pathData="M129.12,61.93L133.06,61.23" android:fillColor="@android:color/transparent" android:strokeColor="@color/itsnilith_surface" android:strokeWidth="1.6" />
+    <path android:pathData="M127.00,72.00L134.00,72.00" android:fillColor="@android:color/transparent" android:strokeColor="@color/itsnilith_surface" android:strokeWidth="1.6" />
+    <path android:pathData="M129.12,82.07L133.06,82.77" android:fillColor="@android:color/transparent" android:strokeColor="@color/itsnilith_surface" android:strokeWidth="1.6" />
+    <path android:pathData="M126.50,91.84L130.26,93.21" android:fillColor="@android:color/transparent" android:strokeColor="@color/itsnilith_surface" android:strokeWidth="1.6" />
+    <path android:pathData="M119.63,99.50L125.69,103.00" android:fillColor="@android:color/transparent" android:strokeColor="@color/itsnilith_surface" android:strokeWidth="1.6" />
+    <path android:pathData="M116.43,109.28L119.49,111.85" android:fillColor="@android:color/transparent" android:strokeColor="@color/itsnilith_surface" android:strokeWidth="1.6" />
+    <path android:pathData="M109.28,116.43L111.85,119.49" android:fillColor="@android:color/transparent" android:strokeColor="@color/itsnilith_surface" android:strokeWidth="1.6" />
+    <path android:pathData="M99.50,119.63L103.00,125.69" android:fillColor="@android:color/transparent" android:strokeColor="@color/itsnilith_surface" android:strokeWidth="1.6" />
+    <path android:pathData="M91.84,126.50L93.21,130.26" android:fillColor="@android:color/transparent" android:strokeColor="@color/itsnilith_surface" android:strokeWidth="1.6" />
+    <path android:pathData="M82.07,129.12L82.77,133.06" android:fillColor="@android:color/transparent" android:strokeColor="@color/itsnilith_surface" android:strokeWidth="1.6" />
+    <path android:pathData="M72.00,127.00L72.00,134.00" android:fillColor="@android:color/transparent" android:strokeColor="@color/itsnilith_surface" android:strokeWidth="1.6" />
+    <path android:pathData="M61.93,129.12L61.23,133.06" android:fillColor="@android:color/transparent" android:strokeColor="@color/itsnilith_surface" android:strokeWidth="1.6" />
+    <path android:pathData="M52.16,126.50L50.79,130.26" android:fillColor="@android:color/transparent" android:strokeColor="@color/itsnilith_surface" android:strokeWidth="1.6" />
+    <path android:pathData="M44.50,119.63L41.00,125.69" android:fillColor="@android:color/transparent" android:strokeColor="@color/itsnilith_surface" android:strokeWidth="1.6" />
+    <path android:pathData="M34.72,116.43L32.15,119.49" android:fillColor="@android:color/transparent" android:strokeColor="@color/itsnilith_surface" android:strokeWidth="1.6" />
+    <path android:pathData="M27.57,109.28L24.51,111.85" android:fillColor="@android:color/transparent" android:strokeColor="@color/itsnilith_surface" android:strokeWidth="1.6" />
+    <path android:pathData="M24.37,99.50L18.31,103.00" android:fillColor="@android:color/transparent" android:strokeColor="@color/itsnilith_surface" android:strokeWidth="1.6" />
+    <path android:pathData="M17.50,91.84L13.74,93.21" android:fillColor="@android:color/transparent" android:strokeColor="@color/itsnilith_surface" android:strokeWidth="1.6" />
+    <path android:pathData="M14.88,82.07L10.94,82.77" android:fillColor="@android:color/transparent" android:strokeColor="@color/itsnilith_surface" android:strokeWidth="1.6" />
+    <path android:pathData="M17.00,72.00L10.00,72.00" android:fillColor="@android:color/transparent" android:strokeColor="@color/itsnilith_surface" android:strokeWidth="1.6" />
+    <path android:pathData="M14.88,61.93L10.94,61.23" android:fillColor="@android:color/transparent" android:strokeColor="@color/itsnilith_surface" android:strokeWidth="1.6" />
+    <path android:pathData="M17.50,52.16L13.74,50.79" android:fillColor="@android:color/transparent" android:strokeColor="@color/itsnilith_surface" android:strokeWidth="1.6" />
+    <path android:pathData="M24.37,44.50L18.31,41.00" android:fillColor="@android:color/transparent" android:strokeColor="@color/itsnilith_surface" android:strokeWidth="1.6" />
+    <path android:pathData="M27.57,34.72L24.51,32.15" android:fillColor="@android:color/transparent" android:strokeColor="@color/itsnilith_surface" android:strokeWidth="1.6" />
+    <path android:pathData="M34.72,27.57L32.15,24.51" android:fillColor="@android:color/transparent" android:strokeColor="@color/itsnilith_surface" android:strokeWidth="1.6" />
+    <path android:pathData="M44.50,24.37L41.00,18.31" android:fillColor="@android:color/transparent" android:strokeColor="@color/itsnilith_surface" android:strokeWidth="1.6" />
+    <path android:pathData="M52.16,17.50L50.79,13.74" android:fillColor="@android:color/transparent" android:strokeColor="@color/itsnilith_surface" android:strokeWidth="1.6" />
+    <path android:pathData="M61.93,14.88L61.23,10.94" android:fillColor="@android:color/transparent" android:strokeColor="@color/itsnilith_surface" android:strokeWidth="1.6" />
+    <path android:pathData="M72,33a39,39 0,1 0,0 78a39,39 0,1 0,0 -78" android:fillColor="@color/primary_text" />
+    <path android:pathData="M72,60a12,12 0,1 0,0 24a12,12 0,1 0,0 -24" android:fillColor="@color/itsnilith_surface" />
+    <path android:pathData="M90,40l14,14 -21,7z" android:fillColor="@color/locked_action" />
+</vector>

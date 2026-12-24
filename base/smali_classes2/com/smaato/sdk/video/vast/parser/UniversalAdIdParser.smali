@@ -1,0 +1,237 @@
+.class public Lcom/smaato/sdk/video/vast/parser/UniversalAdIdParser;
+.super Ljava/lang/Object;
+.source "Proguard"
+
+# interfaces
+.implements Lcom/smaato/sdk/video/vast/parser/XmlClassParser;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Lcom/smaato/sdk/video/vast/parser/XmlClassParser<",
+        "Lcom/smaato/sdk/video/vast/model/UniversalAdId;",
+        ">;"
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static synthetic Wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww(Ljava/util/List;Ljava/lang/Exception;)V
+    .locals 0
+
+    invoke-static {p0, p1}, Lcom/smaato/sdk/video/vast/parser/UniversalAdIdParser;->lambda$parse$0(Ljava/util/List;Ljava/lang/Exception;)V
+
+    return-void
+.end method
+
+.method private static synthetic lambda$parse$0(Ljava/util/List;Ljava/lang/Exception;)V
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/Exception;
+
+    .line 2
+    .line 3
+    const-string v1, "Unable to parse UniversalAdId value"
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1, p1}, Ljava/lang/Exception;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    .line 6
+    .line 7
+    .line 8
+    const-string p1, "UniversalAdId"
+
+    .line 9
+    .line 10
+    invoke-static {p1, v0}, Lcom/smaato/sdk/video/vast/parser/ParseError;->buildFrom(Ljava/lang/String;Ljava/lang/Exception;)Lcom/smaato/sdk/video/vast/parser/ParseError;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p1
+
+    .line 14
+    invoke-interface {p0, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    .line 15
+    .line 16
+    .line 17
+    return-void
+.end method
+
+
+# virtual methods
+.method public parse(Lcom/smaato/sdk/video/vast/parser/RegistryXmlParser;)Lcom/smaato/sdk/video/vast/parser/ParseResult;
+    .locals 5
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/smaato/sdk/video/vast/parser/RegistryXmlParser;",
+            ")",
+            "Lcom/smaato/sdk/video/vast/parser/ParseResult<",
+            "Lcom/smaato/sdk/video/vast/model/UniversalAdId;",
+            ">;"
+        }
+    .end annotation
+
+    .line 1
+    new-instance v0, Lcom/smaato/sdk/video/vast/model/UniversalAdId$Builder;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lcom/smaato/sdk/video/vast/model/UniversalAdId$Builder;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    new-instance v1, Ljava/util/ArrayList;
+
+    .line 7
+    .line 8
+    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
+
+    .line 9
+    .line 10
+    .line 11
+    new-instance v2, Ld32;
+
+    .line 12
+    .line 13
+    invoke-direct {v2, v0}, Ld32;-><init>(Lcom/smaato/sdk/video/vast/model/UniversalAdId$Builder;)V
+
+    .line 14
+    .line 15
+    .line 16
+    new-instance v3, LWWwwwwwwwwwwwwwwwwwwwwwwwwwwwvvv;
+
+    .line 17
+    .line 18
+    invoke-direct {v3, v1}, LWWwwwwwwwwwwwwwwwwwwwwwwwwwwwvvv;-><init>(Ljava/util/List;)V
+
+    .line 19
+    .line 20
+    .line 21
+    const-string v4, "idRegistry"
+
+    .line 22
+    .line 23
+    invoke-virtual {p1, v4, v2, v3}, Lcom/smaato/sdk/video/vast/parser/RegistryXmlParser;->parseStringAttribute(Ljava/lang/String;Lcom/smaato/sdk/core/util/fi/Consumer;Lcom/smaato/sdk/core/util/fi/Consumer;)Lcom/smaato/sdk/video/vast/parser/RegistryXmlParser;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object p1
+
+    .line 27
+    new-instance v2, Le32;
+
+    .line 28
+    .line 29
+    invoke-direct {v2, v0}, Le32;-><init>(Lcom/smaato/sdk/video/vast/model/UniversalAdId$Builder;)V
+
+    .line 30
+    .line 31
+    .line 32
+    new-instance v3, LWWwwwwwwwwwwwwwwwwwwwwwwwwwwwvvv;
+
+    .line 33
+    .line 34
+    invoke-direct {v3, v1}, LWWwwwwwwwwwwwwwwwwwwwwwwwwwwwvvv;-><init>(Ljava/util/List;)V
+
+    .line 35
+    .line 36
+    .line 37
+    const-string v4, "idValue"
+
+    .line 38
+    .line 39
+    invoke-virtual {p1, v4, v2, v3}, Lcom/smaato/sdk/video/vast/parser/RegistryXmlParser;->parseStringAttribute(Ljava/lang/String;Lcom/smaato/sdk/core/util/fi/Consumer;Lcom/smaato/sdk/core/util/fi/Consumer;)Lcom/smaato/sdk/video/vast/parser/RegistryXmlParser;
+
+    .line 40
+    .line 41
+    .line 42
+    move-result-object p1
+
+    .line 43
+    new-instance v2, Lf32;
+
+    .line 44
+    .line 45
+    invoke-direct {v2, v0}, Lf32;-><init>(Lcom/smaato/sdk/video/vast/model/UniversalAdId$Builder;)V
+
+    .line 46
+    .line 47
+    .line 48
+    new-instance v3, Lg32;
+
+    .line 49
+    .line 50
+    invoke-direct {v3, v1}, Lg32;-><init>(Ljava/util/List;)V
+
+    .line 51
+    .line 52
+    .line 53
+    invoke-virtual {p1, v2, v3}, Lcom/smaato/sdk/video/vast/parser/RegistryXmlParser;->parseString(Lcom/smaato/sdk/core/util/fi/Consumer;Lcom/smaato/sdk/core/util/fi/Consumer;)Lcom/smaato/sdk/video/vast/parser/RegistryXmlParser;
+
+    .line 54
+    .line 55
+    .line 56
+    new-instance p1, Lcom/smaato/sdk/video/vast/parser/ParseResult$Builder;
+
+    .line 57
+    .line 58
+    invoke-direct {p1}, Lcom/smaato/sdk/video/vast/parser/ParseResult$Builder;-><init>()V
+
+    .line 59
+    .line 60
+    .line 61
+    invoke-virtual {v0}, Lcom/smaato/sdk/video/vast/model/UniversalAdId$Builder;->build()Lcom/smaato/sdk/video/vast/model/UniversalAdId;
+
+    .line 62
+    .line 63
+    .line 64
+    move-result-object v0
+
+    .line 65
+    invoke-virtual {p1, v0}, Lcom/smaato/sdk/video/vast/parser/ParseResult$Builder;->setResult(Ljava/lang/Object;)Lcom/smaato/sdk/video/vast/parser/ParseResult$Builder;
+
+    .line 66
+    .line 67
+    .line 68
+    move-result-object p1
+
+    .line 69
+    invoke-virtual {p1, v1}, Lcom/smaato/sdk/video/vast/parser/ParseResult$Builder;->setErrors(Ljava/util/List;)Lcom/smaato/sdk/video/vast/parser/ParseResult$Builder;
+
+    .line 70
+    .line 71
+    .line 72
+    move-result-object p1
+
+    .line 73
+    invoke-virtual {p1}, Lcom/smaato/sdk/video/vast/parser/ParseResult$Builder;->build()Lcom/smaato/sdk/video/vast/parser/ParseResult;
+
+    .line 74
+    .line 75
+    .line 76
+    move-result-object p1
+
+    .line 77
+    return-object p1
+.end method

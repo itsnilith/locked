@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/root_layout"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/appbar_layout" />
+    <ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:padding="15.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/medium" android:textColor="@color/primary_text" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="25.0dip" android:text="@string/please_choose_a_mode" />
+            <LinearLayout android:orientation="vertical" android:id="@id/calculator_mode_group" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="40.0dip">
+                    <ImageView android:layout_width="53.0dip" android:layout_height="53.0dip" android:src="@mipmap/ic_locked_cal1" />
+                    <TextView android:textSize="@dimen/medium" android:textColor="@color/primary_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/calculator_mode" android:layout_marginStart="20.0dip" />
+                </LinearLayout>
+                <TextView android:textSize="@dimen/small" android:textColor="@color/secondary_text" android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:text="@string/calculator_mode_explanation" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/native_mode_group" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="40.0dip">
+                    <ImageView android:layout_width="53.0dip" android:layout_height="53.0dip" android:src="@mipmap/ic_launcher_locked" />
+                    <TextView android:textSize="@dimen/medium" android:textColor="@color/primary_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/native_mode" android:layout_marginStart="20.0dip" />
+                </LinearLayout>
+                <TextView android:textSize="@dimen/small" android:textColor="@color/secondary_text" android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:text="@string/native_mode_explanation" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

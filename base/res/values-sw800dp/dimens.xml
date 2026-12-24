@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="gesture_height">550.0dip</dimen>
+    <dimen name="intruder_shoot_height">400.0dip</dimen>
+    <dimen name="number_item_height">120.0dip</dimen>
+    <dimen name="photo_cover_height">400.0dip</dimen>
+    <dimen name="safebox_item_height">260.0dip</dimen>
+    <dimen name="safebox_item_height2">330.0dip</dimen>
+</resources>

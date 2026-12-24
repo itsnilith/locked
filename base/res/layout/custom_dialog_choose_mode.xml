@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout style="@style/custom_dialog_group2"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/title_tv" android:text="@string/choose_mode" style="@style/custom_dialog_title" />
+    <TextView android:gravity="center" android:id="@id/title_msg_tv" android:layout_marginTop="0.0dip" android:text="@string/chosen_mode_title" android:paddingStart="15.0dip" android:paddingEnd="15.0dip" style="@style/custom_dialog_content" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip">
+        <ImageView android:id="@id/mode_iv" android:layout_width="53.0dip" android:layout_height="53.0dip" android:src="@mipmap/ic_locked_cal1" />
+        <TextView android:textSize="@dimen/popup_title" android:textColor="@color/primary_text" android:id="@id/mode_tv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/calculator_mode" android:layout_marginStart="20.0dip" />
+    </LinearLayout>
+    <TextView android:gravity="center" android:id="@id/notice_tv" android:layout_marginTop="0.0dip" android:text="@string/chosen_mode_notice_msg" android:paddingStart="15.0dip" android:paddingEnd="15.0dip" style="@style/custom_dialog_content" />
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:id="@id/got_it_tv" android:text="@string/roger" android:layout_alignParentEnd="true" style="@style/custom_dialog_btn2" />
+    </RelativeLayout>
+</LinearLayout>

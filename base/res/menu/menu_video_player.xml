@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@mipmap/ic_action_restore" android:id="@id/restore" android:orderInCategory="1" android:title="@string/decrypt_restore" app:showAsAction="always" />
+    <item android:icon="@mipmap/ic_action_slide" android:id="@id/slide" android:visible="false" android:orderInCategory="2" android:title="@string/slide" app:showAsAction="always" />
+    <item android:id="@id/delete" android:orderInCategory="4" android:title="@string/delete" app:showAsAction="never" />
+    <item android:id="@id/move" android:orderInCategory="5" android:title="@string/move" app:showAsAction="never" />
+    <item android:id="@id/export" android:orderInCategory="6" android:title="@string/export" app:showAsAction="never" />
+    <item android:id="@id/detail" android:orderInCategory="9" android:title="@string/detail" app:showAsAction="never" />
+    <item android:id="@id/set_cover" android:orderInCategory="11" android:title="@string/set_cover" app:showAsAction="never" />
+    <item android:id="@id/share" android:orderInCategory="12" android:title="@string/share" app:showAsAction="never" />
+</menu>

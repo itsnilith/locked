@@ -1,0 +1,1282 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="Answer">Answer</string>
+    <string name="Immediately">Instant</string>
+    <string name="Information">Very Important</string>
+    <string name="_0">0</string>
+    <string name="a_cancel">Cancel</string>
+    <string name="a_install">Install</string>
+    <string name="a_new_user">A new user?</string>
+    <string name="a_no">No</string>
+    <string name="a_sure">OK</string>
+    <string name="a_uninstall">Uninstall</string>
+    <string name="a_yes">Yes</string>
+    <string name="abc_action_bar_home_description">Navegar para a página inicial</string>
+    <string name="abc_action_bar_up_description">Navegar para cima</string>
+    <string name="abc_action_menu_overflow_description">Mais opções</string>
+    <string name="abc_action_mode_done">Concluído</string>
+    <string name="abc_activity_chooser_view_see_all">Ver tudo</string>
+    <string name="abc_activitychooserview_choose_application">Selecionar um app</string>
+    <string name="abc_capital_off">DESATIVADO</string>
+    <string name="abc_capital_on">ATIVADO</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">delete</string>
+    <string name="abc_menu_enter_shortcut_label">enter</string>
+    <string name="abc_menu_function_shortcut_label">Function+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">espaço</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menu+</string>
+    <string name="abc_search_hint">Pesquisar…</string>
+    <string name="abc_searchview_description_clear">Limpar consulta</string>
+    <string name="abc_searchview_description_query">Consulta de pesquisa</string>
+    <string name="abc_searchview_description_search">Pesquisar</string>
+    <string name="abc_searchview_description_submit">Enviar consulta</string>
+    <string name="abc_searchview_description_voice">Pesquisa por voz</string>
+    <string name="abc_shareactionprovider_share_with">Compartilhar com</string>
+    <string name="abc_shareactionprovider_share_with_application">Compartilhar com %s</string>
+    <string name="abc_toolbar_collapse_description">Recolher</string>
+    <string name="about">About</string>
+    <string name="accent_color">Accent Color</string>
+    <string name="accent_color_explanation">Set the accent color of your custom theme</string>
+    <string name="accent_color_premium">Accent Color</string>
+    <string name="accessibility_abnormal">Accessibility Abnormal</string>
+    <string name="accessibility_abnormal_msg">"Found the accessibility switch was turned off accidentally, the following features may not work normally： 
+
+\"App Lock\"、\"Install/Uninstall Defend\" 
+
+Please turn on the accessibility switch and add Locked to the lock screen cleanup whitelist and do not clean up the app and allow the app auto-launch. 
+※Turn off the setting switch for the corresponding feature, this prompt will no longer appear."</string>
+    <string name="accessibility_service_description">"Please enable the button on the top right. 
+
+After enable the service, you can: 
+1.Use \"App Lock\" feature normally. 
+2.Monitor the behavior of the install/uninstall app maliciously. 
+3.Launching Locked from Dialer will be more stable. 
+We never use it to collect any personal information! 
+ 
+To ensure your stable use, please add Locked to the lock screen cleanup whitelist and do not clean up the app and allow the app auto-launch."</string>
+    <string name="account_abnormal">Account Abnormal</string>
+    <string name="account_already_bind">The account has been bound with another device, please unbind first.</string>
+    <string name="account_email">Linked Email</string>
+    <string name="account_expenses_success">Your account have been recharged successfully.</string>
+    <string name="account_info">Account Info</string>
+    <string name="account_invalid">Abnormality of your account has been detected. This account has been downgraded to a regular account. If you have any objection please contact us!</string>
+    <string name="account_or_password_incorrect">Account or password is invalid</string>
+    <string name="account_password">Account password</string>
+    <string name="account_status">Account Status</string>
+    <string name="account_update_success">You have upgraded to a premium account successfully.</string>
+    <string name="add_app">Add App</string>
+    <string name="add_bookmark">Add Bookmark</string>
+    <string name="add_files_by_share">Add Files by Sharing</string>
+    <string name="add_files_by_share_msg">Files can be added into Locked in batches by sharing in the gallery or the file browser.</string>
+    <string name="add_note">New Note</string>
+    <string name="add_picture">Add Images</string>
+    <string name="add_time">Added Time：</string>
+    <string name="add_to_vault">Add to Vault</string>
+    <string name="added_a_bookmark">Added a bookmark.</string>
+    <string name="address_already_copied">The url has been copied to the clipboard.</string>
+    <string name="advanced_account">Premium</string>
+    <string name="advanced_account_about_to_expired_msg">Your premium period is valid for %1$d day(s) remaining, recharge now?</string>
+    <string name="advanced_account_expired">Premium Expired</string>
+    <string name="advanced_account_expired_msg">Your premium account has expired, recharge now?</string>
+    <string name="advanced_account_function">This is a Premium Feature</string>
+    <string name="advanced_account_function_msg">Upgrade to a premium account to use this feature and other premium features.</string>
+    <string name="advanced_setting">Advanced</string>
+    <string name="advice">FEEDBACK</string>
+    <string name="after_exit_app">After Exiting Locked</string>
+    <string name="after_lock">You have been locked out from unlocking the app. Please try again in %1$s minutes.</string>
+    <string name="after_lock_one_minute">You have been locked out from unlocking the app. Please try again in 1 minute.</string>
+    <string name="after_lock_one_second">You have been locked out from unlocking the app. Please try again in 1 second.</string>
+    <string name="after_lock_second">You have been locked out from unlocking the app. Please try again in %1$s seconds.</string>
+    <string name="after_unlock_update_account">As the Locked has not been unlocked, please unlock and then upgrade the account.</string>
+    <string name="alipay">Alipay</string>
+    <string name="all_encrypted_files_export">All encrypted files (except files in the Recycle Bin) will be decrypted and exported to the path Locked/Export in the device root directory. Are you sure to export?</string>
+    <string name="all_encrypted_files_restore">All encrypted files (except files in the Recycle Bin) will be decrypted and restored to the original path. Are you sure to restore?</string>
+    <string name="allow_fingerprint_unlock_fake">Allow Entry by Fingerprint (Premium)</string>
+    <string name="allow_fingerprint_unlock_fake_explanation">Fingerprint is allowed to enter the Locked from Calculator</string>
+    <string name="already_copy_result">Copy operation results</string>
+    <string name="already_expired">Expired</string>
+    <string name="already_lifelong_account">You are already a \"Lifetime\" account!</string>
+    <string name="already_new_version">Checking, please wait…</string>
+    <string name="already_open">ON</string>
+    <string name="already_pay"><u>Already Purchased?</u></string>
+    <string name="already_pay_this_produce">You have already purchased this item without having to buy it again.</string>
+    <string name="already_register">Already have an account?</string>
+    <string name="already_verify">Verified</string>
+    <string name="alter_gesture_password">Change Unlock Pattern</string>
+    <string name="alter_login_password">Change Login Password</string>
+    <string name="alter_mock_space_number_password">Change Fake PIN</string>
+    <string name="alter_mock_space_pattern_password">Change Fake Pattern</string>
+    <string name="alter_note">Edit Note</string>
+    <string name="alter_number_password">Change Unlock PIN</string>
+    <string name="alter_open_number">Change Launcher Number</string>
+    <string name="alter_success">Settings updated successfully</string>
+    <string name="always_use_first">Always Use the First One</string>
+    <string name="answer">Answer   </string>
+    <string name="answer_error">Wrong answer.</string>
+    <string name="anti_lost_notes_msg">To make sure your files are never lost, please read \"Files Anti-Lost Notes\".</string>
+    <string name="app_already_stop">Unfortunately, \"%1$s\" has stopped.</string>
+    <string name="app_already_stop_mock">Unfortunately, \"xxx\" has stopped.</string>
+    <string name="app_hide">App Hide</string>
+    <string name="app_hide_setting">App Hide</string>
+    <string name="app_intro_done_button">PRONTO</string>
+    <string name="app_intro_skip_button">PULAR</string>
+    <string name="app_list">App List</string>
+    <string name="app_lock">App Lock</string>
+    <string name="app_lock_fake">Lock Disguise</string>
+    <string name="app_lock_fake_explanation">Show a fake force stop dialog to prevent others trying to break through</string>
+    <string name="app_lock_fake_introduce">Long press the \"OK\" button.</string>
+    <string name="app_lock_fake_premium">Lock Disguise (Premium)</string>
+    <string name="app_lock_help_part1">\"App Lock\" is through the accessibility to lock the Apps, you need to ensure that the accessibility switch is turned on and keep the background running.</string>
+    <string name="app_lock_help_part2">"The accessibility feature switch may be turned off unexpectedly, please turn on the accessibility feature switch. 
+If you reopen the Accessibility switch, it still does not work, try exiting the app and restarting it. If you try the above method, still did not solve the problem, you need to restart your device. 
+
+In order to \"App Lock\" feature is stable, it is recommended to do the following:"</string>
+    <string name="app_lock_help_part3">EMUI：</string>
+    <string name="app_lock_help_part4">"
+『Protected Apps』 
+1.Open Settings 
+2.Tap Battery 
+3.Tap Lock screen cleanup 
+4.Find Locked, set don't close"</string>
+    <string name="app_lock_help_part5">"
+『App auto-launch』 
+1.Open Settings 
+2.Tap Apps 
+3.Find Locked 
+4.Tap Permissions 
+5.Tap Set individual permissions 
+6.Open App auto-launch"</string>
+    <string name="app_lock_mechanism">Lock Option</string>
+    <string name="app_lock_mechanism_10seconds">Lock after 10 seconds</string>
+    <string name="app_lock_mechanism_1minute">Lock after 1 minute</string>
+    <string name="app_lock_mechanism_30seconds">Lock after 30 seconds</string>
+    <string name="app_lock_mechanism_always">Lock every time when you start an app</string>
+    <string name="app_lock_mechanism_explanation">After screen is locked</string>
+    <string name="app_lock_mechanism_screen_off">After screen is locked</string>
+    <string name="app_lock_open_success">Lock Disguise has been enabled.</string>
+    <string name="app_lock_setting">App Lock</string>
+    <string name="app_package_name">App package name</string>
+    <string name="app_privacy_policy"><b>Privacy Policy</b></string>
+    <string name="app_restore_path">Your device root directory/Locked/Restore</string>
+    <string name="app_user_agreement"><b>Terms of Service</b></string>
+    <string name="app_version">v%1$s</string>
+    <string name="asc">Asc</string>
+    <string name="audio">Audio</string>
+    <string name="authenticate_fingerprinter_abnormal">Fingerprint recognition is abnormal!</string>
+    <string name="authenticate_fingerprinter_disabled">Fingerprint suspended. Try again later.</string>
+    <string name="auto">Auto</string>
+    <string name="auto_hide_condition">Auto-hide Condition</string>
+    <string name="auto_hide_condition_extension">After unhide, automatically hidden timing</string>
+    <string name="auto_unbind_msg">Considering that the device was forgotten to be unbound before the flashing device or the phone was damaged or lost, etc., each account can be unbound 3 times unconditionally. After this number of times, it will no longer provide unbinding services. Number of remaining solvable: %1$d</string>
+    <string name="auto_unbind_msg_downgrade">Your unconditional unbind number (3 times) has been used up. Please unbind the old device first. If you continue to unbind, your account will be downgraded to a normal account. Are you sure to unbind?</string>
+    <string name="back">Back</string>
+    <string name="back_directory">Parent folder</string>
+    <string name="back_directory_c">..</string>
+    <string name="backup">Back up</string>
+    <string name="backup_files_regular">• Please backup your encrypted data regularly to avoid data loss caused by lost phone or encrypted files were deleted by clean tools.</string>
+    <string name="backup_more_than_2gb">Automatic backup only supports encrypted files of size less than 2GB. When over 2GB, please backup manually. For backup method, please refer to Device Migration.</string>
+    <string name="backup_success">Back up successful, it is recommended to upload the backup file to the network disk for synchronization.</string>
+    <string name="backuping">"Processing… 
+
+This may take a few minutes. Please DO NOT power off the phone or use other applications."</string>
+    <string name="bargain_sale_content_text">Now upgrade to a premium account, on sale…</string>
+    <string name="bargain_sale_msg">The Lifetime plans are on sale, the event will end soon!!</string>
+    <string name="bargain_sale_title">Discount</string>
+    <string name="before_day">"%d  day(s) ago"</string>
+    <string name="before_half_hour">half an hour ago</string>
+    <string name="before_hour">"%d  hour(s) ago"</string>
+    <string name="before_month">"%d  month(s) ago"</string>
+    <string name="before_year">"%d  year(s) ago"</string>
+    <string name="binary_system">Binary</string>
+    <string name="black_hole_intruduce">BlackHole can freeze the apps you rarely used, and hide the apps that you do not want others to see.</string>
+    <string name="bottom">Bottom</string>
+    <string name="brightness_down">Brightness Down</string>
+    <string name="brightness_up">Brightness Up</string>
+    <string name="browser">Browser</string>
+    <string name="busy_retry_later">Try again.</string>
+    <string name="calculator_mode">Calculator Mode</string>
+    <string name="calculator_mode_explanation">Disguise your Vault as a native Calculator. Calculator interface will be used for getting into the vault. The icon and the apps name will be the same as a default Calculator, so it will be difficult to find out that you use a secret safe. Preferred mode for most of users</string>
+    <string name="camera">Camera</string>
+    <string name="can_not_find_file_path">Unable to get file path.</string>
+    <string name="can_not_open">Error, can not open the settings.</string>
+    <string name="can_not_open_need_manually">Can not open the settings, please open it manually.</string>
+    <string name="can_not_reset_password_in_future">"You can't reset password if skip it. Are you sure to skip?"</string>
+    <string name="can_not_reset_security_question">"You can't reset password because you haven't set security question."</string>
+    <string name="can_not_use_function_msg">Sorry, this feature does not support less than 6.0 system device.</string>
+    <string name="can_success">Cancel successful.</string>
+    <string name="cancel">CANCEL</string>
+    <string name="cancel_device_admin">Cancel Device Administrator</string>
+    <string name="cancel_device_admin_msg">After clicking \"OK\", the Device Administrator will be automatically released. Please make sure all apps are unhidden before canceling.</string>
+    <string name="cancel_grant_request_sd_msg">Cancel granting Locked to operate files in SD card, when the file is encrypted, the original file will not be automatically deleted, you need to manually delete the original file.</string>
+    <string name="capture">Take Photo</string>
+    <string name="capture_encrypt_to_vault_success">The picture has been successfully encrypted to the vault.</string>
+    <string name="change_application_icon">Change Calculator Icon</string>
+    <string name="change_application_icon_explanation">Choose the Calculator icon</string>
+    <string name="change_data_completed_msg">The migration of encrypted data has been completed. If no data is displayed, please log out and log in again.</string>
+    <string name="change_device">Device Migration</string>
+    <string name="change_device_msg">"Migrate files from old device to new device. 
+
+Option 1 (recommend): 
+Backup: 
+Copy the .locked_vault folder in the device root directory (Its a hidden folder, you need to enable the option to see hidden files to be able to see it) to your computer or other storage media. 
+Restore: 
+1.If your new device has installed Locked, please restore or export all files to avoid losing. 
+2.Copy the .locked_vault folder to the root directory of your new device. 
+3.Restart Locked. 
+The above method is also applicable to backup and restore of the same device. 
+
+Option 2 (only supports encrypted files below 2GB): 
+Backup: 
+Use the \"Back up\" feature in the app settings to back up and copy the backup file to your computer or other storage media. 
+Restore: 
+1.If your new device has installed Locked, please restore or export all files to avoid losing. 
+2.Copy the backup file to the corresponding directory of the new device. 
+3.Use the \"Restore the Backup\" feature in the app settings to restore."</string>
+    <string name="change_encrypted_files_info_msg">"All your encrypted data will be encrypted into this account.
+
+This might take a few minutes, especially if you have many private files in your phone."</string>
+    <string name="change_icon_success">Change Icon Successfully</string>
+    <string name="change_icon_success_msg">"Replacing App Icon may take few moments depending on phone's launcher. If new icon doesn't appear then restart phone will do the work."</string>
+    <string name="change_language">Change Language</string>
+    <string name="change_language_contact_us">Change Language</string>
+    <string name="change_name">Change Username</string>
+    <string name="change_password_encrypted_files_info_msg">"Do you want to change the password and re-encrypt all your data?
+
+This might take a few minutes, especially if you have many private files in your phone."</string>
+    <string name="change_restart_apply">Changes will take place after you restart the app.</string>
+    <string name="changing_password_encrypted_files_info_msg">"Re-encrypting all of your data.
+
+This may take a few minutes. Please DO NOT power off the phone or use other applications."</string>
+    <string name="cheap_percent_20">Save 20%!</string>
+    <string name="cheap_percent_40">Save 40%!</string>
+    <string name="cheap_percent_99">Save 99%!</string>
+    <string name="check_again">Check Again</string>
+    <string name="check_google_store_is_open">Please check your network connection to make sure the Google Play Store is installed and opened.</string>
+    <string name="checked_unhandled_order">Found that you have an order not processed, please go to the payment interface, click \"Already Purchased?\".</string>
+    <string name="checking">Checking, please wait…</string>
+    <string name="choose_an_icon">Choose an icon</string>
+    <string name="choose_an_icon_msg">Please choose an icon for your vault to disguise it as a calculator</string>
+    <string name="choose_mode">Choose Mode</string>
+    <string name="chosen_mode_notice_msg">Please note that the name of Locked app will be changed to Calculator. The app icon of Locked will be changed in a few seconds. If the icon does not change, you may need to reboot device.</string>
+    <string name="chosen_mode_title">You have selected the operating mode. Later you can change it via settings menu</string>
+    <string name="clear_cache">Clear Cache</string>
+    <string name="clear_cache_msg">"Are you sure to clear browser's cache?"</string>
+    <string name="clear_cash">Clear Cache</string>
+    <string name="clear_memory">Clear Memory</string>
+    <string name="clear_up">Empty</string>
+    <string name="clear_up_intruder">Empty Intruders</string>
+    <string name="clear_up_intruder_msg">Are you sure to clear all intruders?</string>
+    <string name="click_header_login">Click avatar sign in</string>
+    <string name="click_home">Tap HOME Button</string>
+    <string name="click_represent_agree">By tapping the \"CREATE VAULT\" button, you agree to the</string>
+    <string name="close">Close</string>
+    <string name="close_fake_icon">Disable Icon Disguise</string>
+    <string name="close_fake_icon_msg">Disable Icon Disguise successfully. The app icon of Locked will be changed in a few seconds. If the icon does not change, you may need to reboot device.</string>
+    <string name="close_hide_app_icon">Unhide App Icon</string>
+    <string name="close_hide_app_icon_explanation">Unhide app icon successfully. The app icon of Locked will appear on the Home Screen in a few seconds. If the icon does not appear, you may need to reboot device.</string>
+    <string name="close_mock_space_gesture_password">Disable Fake Pattern</string>
+    <string name="close_mock_space_number_password">Disable Fake Pin</string>
+    <string name="cold">Refrigeration</string>
+    <string name="color_theme_msg">Choose a new theme, enjoy the completely new experience.</string>
+    <string name="colored_navigation_bar">Colored Navigation bar</string>
+    <string name="colored_navigation_bar_explanation">Whether or not the system navigation bar is colored with the skin</string>
+    <string name="colorful_theme">Colorful Theme</string>
+    <string name="colors">Color</string>
+    <string name="common_setting">General</string>
+    <string name="confirm_admin_administrator">Please confirm if the device administrator has set.</string>
+    <string name="confirm_new_password">Confirm New Password</string>
+    <string name="confirm_new_password_differ">"Confirm password don't match"</string>
+    <string name="confirm_old_pattern">Confirm saved pattern</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="confirm_password_msg">"Enter your password again and press '=' button to confirm and Enter into Locked."</string>
+    <string name="confirm_your_password">Confirm your password</string>
+    <string name="confirm_your_pattern">Draw your pattern again to confirm</string>
+    <string name="confirming_root">ROOT authorization being confirmed…</string>
+    <string name="connect_at_least_4_points">Connect at least 4 dots</string>
+    <string name="constant">CONSTANTS</string>
+    <string name="contact_us">Contact Us</string>
+    <string name="continue_to">Continue</string>
+    <string name="continue_to_pay">Recharge</string>
+    <string name="copy_adb_cmd">Copy ADB Command</string>
+    <string name="copy_success">Copy successfully.</string>
+    <string name="copy_toast_msg">Link copiado para a área de transferência</string>
+    <string name="create">CREATE</string>
+    <string name="create_folder_limit">Unlimited encrypted files</string>
+    <string name="create_folder_limit_explanation">There is no limit to the number of encrypted files you have at the same time</string>
+    <string name="create_new_folder">New Folder</string>
+    <string name="create_time">Created Time：</string>
+    <string name="create_time2">Created：%1$s</string>
+    <string name="create_update_time">"Last updated: %1$s
+Created: %2$s"</string>
+    <string name="create_vault">CREATE VAULT</string>
+    <string name="credit">Credit</string>
+    <string name="current_encrypt_mode_explanation">Full: Encrypts all bits of a file and is suitable for small, high-security files. Light: Handles only file names and is suitable for large, low-security files.</string>
+    <string name="current_open_number">The current Launcher Number is %1$s, click here to change.</string>
+    <string name="custom_app_hide_wallpaper">Custom Wallpaper (Premium)</string>
+    <string name="custom_color">Custom Color</string>
+    <string name="custom_define">Custom</string>
+    <string name="custom_picture">Custom Picture (Premium)</string>
+    <string name="custom_picture_out_of_memory">Affected by the size of the image, memory overflow may easily occur on the low-end models or when there is not enough memory on the device, causing the app to crash.</string>
+    <string name="custom_question">Custom question</string>
+    <string name="custom_wallpaper">Custom Wallpaper</string>
+    <string name="custom_wallpaper_explanation">Set any picture as a lock screen wallpaper or a Hide App fragment wallpaper</string>
+    <string name="custom_wallpaper_explanation2">Set any picture as a lock screen wallpaper</string>
+    <string name="dark_color">Dark Color</string>
+    <string name="dark_theme">Dark Theme</string>
+    <string name="day">days</string>
+    <string name="day_hour">%1$d days %2$d hours</string>
+    <string name="days_180">180 Days</string>
+    <string name="days_30">30 Days</string>
+    <string name="days_360">One Year</string>
+    <string name="days_90">90 Days</string>
+    <string name="days_lifelong">Lifetime</string>
+    <string name="days_lifelong_plus">Lifetime PLUS</string>
+    <string name="days_lifelong_update_plus">Upgrade to Lifetime PLUS</string>
+    <string name="decimal_system">Decimal</string>
+    <string name="decrypt_file">Decrypt File</string>
+    <string name="decrypt_file_success">%1$d files were restored successfully.</string>
+    <string name="decrypt_one_file_success">One file was restored successfully.</string>
+    <string name="decrypt_restore">Unhide</string>
+    <string name="decrypt_restore_file_failed">Failed to Restore file! The directory where the source file is located may be read-only.</string>
+    <string name="decrypting">Decrypting…</string>
+    <string name="default_fragment">Default Fragment</string>
+    <string name="default_fragment_explanation">The default display fragment after app startup</string>
+    <string name="default_wallpaper">Default Wallpaper</string>
+    <string name="degrade_to_free_account">Downgrade</string>
+    <string name="degrade_to_free_account_success">You have been downgraded to a free account, all premium features have been reset!</string>
+    <string name="delete">Delete</string>
+    <string name="delete_bookmark">Delete Bookmark</string>
+    <string name="delete_bookmark_msg">Are you sure to delete this bookmark?</string>
+    <string name="delete_file">Delete File</string>
+    <string name="delete_file_time_day">%1$d days</string>
+    <string name="delete_file_time_hour">%1$d hours</string>
+    <string name="delete_file_time_minute">%1$d minutes</string>
+    <string name="delete_file_time_one_day">1 day</string>
+    <string name="delete_file_time_one_hour">1 hour</string>
+    <string name="delete_file_time_one_minute">1 minute</string>
+    <string name="delete_intruder">Delete Intruder</string>
+    <string name="delete_intruder_msg">Are you sure to delete the intruder?</string>
+    <string name="delete_multi_file_success">%1$d files were deleted successfully.</string>
+    <string name="delete_note">Delete Note</string>
+    <string name="delete_note_msg">Are you sure to delete the selected notes?</string>
+    <string name="delete_one_file_success">One file was deleted successfully.</string>
+    <string name="delete_origin_file_failed">Failed to delete the source file \"%1$s\", the file may be read-only.</string>
+    <string name="desc">Desc</string>
+    <string name="detail">Detail</string>
+    <string name="detection_untreated_order">Found that you have an order not processed, please click \"Already Purchased?\"</string>
+    <string name="device_available_storage_not_enough">There is not enough storage space!</string>
+    <string name="device_no_crop_picture">Your device does not provide cropping.</string>
+    <string name="dial_need_unlock">Need To Unlock After Dialing</string>
+    <string name="dial_need_unlock_explanation">Need to unlock again after launcher the Locked from Dialer</string>
+    <string name="dial_open_request_usage_access_detail">To make sure that launching Locked is more stable from Dialer, Locked needs access to Accessibility, please click OK to set.</string>
+    <string name="disable_intruder_shoot">Disable Intruder Selfie</string>
+    <string name="divide_by_0">"Can't divide by 0"</string>
+    <string name="do_not_clear_file_use_clear_app">• Do not clean any files in Locked when using clean tools.</string>
+    <string name="do_not_delete_warning">_Files in this directory are very important Please do not delete!</string>
+    <string name="do_you_like_this_app">Do you like this app?</string>
+    <string name="document">Document</string>
+    <string name="donate">Donate</string>
+    <string name="donate_detail">If you like, you can buy a cup of coffee for developers~</string>
+    <string name="done">Done</string>
+    <string name="double_click_home">Double Tap HOME</string>
+    <string name="double_click_open_app">Long press the title to open Locked.</string>
+    <string name="download">Download</string>
+    <string name="download_now">Download</string>
+    <string name="download_to_phone">Download to Device</string>
+    <string name="draggable">Drag</string>
+    <string name="draw_mock_space_pattern">Draw Fake Pattern</string>
+    <string name="draw_pattern">Draw your pattern</string>
+    <string name="draw_pattern_unlock_app">Draw pattern to unlock \"%1$s\"</string>
+    <string name="draw_your_pattern">Draw your pattern to unlock</string>
+    <string name="edit">Edit</string>
+    <string name="email">Email</string>
+    <string name="email_already_exist">Email has been registered</string>
+    <string name="email_illegal">Invalid email address</string>
+    <string name="email_retrieve">By Email</string>
+    <string name="email_use">Email is used to reset the password if you forgot.</string>
+    <string name="empty_bin">Empty</string>
+    <string name="enable_now">Enable Now</string>
+    <string name="encrpt_files_prompt">Tap the button to encrypt your photos, videos and files</string>
+    <string name="encrypt">Full</string>
+    <string name="encrypt_file">Encrypt File</string>
+    <string name="encrypt_file_failed">The encrypted file is missing.</string>
+    <string name="encrypt_file_no_exist">No encrypted files found.</string>
+    <string name="encrypt_file_storage_path_explanation">"The storage path for the encrypted file is located in the .locked_vault folder of your device's root directory (Its a hidden folder, you need to enable the option to see hidden files to be able to see it), do not delete any files under that folder."</string>
+    <string name="encrypt_file_success">%1$d files were encrypted successfully.</string>
+    <string name="encrypt_folder">Encrypt Folder</string>
+    <string name="encrypt_folder_explanation">The folder can be encrypted directly</string>
+    <string name="encrypt_mode">Select an Encryption Method</string>
+    <string name="encrypt_mode_detail">Encryption Method：</string>
+    <string name="encrypt_one_file_success">One file was encrypted successfully.</string>
+    <string name="encrypt_picture_folder">Encrypt Folder</string>
+    <string name="encrypt_picture_folder_msg">Pictures in this folder will be encrypted. Are you sure to encrypt these pictures?</string>
+    <string name="encrypt_sd_files">Encrypt the files in the SD card</string>
+    <string name="encrypt_sd_files_msg">Please choose the root directory of SD card to grant Locked to operate files in SD card.</string>
+    <string name="encrypt_to_vault">Encrypt to Vault</string>
+    <string name="encrypting">Encrypting…</string>
+    <string name="encryption_method">Encryption Method</string>
+    <string name="enquiry_every_time">Always Ask</string>
+    <string name="enter_4digit_password">Please enter 4–8 digit password.</string>
+    <string name="enter_edit_mode_prompt">Long Press to enter edit mode</string>
+    <string name="enter_introduce_info">"To enter your vault 
+PRESS and HOLD 
+the menu button"</string>
+    <string name="enter_introduce_info_key">PRESS|HOLD</string>
+    <string name="enter_question">Please input your question</string>
+    <string name="enter_select_file_mode_prompt">Long press or tap the icon to select the file</string>
+    <string name="error">Error!</string>
+    <string name="error_click_already_pay">Error, please click \"Already Purchased?\" later.</string>
+    <string name="error_msg">Error: %1$s</string>
+    <string name="error_password">PIN:%1$s</string>
+    <string name="error_password_input_time">Incorrect Password Entries</string>
+    <string name="error_pattern">Incorrect Pattern</string>
+    <string name="error_retry_later">Error, please try again later.</string>
+    <string name="error_title">Error</string>
+    <string name="exit">Exit</string>
+    <string name="exit_app">Are you sure to exit the app?</string>
+    <string name="exit_app_delete">Delete the decrypted temporary file, after exiting the app</string>
+    <string name="exit_ask">Exit App Confirmation</string>
+    <string name="exit_ask_explanation">Confirm by pressing the Back button to exit the app</string>
+    <string name="exit_browser_msg">Are you sure to exit the browser?</string>
+    <string name="exiting">Exiting…</string>
+    <string name="export">Export</string>
+    <string name="export_file">Export File</string>
+    <string name="export_file_before_change_mobile">• Remember to backup your files before factory reset or changing to a new device.</string>
+    <string name="export_file_failed">Failed to export.</string>
+    <string name="export_file_success">%1$d files were decrypted and exported to the path Locked/Export in the device root directory.</string>
+    <string name="export_one_file_success">One file was decrypted and exported to the path Locked/Export in the device root directory.</string>
+    <string name="fade">Fade</string>
+    <string name="fake_calculator">Calculator</string>
+    <string name="fake_calculator_icon_explanation">Disguise \"Locked\" as a \"Calculator\"</string>
+    <string name="fake_icon">Icon Disguise</string>
+    <string name="fake_icon_explanation">Disguise \"Locked\" as a \"Converter\"</string>
+    <string name="fake_icon_premium">Icon Disguise (Premium)</string>
+    <string name="fake_icon_premium_explanation">Disguise \"Locked\" as a \"BlackHole\"</string>
+    <string name="fake_icon_setting">Disguise Icon</string>
+    <string name="fake_lock_unlock">Lock The Disguise Lock</string>
+    <string name="fake_lock_unlock_explanation">Need to unlock again after unlocking the Disguise lock</string>
+    <string name="fake_vault">Fake Vault</string>
+    <string name="fallback_menu_item_copy_link">Copiar link</string>
+    <string name="fallback_menu_item_open_in_browser">Abrir no navegador</string>
+    <string name="fallback_menu_item_share_link">Compartilhar link</string>
+    <string name="faq">FAQ</string>
+    <string name="fast_backward">Fast Backward</string>
+    <string name="fast_forward">Fast Forward</string>
+    <string name="feedback_msg">If you have some ideas please tell us</string>
+    <string name="file">File</string>
+    <string name="file_count">%1$d</string>
+    <string name="file_count_number">%1$d items</string>
+    <string name="file_detail">File Detail</string>
+    <string name="file_export">File Export</string>
+    <string name="file_name">Name：</string>
+    <string name="file_name2">File Name</string>
+    <string name="file_name_empty">File name is required</string>
+    <string name="file_name_exist">File name already exists</string>
+    <string name="file_no_exist_confirm">Cannot find the file (%1$s).</string>
+    <string name="file_path">File Path：</string>
+    <string name="file_prevent_lose">Files Anti-Lost Notes</string>
+    <string name="file_restore">File Restore</string>
+    <string name="file_saved_to">File saved to: %1$s</string>
+    <string name="file_size">File Size：</string>
+    <string name="find_intruder">Found the Intruder</string>
+    <string name="find_intruder_msg">This guy try to unlock your Locked.</string>
+    <string name="find_lost_app">Retrieve App</string>
+    <string name="find_lost_app_failed">Failed to retrieve, please confirm the app package name is correct or the app is not hidden.</string>
+    <string name="find_lost_app_failed_list">Failed to retrieve, make sure you have successfully set up Device Owner mode or that your device is ROOT and go to ROOT authorization management to authorize, or the app is not hidden.</string>
+    <string name="find_lost_app_success">"Retrieve successfully, the app has been unhidden, go to the desktop or the device's app list to confirm."</string>
+    <string name="find_lost_app_success_count">"Retrieve successfully, %1$d app(s) has been unhidden, go to the desktop or the device's app list to confirm."</string>
+    <string name="find_lost_file">Retrieve Lost Files</string>
+    <string name="find_lost_file_auto">Automatic Retrieval</string>
+    <string name="find_lost_file_auto_msg">"Use this option if the encrypted file is encrypted with v1.2 or later. 
+Recovery path: Locked/LostFileRestore folder in the root directory of the device."</string>
+    <string name="find_lost_file_manual">Manual Retrieval</string>
+    <string name="find_lost_file_method_msg">Put the encrypted files in the LostFile folder in the root directory of the device. Are you ready?</string>
+    <string name="find_lost_file_notice_msg">"The encrypted files will be decrypted.          
+
+※ If the encryption mode of the file is hidden, you will not be able to use this method for recovery. You need to modify the extension of the encrypted file. For example, change the image extension to a format such as .jpg, and change the video extension to a format such as .mp4. The storage path for the encrypted file is located in the .locked_vault folder of your device's root directory (Its a hidden folder, you need to enable the option to see hidden files to be able to see it)."</string>
+    <string name="find_way">Retrieve Way</string>
+    <string name="finger_identification_failed">Unable to recognize fingerprint, you have %1$d more attempts.</string>
+    <string name="finger_identification_failed_one">Unable to recognize fingerprint, you have 1 more attempt.</string>
+    <string name="fingerprint_lock">Fingerprint Unlock (Premium)</string>
+    <string name="fingerprint_lock_explanation">Unlock app with registered fingerprint</string>
+    <string name="fingerprint_show">Fingerprint Lock Display</string>
+    <string name="fingerprint_show_explanation">Unlock interface displays fingerprint pattern</string>
+    <string name="fingerprint_unlock">Fingerprint Unlock</string>
+    <string name="fingerprint_unlock_explanation">Unlock app with registered fingerprint</string>
+    <string name="fingerprinter_hardware_not_supported_android6">Temporarily does not support fingerprint recognition of Android6.0 or later.</string>
+    <string name="five_minute">5 minutes</string>
+    <string name="five_time">5 Times</string>
+    <string name="folder_already_exist">Folder name already exists</string>
+    <string name="folder_file_detail">%1$s Photos • %2$s Videos • %3$s Files</string>
+    <string name="folder_file_detail_default">0 Photos • 0 Videos • 0 Files</string>
+    <string name="folder_name">Folder Name</string>
+    <string name="folder_name_with_file_count">%1$s (%2$d)</string>
+    <string name="follow_theme">Follow Theme</string>
+    <string name="font">Font</string>
+    <string name="forget_password">Forgot Password</string>
+    <string name="forget_password_has_link">Forgot password?</string>
+    <string name="found_db_was_deleted">The database file that stores the encrypted file information may have been deleted by the clean tools, resulting in the inability to display the encrypted files. Please try to retrieve the encrypted files using the \"Retrieve Lost Files\" feature.</string>
+    <string name="found_new_version">A new Locked %1$s is available.</string>
+    <string name="found_old_encrypted_files_msg">Found that you have files encrypted with version prior to V1.2, please use the \"Manual Retrieval\" option.</string>
+    <string name="found_order">Found an unfinished order：%1$s</string>
+    <string name="free_account">Free</string>
+    <string name="free_account_encrypt_file_count_msg">The free account can only hide up to 100 files at the same time, upgrade to a premium account to hide unlimited files and to use other premium features.</string>
+    <string name="free_account_hide_app_count_msg">The free account can only hide up to 10 apps at the same time, upgrade to a premium account to hide unlimited apps and to use other premium features.</string>
+    <string name="free_trial">TRY FOR FREE</string>
+    <string name="free_trial_msg">Get premium account of 3 days for free, enjoy premium features!</string>
+    <string name="free_update_account">Get Premium for Free</string>
+    <string name="free_update_account_msg">Get premium account of 3 days for free, enjoy premium features!</string>
+    <string name="free_update_advanced_account">GO PREMIUM FOR FREE</string>
+    <string name="free_update_success">You have upgraded to a premium account for free (valid for 3 days).</string>
+    <string name="free_version">Free version</string>
+    <string name="freeze">Freeze</string>
+    <string name="friend_share">Share</string>
+    <string name="from_browser">From Browser</string>
+    <string name="from_camera">From Camera</string>
+    <string name="function">FUNCTIONS</string>
+    <string name="function_background_color">Functional Area Background Color</string>
+    <string name="function_color">Additional Color</string>
+    <string name="function_color_explanation">Set the function color of Calculator</string>
+    <string name="function_text_color">Functional Area Text Color</string>
+    <string name="gesture_password_and_mock_space_password_same">The Unlock Pattern is the same as the Fake Pattern</string>
+    <string name="gesture_password_has_link"><u>PATTERN</u></string>
+    <string name="getting_order">Getting order…</string>
+    <string name="give_five_star">SEND LOVE</string>
+    <string name="give_reputation">Love Us</string>
+    <string name="go">GO</string>
+    <string name="go_record_finger_failed_msg">Jump failed, please open the fingerprint settings to record.</string>
+    <string name="go_to_setting">Go to Setting</string>
+    <string name="google_play">Google Play</string>
+    <string name="grade">Love Us</string>
+    <string name="grant">Conceder</string>
+    <string name="grant_permission_on_settings">Conceda as permissões no gerenciamento de aplicativos.</string>
+    <string name="grant_phone_permission">We need to get device information, please grant phone permissions.</string>
+    <string name="grid">Grid</string>
+    <string name="has_no_front_camera">This feature needs a front camera.</string>
+    <string name="help">Help</string>
+    <string name="help_translate_explanation">Help Us Translate</string>
+    <string name="hide">Light</string>
+    <string name="hide_Icon_last_set_msg">In some special cases, launcher from dialer may not work. Please try any other method as a back-up way to launch Locked.</string>
+    <string name="hide_app">Hide App</string>
+    <string name="hide_app_failed">Hide app failed, make sure you have successfully set up Device Owner mode or that your device is ROOT and go to ROOT authorization management to authorize.</string>
+    <string name="hide_app_icon">Hide App Icon</string>
+    <string name="hide_app_icon_before_needs_prompt">Please try the following methods first.</string>
+    <string name="hide_app_icon_msg">Using the \"Hide App Icon\" feature, you need to ensure that the app is not killed. In some special cases launcher from dialer may be invalid, continue to operate it?</string>
+    <string name="hide_app_icon_premium">Hide App Icon (Premium)</string>
+    <string name="hide_app_success">%1$d apps has been hidden successfully.</string>
+    <string name="hide_app_unlimited">Hide Unlimited Apps</string>
+    <string name="hide_app_unlimited_explanation">There are no restrictions on the number of apps hidden at the same time</string>
+    <string name="hide_apps_fake_success">%1$d app(s) have been successfully cleaned up.</string>
+    <string name="hide_apps_success">%1$d app(s) have been successfully hidden.</string>
+    <string name="hide_icon_closed">\"Icon Disguise\" Is Disabled</string>
+    <string name="hide_icon_closed_msg">\"Icon Disguise\" will be disabled after enabling \"Hide App Icon\".</string>
+    <string name="hide_mode">Hide Mode(ROOT)</string>
+    <string name="hide_mode_explanation">"Refrigeration: Disable app. Freeze: Almost like an uninstalled state, but it doesn't remove the data"</string>
+    <string name="hide_one_app_success">One app has been hidden successfully.</string>
+    <string name="hide_system_app_notice">Hide system apps may break your devices. Do at your own risk.</string>
+    <string name="hiding_app">Hiding…</string>
+    <string name="hour_minute">%1$d hours %2$d minutes</string>
+    <string name="how_open_security_question_msg">"In case you forget your password, simply enter a number '11223344' into Calculator and press '=' button, then retrieve your password by entering answer of your security question."</string>
+    <string name="how_to_use">How To Use</string>
+    <string name="how_to_use_private_camera_msg">"1.Take a photo or video. 
+2.Be sure to click the back button to encrypt to the vault after shooting."</string>
+    <string name="icon_change">Icon Change</string>
+    <string name="ignore">Ignore</string>
+    <string name="ignore_color">:aesthetic_ignore</string>
+    <string name="image_size">Image Size：</string>
+    <string name="import_tips">Important Tips</string>
+    <string name="important_info1">1.If you accidentally uninstalled the Locked, you need to re-install the Locked, if you have not registered an account, then enter the same unlock password to continue viewing the previous encrypted data.</string>
+    <string name="important_info2">"2.The storage path for the encrypted file is located in the .locked_vault folder of your device's root directory (Its a hidden folder, you need to enable the option to see hidden files to be able to see it), do not delete any files under that folder."</string>
+    <string name="important_info3">3.Remember to backup your files before factory reset or changing to a new device.</string>
+    <string name="important_info4">4.Do not clean any files in Locked when using clean tools.</string>
+    <string name="important_tips">Important Tips</string>
+    <string name="incorrect_fingerprint_go_home">Fingerprint Failure Go to Home Screen</string>
+    <string name="incorrect_fingerprint_go_home_explanation">Go to Home Screen when fingerprint recognition fails from the disguise interface</string>
+    <string name="info">Info</string>
+    <string name="info_msg">"1.If you accidentally uninstalled the Locked, you need to re-install the Locked, if you have not registered an account, then enter the same unlock password to continue viewing the previous encrypted data. 
+
+2.The storage path for the encrypted file is located in the .locked_vault folder of your device's root directory (Its a hidden folder, you need to enable the option to see hidden files to be able to see it), do not delete any files under that folder. 
+
+3.Your files are stored only on your device, so please make sure to backup your files before factory reset or changing to a new device. 
+
+4.Do not clean any files in Locked when using clean tools."</string>
+    <string name="info_msg_vault">"1.In case you forget your password you can retrieve it by entering '11223344' into Calculator and press '=' button, then retrieve your password by entering answer of your security question. 
+
+2.If you accidentally uninstalled the Locked, you need to re-install the Locked, then enter the same unlock password to continue viewing the previous encrypted data. 
+
+3.The storage path for the encrypted file is located in the .locked_vault folder of your device's root directory (Its a hidden folder, you need to enable the option to see hidden files to be able to see it), do not delete any files under that folder. 
+
+4.Your files are stored only on your device, so please make sure to backup your files before factory reset or changing to a new device. 
+
+5.Do not clean any files in Locked when using clean tools."</string>
+    <string name="inner_storage">Internal Storage</string>
+    <string name="input_app_package_name">Package name is required</string>
+    <string name="input_email">Email is required</string>
+    <string name="input_folder_name">Folder name is required</string>
+    <string name="input_name">Username is required</string>
+    <string name="input_new_password_please">Password is required</string>
+    <string name="input_number4_8">Please enter 4~8 digits</string>
+    <string name="input_number_fourth">Password is required</string>
+    <string name="input_number_sign">Please enter the first # key</string>
+    <string name="input_open_number">Launcher Number is required</string>
+    <string name="input_open_number_hint">Please enter the 4 ~ 8 digits, # , * key</string>
+    <string name="input_package_name">Package Name</string>
+    <string name="input_password">Password is required</string>
+    <string name="input_password_please">Password is required</string>
+    <string name="input_password_unlock">Enter password</string>
+    <string name="input_password_unlock_app">Enter password to unlock \"%1$s\"</string>
+    <string name="input_security_answer">Answer is required</string>
+    <string name="install_defend">Install/Uninstall Defend</string>
+    <string name="install_defend_explanation">The app needs to be unlocked when it is installed/uninstalled, and can be installed/uninstalled freely in three minutes after it is unlocked.</string>
+    <string name="internet_error">Your network is unavailable, please check the network settings.</string>
+    <string name="intro_msg_calculator_mode">Disguise Locked as a common Calculator. It will be difficult to find out that you use a secret safe</string>
+    <string name="intro_msg_fake_vault">Entering a fake password will cause entering a fake vault with spoofing content</string>
+    <string name="intro_msg_privacy_browser">A privacy based browser will let you surf around the web with leaving no traces. Download photos and instantly hide them into your secret vault</string>
+    <string name="intro_msg_secret_notes">Keep a secret diary or write down small notes in your special notebook and put it in your safe vault</string>
+    <string name="intro_msg_vault">Hide all of your photos, videos and any other types of files safe. The hidden files are fully encrypted</string>
+    <string name="intruder_not_found">"No intruder's photo"</string>
+    <string name="intruder_shoot">Intruder Selfie</string>
+    <string name="intruder_shoot_explanation">If the password that unlock Locked is entered incorrectly, a photo of the intruder will be taken</string>
+    <string name="intruder_shoot_msg_privacy_browser">Automatically takes Intruder photo when somebody tries to break in your privacy by entering a wrong password</string>
+    <string name="intruder_shoot_premium">Intruder Selfie (Premium)</string>
+    <string name="invalid_account">Your account is detected abnormal. Please upgrade your account. If you have any objection, please contact the developer for processing!</string>
+    <string name="just_now">just now</string>
+    <string name="key_password3">CnUI</string>
+    <string name="kitcat_can_not_write_sd_msg">In Android 4.4, SD card is no longer writable for non-system apps. After the encryption is complete, you need to manually delete the original file.</string>
+    <string name="last_set">Last Step</string>
+    <string name="launch_market_fail">Can not open application market!</string>
+    <string name="least_select_one_app">Please choose at least one app.</string>
+    <string name="least_select_one_file">Please choose at least one file.</string>
+    <string name="least_select_one_file2">Selecione um arquivo.</string>
+    <string name="leave_it">LEAVE IT</string>
+    <string name="left">Left</string>
+    <string name="left_lock">Lock when Leaving the App</string>
+    <string name="left_lock_explanation">Relock when you press the Back button or the HOME button to leave the app</string>
+    <string name="less_character50">Less than 50 letters</string>
+    <string name="lifelong">Lifetime</string>
+    <string name="lifelong_super">Lifetime PLUS</string>
+    <string name="light_color">Light Color</string>
+    <string name="light_theme">Light Theme</string>
+    <string name="line_space">Line Spacing</string>
+    <string name="linear">List</string>
+    <string name="list">List</string>
+    <string name="load_more_failed">Load more failed</string>
+    <string name="loading">Loading…</string>
+    <string name="lock_again">Lock Again</string>
+    <string name="lock_delay">Screen Off Delay</string>
+    <string name="lock_delay_explanation">Need to keep the Locked always running in the background to take effect</string>
+    <string name="lock_delete">Delete the decrypted temporary file, after the app is locked</string>
+    <string name="locked_vault_intruduce">Hide photos, videos, apps</string>
+    <string name="login">LOGIN</string>
+    <string name="login2">LOGIN</string>
+    <string name="login_first">Please log in first.</string>
+    <string name="login_retry">Please login again.</string>
+    <string name="login_to_validate">Login to verify.</string>
+    <string name="login_validate">Login to verify</string>
+    <string name="logoff">Sign Out</string>
+    <string name="logoff_msg">Are you sure to sign out of your account?</string>
+    <string name="logoff_msg_premium">After signing out, all your premium feature settings will be reset. Are you sure to sign out of your account?</string>
+    <string name="long_tap">Long Press</string>
+    <string name="manage_subscriptions">Gerenciar assinaturas</string>
+    <string name="material_drawer_close">Fechar</string>
+    <string name="material_drawer_open">Abrir</string>
+    <string name="meet_pay_problem_contact_us">If you have a payment problem please contact us in time.</string>
+    <string name="minute">%1$d minutes</string>
+    <string name="mock_space_gesture_password_and_gesture_password_same">The Fake Pattern is the same as the Unlock Pattern</string>
+    <string name="mock_space_password">Fake Vault</string>
+    <string name="mock_space_password_and_password_same">The Fake PIN is the same as the Unlock PIN</string>
+    <string name="mock_space_password_explanation">Show fake content when unlock Locked using the fake password</string>
+    <string name="mock_space_password_premium">Fake Vault (Premium)</string>
+    <string name="mock_space_password_set_success">Set successfully</string>
+    <string name="more">More</string>
+    <string name="more_detail">Mais detalhes</string>
+    <string name="move">Move</string>
+    <string name="move_file_to_recycler_bin_success">%1$d files were moved to Recycle Bin.</string>
+    <string name="move_one_file_to_recycler_bin_success">One file was moved to Recycle Bin.</string>
+    <string name="move_to">Move To</string>
+    <string name="move_to_vault">Move to Vault</string>
+    <string name="multi_devices_bind">This account has been bound to three other devices. Please unbind it first.</string>
+    <string name="my_app">Installed Apps</string>
+    <string name="my_apps">The apps we developed</string>
+    <string name="my_birthday">"When's my birthday?"</string>
+    <string name="my_birthplace">"Where's my birthplace?"</string>
+    <string name="my_camera">Camera</string>
+    <string name="my_father_birthday">"When's my father's birthday?"</string>
+    <string name="my_file">Files</string>
+    <string name="my_mother_birthday">"When's my mother's birthday?"</string>
+    <string name="my_picture">Pictures</string>
+    <string name="my_video">Videos</string>
+    <string name="name">Name</string>
+    <string name="name_unchanged">Username is not modified</string>
+    <string name="native_mode">Native Mode</string>
+    <string name="native_mode_explanation">Get to your vault only by entering PIN or pattern without masking as another application. The faster way to reach your vault, but less safe</string>
+    <string name="natural">Natural</string>
+    <string name="necessary_permissions">Aplicar permissão de gravação</string>
+    <string name="necessary_permissions_msg">Para garantir o uso adequado do aplicativo, conceda a permissão necessária.</string>
+    <string name="necessary_permissions_msg2">"Para garantir o uso adequado do aplicativo, conceda a permissão necessária. 
+
+Por que isso é necessário? 
+Os aplicativos que requerem acesso ao armazenamento externo devem solicitar acesso a todos os arquivos a partir do Android 11. Uma vez que o destino da versão mais recente do aplicativo foi alterado para Android 11."</string>
+    <string name="necessary_permissions_msg3">Autorize a permissão para acessar todos os arquivos, caso contrário, o aplicativo não funcionará corretamente.</string>
+    <string name="necessary_permissions_msg4">"Para garantir o uso adequado do aplicativo, conceda a permissão necessária. 
+
+Por que isso é necessário? 
+Os aplicativos que requerem acesso ao armazenamento externo devem solicitar acesso a todos os arquivos a partir do Android 11."</string>
+    <string name="need_blew_permissions">Locked needs access the following permissions.</string>
+    <string name="need_login">Account is abnormal, please re-login!</string>
+    <string name="need_login_again">You need to re-login account</string>
+    <string name="need_login_click_already_payed">Account is abnormal, you need to re-login, then click \"Already Purchased?\".</string>
+    <string name="need_shortcut_permission">Shortcut was created for %1$s, if not created successfully, please check whether the Locked has been granted \"Create Desktop Shortcuts\" permissions (Not available for third-party launcher).</string>
+    <string name="never">Never</string>
+    <string name="new_app_release">We have a new app released~</string>
+    <string name="new_folder">New Folder</string>
+    <string name="new_password">New Password</string>
+    <string name="new_password_same">The new password is the same as the original password</string>
+    <string name="next">NEXT</string>
+    <string name="no_action">No Action</string>
+    <string name="no_advertisement">No Ads</string>
+    <string name="no_advertisement_explanation">Get rid of those ugly ads</string>
+    <string name="no_app">No app</string>
+    <string name="no_book_mark">No bookmarks</string>
+    <string name="no_camera">No Camera</string>
+    <string name="no_file">No files</string>
+    <string name="no_fingerprinter_enrolled">Your device has not yet recorded the fingerprint, or the fingerprint has been closed.</string>
+    <string name="no_fingerprinter_hardware">Your device does not have a fingerprint recognition module, or have not yet supported your device.</string>
+    <string name="no_found_hide_app">No hidden app.</string>
+    <string name="no_found_hide_app_fake">No need to clean up.</string>
+    <string name="no_found_lost_file">Can not find LostFile folder.</string>
+    <string name="no_found_order">No pending order was found!</string>
+    <string name="no_ignore_color">:aesthetic_no_ignore</string>
+    <string name="no_more_data">No more data</string>
+    <string name="no_more_than_3000_files_folder">There can be no more than 3000 files in a folder.</string>
+    <string name="no_need">No</string>
+    <string name="no_need_backup">No encrypted files found, no backup required.</string>
+    <string name="no_notes">No notes.</string>
+    <string name="no_open">OFF</string>
+    <string name="no_pay_record">No payment record</string>
+    <string name="no_record_fingerprinter_prompt_msg">Your device has not yet recorded the fingerprint, Fingerprint Unlock can be enabled after record the fingerprint, go to record?</string>
+    <string name="no_root_permission">Insufficient permissions</string>
+    <string name="no_root_permission_msg">App Hide feature only support Device Owner mode or root devices. If your device is not root, please click the \"View Tutorial\" button to set the Device Administrator. If your device is root, please go to root Authorization Management for authorization.</string>
+    <string name="no_set_a_pin">You have not set a PIN yet.</string>
+    <string name="no_set_custom_wallpaper">No custom wallpaper set.</string>
+    <string name="no_slide">There are no items to play the slideshow.</string>
+    <string name="no_tip">NEVER SHOW</string>
+    <string name="no_url">Sem Vídeo</string>
+    <string name="none">None</string>
+    <string name="not_activate_device_admin">You have not activated the Device Administrator.</string>
+    <string name="not_fake_calculator">You have not disguised the app icon as a calculator.</string>
+    <string name="not_login">Unknown user</string>
+    <string name="not_now">NOT NOW</string>
+    <string name="not_pay">Unpaid</string>
+    <string name="not_set_successful">Grant failed. Please choose the root directory of SD card.</string>
+    <string name="not_supported">Not supported. Coming soon…</string>
+    <string name="not_verify">Not Verified</string>
+    <string name="not_yet_considered">NOT NOW</string>
+    <string name="note">Notes</string>
+    <string name="note_changed_msg">The note has changed. Do you want to save the note and then leave?</string>
+    <string name="note_content">Note here</string>
+    <string name="notification_error_ssl_cert_invalid">Invalid SSL Certificate</string>
+    <string name="number_large">The value is too large, please long press here to display the result.</string>
+    <string name="number_password_and_mock_space_password_same">The Unlock PIN is the same as the Fake PIN</string>
+    <string name="number_password_has_link"><u>PIN</u></string>
+    <string name="number_unlock">PIN</string>
+    <string name="numeric_background_color">Digital Area Background Color</string>
+    <string name="numeric_color">Primary Color</string>
+    <string name="numeric_color_explanation">Set the numeric color of Calculator</string>
+    <string name="numeric_text_color">Digital Area Text Color</string>
+    <string name="one_folder_hold_at_least">Keep at least one folder.</string>
+    <string name="one_key_fake_hide">Clean Up</string>
+    <string name="one_key_fake_hide_explanation">Click to create a hide all disguise desktop shortcut</string>
+    <string name="one_key_hide">Hide All</string>
+    <string name="one_key_hide_explanation">Click to create a hide all desktop shortcut</string>
+    <string name="one_key_unhide">Unhide All</string>
+    <string name="one_key_unhide_apps_success">%1$d app(s) have been successfully unhidden.</string>
+    <string name="one_minute">1 minute</string>
+    <string name="one_pass_introduce">"OnePass provides a simple password management method that meets both of the following requirements: 
+1.Assign a different password to each account; 
+2.Keep your password in your head."</string>
+    <string name="one_time">Once</string>
+    <string name="only_digits_password">only digits are allowed for password.</string>
+    <string name="only_vip_support_encrypt_folder">Only premium account can encrypt folders, upgrade to a premium account to encrypt folders and to use other premium features.</string>
+    <string name="open_accessibility_introduce">Slide screen, find Locked and enable it.</string>
+    <string name="open_accessibility_introduce_fake">Slide screen, find Calculator and enable it.</string>
+    <string name="open_app_failed_msg">This app cannot be launched. The service application and the uninstalled application cannot be opened. If there is no such problem, please remove the application and re-add it.</string>
+    <string name="open_fake_calculator_icon_explanation1">Disguise \"Locked\" as a \"Calculator\".</string>
+    <string name="open_fake_calculator_icon_explanation2">"
+Open Locked method： 
+1.Long press the title on top left. 
+2.Enter the unlock PIN, and press the '=' button(This method requires that you have set the unlock PIN, or the lock type is Time PIN). 
+3.Support access via fingerprint."</string>
+    <string name="open_fake_icon">Enable Icon Disguise</string>
+    <string name="open_fake_icon_explanation1">Disguise \"Locked\" as a \"Converter\".</string>
+    <string name="open_fake_icon_explanation2">"
+Open Locked method： 
+1.Long press the title on top left. 
+2.Enter the unlock PIN in decimal mode, and press the converter button(This method requires that you have set the unlock PIN, or the lock type is Time PIN). 
+3.Support access via fingerprint."</string>
+    <string name="open_fake_icon_msg">Enable Icon Disguise successfully. The app icon of Locked will be changed in a few seconds. If the icon does not change, you may need to reboot device.</string>
+    <string name="open_fake_icon_premium_explanation1">"Disguise \"Locked\" as a \"BlackHole\". Camouflage can be used as a normal freezing app to protect privacy, while enhancing the convenience of hidden apps. 
+※ Note: The hidden app list is isolated inside and outside."</string>
+    <string name="open_fake_icon_premium_explanation2">"
+Open Locked method： 
+1.Long press the title on top left. 
+2.Support access via fingerprint."</string>
+    <string name="open_file_app_no_exist">There is no app to open this file.</string>
+    <string name="open_hide_app_icon">Hide App Icon</string>
+    <string name="open_hide_app_icon_explanation">"1.Hide app icon successfully. The app icon of Locked will disappear on the Home Screen in a few seconds. If the icon does not disappear, you may need to reboot device. 
+
+2.To ensure your stable use, please add Locked to the lock screen cleanup whitelist and do not clean up the app and allow the app auto-launch."</string>
+    <string name="open_hide_app_icon_explanation_xposed">Hide app icon successfully. The app icon of Locked will disappear on the Home Screen in a few seconds. If the icon does not disappear, you may need to reboot device.</string>
+    <string name="open_intruder_shoot">Enable Intruder Selfie</string>
+    <string name="open_intruder_shoot_explanation">If the password that unlock Locked is entered incorrectly, a photo of the intruder will be taken and saved here.</string>
+    <string name="open_mock_space_explanation">Show fake content when unlock Locked using fake password.</string>
+    <string name="open_mock_space_gesture_password">Enable Fake Pattern</string>
+    <string name="open_mock_space_gesture_password_msg">Please set the Fake Pattern first.</string>
+    <string name="open_mock_space_number_password">Enable Fake Pin</string>
+    <string name="open_mock_space_number_password_msg">Please set the Fake PIN first.</string>
+    <string name="open_overlay_permission">Allow permission to show window over other apps.</string>
+    <string name="open_with">Open with</string>
+    <string name="open_with_browser">Open with Browser</string>
+    <string name="operator_background_color">Operating Area Background Color</string>
+    <string name="operator_color">Accent Color</string>
+    <string name="operator_color_explanation">Set the operator color of Calculator</string>
+    <string name="operator_text_color">Operating Area Text Color</string>
+    <string name="order_abnormal">Abnormal order, please contact the developer!</string>
+    <string name="order_id">Order:%1$s</string>
+    <string name="order_not_pay">Unpaid.</string>
+    <string name="origin_password">Origin Password</string>
+    <string name="origin_path">Original Path：</string>
+    <string name="other">All Files</string>
+    <string name="our_email">Email: support@secretvault.app</string>
+    <string name="pass">SKIP</string>
+    <string name="password">Password</string>
+    <string name="password_already_send">Password has been sent! You may receive your mail in 5 minutes.</string>
+    <string name="password_already_sent">Please wait %1$s.</string>
+    <string name="password_alter_success">Settings updated successfully</string>
+    <string name="password_differ">"Password don't match"</string>
+    <string name="password_error">Password is invalid</string>
+    <string name="password_length_six">Password must be at least 6 characters</string>
+    <string name="password_not_matched">Password did not matched. Try again.</string>
+    <string name="password_recovery">Password Recovery</string>
+    <string name="password_recovery2">Password Recovery</string>
+    <string name="password_unlock"><u>PASSWORD</u></string>
+    <string name="pattern_differ">"Pattern don't match"</string>
+    <string name="pattern_visible">Visible Pattern</string>
+    <string name="pay">Pay</string>
+    <string name="pay_cancel">The payment was canceled.</string>
+    <string name="pay_error">Unknown error, please select another payment method.</string>
+    <string name="pay_interrupt">The payment was interrupted.</string>
+    <string name="pay_money">Amount：</string>
+    <string name="pay_plan_180_us">US$%1$.2f / 180 Days</string>
+    <string name="pay_plan_360_us">US$%1$.2f / One Year</string>
+    <string name="pay_plan_90_us">US$%1$.2f / 90 Days</string>
+    <string name="pay_plan_lifelong_us">US$%1$.2f / Lifetime</string>
+    <string name="pay_plan_lifelong_us_plus">US$%1$.2f / Lifetime PLUS</string>
+    <string name="pay_price_us">US$%1$.2f</string>
+    <string name="pay_record">Payment Records</string>
+    <string name="pay_success">Paid</string>
+    <string name="pay_title">Go Premium(%1$s)</string>
+    <string name="paying">Paying</string>
+    <string name="permission_btn_next">GRANT</string>
+    <string name="permission_camera">Camera</string>
+    <string name="permission_cancel">Cancel</string>
+    <string name="permission_denied">We need access to storage permission to ensure the use of data encryption. Otherwise, you will not be able to use %1$s.</string>
+    <string name="permission_denied_other">We need access to %1$s, otherwise, you will not be able to use %2$s.</string>
+    <string name="permission_denied_with_naac">"Because %1$s cannot use %2$s, Can not run normally, Please open permissions before using.
+
+Setup path: Apps->%3$s->Permissions."</string>
+    <string name="permission_dialog_msg">For your normal use %s, you need the following permissions.</string>
+    <string name="permission_dialog_title">Start %s</string>
+    <string name="permission_ensure">Enter</string>
+    <string name="permission_go_to_setting">Go to Setting</string>
+    <string name="permission_location">Location</string>
+    <string name="permission_reject">Deny</string>
+    <string name="permission_storage">Storage</string>
+    <string name="permission_title">Apply</string>
+    <string name="phone_status">Phone</string>
+    <string name="phone_time_abnormal">The device time is abnormal, go to the system settings to set the time to the latest.</string>
+    <string name="picture">Image</string>
+    <string name="picture_encrypt_to_vault_success">The picture has been successfully encrypted to the vault.</string>
+    <string name="picture_name_number">%1$s (%2$d)</string>
+    <string name="please_choose_a_mode">Please choose a mode</string>
+    <string name="please_open_app_and_set">Please open the app to set it up first.</string>
+    <string name="please_relogin">Sorry, you will need to log back in to your account after upgrading to this version.</string>
+    <string name="please_specify_an_encryption_method_for_the_files">Please specify an encryption method for the files</string>
+    <string name="please_wait">Please wait…</string>
+    <string name="premium">Premium (Lifetime)</string>
+    <string name="premium_version">Premium version</string>
+    <string name="press_again_exit">Press again to exit</string>
+    <string name="primary_color">Primary Color</string>
+    <string name="primary_color_explanation">Set the primary color of your custom theme</string>
+    <string name="primary_color_premium">Primary Color</string>
+    <string name="privacy_browser">Privacy Browser</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="privacy_policy_has_link"><u>Privacy Policy</u></string>
+    <string name="probation_account">Trial</string>
+    <string name="probation_account_about_to_expired_msg">Your trial period is about to expire. Now upgrade to a premium account?</string>
+    <string name="probation_account_expired">Trial Expired</string>
+    <string name="probation_account_expired_msg">Your trial account has expired, go premium?</string>
+    <string name="process_lost_file_auto_success_msg">Processing is completed, the recovery path is: Locked/LostFileRestore folder in the root directory of the device.</string>
+    <string name="process_lost_file_success_msg">"Processing is completed, the recovery path is: Locked/LostFileRestore folder in the root directory of the device. 
+
+※ Since the app cannot know the extension before the file is encrypted, so please modify the file extension yourself. For example, change the image extension to a format such as .jpg, and change the video extension to a format such as .mp4."</string>
+    <string name="processing">Processing…</string>
+    <string name="prohibit_long_press_tile_unlock">Prohibit Unlocking by Long Press Menu</string>
+    <string name="prohibit_long_press_tile_unlock_explanation">Prohibit unlocking the Locked by long press menu from the Calculator(It will be invalid if no other entry method is set)</string>
+    <string name="prohibit_long_press_tile_unlock_msg">Once enabled, you will not be able to enter the Locked by long press menu from the disguised interface. Are you sure to enable it?</string>
+    <string name="query_failed_retry_later">Query failed, please try again later.</string>
+    <string name="query_order_failed">Query for order failed. Please try again later.</string>
+    <string name="querying_order">The order is being queried…</string>
+    <string name="question">Question </string>
+    <string name="quick_unlock">Equal to unlock</string>
+    <string name="quick_unlock_explanation">Require Equal after password to unlock calculator</string>
+    <string name="random">Random</string>
+    <string name="random_keyboard">Random Password Keyboard</string>
+    <string name="random_keyboard_explanation">The password keyboard will be different every time</string>
+    <string name="random_keyboard_premium">Random Password Keyboard (Premium)</string>
+    <string name="random_skin">Random Skin</string>
+    <string name="random_skin_explanation">Set the random color at startup</string>
+    <string name="rate_5">RATE</string>
+    <string name="rate_pivacysafe">Rate Us</string>
+    <string name="rate_us_msg">We hope this app is useful for you. If it does, would you please give us a 5 star and a nice review on Google Play, it really helps!</string>
+    <string name="read_more">Read More</string>
+    <string name="read_now">READ NOW</string>
+    <string name="recent">Recent</string>
+    <string name="record_video">Take Video</string>
+    <string name="recovery_email">Recovery Email</string>
+    <string name="recovery_email_explanation">In case you forgot your password, we will send it to below email id.</string>
+    <string name="recovery_send_email_msg">"Dear user, 
+%1$s 
+
+If you have any problem, please email to support@secretvault.app"</string>
+    <string name="recycle_bin">Recycle Bin</string>
+    <string name="recycle_bin_delete_file_prompt">The files will be automatically erased after 60 days.</string>
+    <string name="recycler_bin_explanation">After the file is deleted, it moves to the Recycle Bin automatically</string>
+    <string name="recycler_bin_no_more_than_3000">There can be no more than 3000 files in the recycler bin. Are you sure you want to delete the files permanently?</string>
+    <string name="register">Sign Up</string>
+    <string name="register_account">REGISTER</string>
+    <string name="register_represent_agree">"Continuing means you've read and agreed to our"</string>
+    <string name="release_finger_when_finished">Release your finger when done</string>
+    <string name="remember_encrypt_type">Remember my choice</string>
+    <string name="remember_password_msg">To ensure privacy, you must remember your password to access your Vault!</string>
+    <string name="remove_black_hole">Do not show the More Apps</string>
+    <string name="remove_black_hole_explanation">Hide the More Free Apps option in the sidebar</string>
+    <string name="rename">Rename</string>
+    <string name="rename_locked_vault_failed">"The original directory was renamed to .locked_vault.old failed. The file may be being used. Please restart your phone and try again. If you still find this error, please manually restore it. The recovery method is as follows:          
+1.Change the backup file name to LockedBackup.zip.          
+2.Unzip it.          
+3.Copy and replace all files under the unzipped LockedBackup folder to the .locked_vault folder in the root directory of the device (Its a hidden folder, you need to enable the option to see hidden files to be able to see it), and back up the original .locked_vault folder before replacing, prevent misuse and cause existing files to be lost.          
+4.After the operation is complete, please click to \"Clear Memory\" in the application settings, or restart the phone."</string>
+    <string name="request_authorize">Apply</string>
+    <string name="request_usage_access_detail">This feature needs access to \"Accessibility\" to service you, please click \"OK\" to set.</string>
+    <string name="reset">Reset</string>
+    <string name="reset_password">Reset Password</string>
+    <string name="reset_password_desc">Enter your email to request new password.</string>
+    <string name="reset_password_success">Request success, Please check your registered email address for a password reset email and follow the link provided to reset your password.</string>
+    <string name="restore_and_export">Restore And Export</string>
+    <string name="restore_backup">Restore the Backup</string>
+    <string name="restore_backup_detail">The backup file will be read from the path Locked/Backups/LockedBackup.db in the device root directory.</string>
+    <string name="restore_backup_msg">We will use your backup file to restore data. The original .locked_vault directory will be renamed to .locked_vault.old. Then we will use the backup file to create a new .locked_vault directory and its encrypted data. Restore backups now?</string>
+    <string name="restore_backup_success">Restore the backup successfully, will restart app.</string>
+    <string name="restore_file">Restore File</string>
+    <string name="restore_file_prompt">Restore the files from your Vault to their original location or perform other operations</string>
+    <string name="restore_locked_vault_failed">"
+
+Please restart your phone and try again. If you still find this error, please manually restore it. The recovery method is as follows:          
+1.Change the backup file name to LockedBackup.zip.          
+2.Unzip.  
+3.Copy and replace all files under the unzipped LockedBackup folder to the .locked_vault folder in the root directory of the device (Its a hidden folder, you need to enable the option to see hidden files to be able to see it), and back up the original .locked_vault folder before replacing, prevent misuse and cause existing files to be lost.          
+4.After the operation is complete, please click to \"Clear Memory\" in the application settings, or restart the phone."</string>
+    <string name="restore_multi_file_success">%1$d files were moved out from Recycle Bin.</string>
+    <string name="restore_now">FIX NOW</string>
+    <string name="restore_one_file_success">One file was moved out from Recycle Bin.</string>
+    <string name="restore_to">Restore To</string>
+    <string name="restoring">Restoring…</string>
+    <string name="result_background_color">Calculation Area Background Color</string>
+    <string name="result_second_text_color">Calculation Area Text Accent Color</string>
+    <string name="result_text_color">Calculation Area Text Primary Color</string>
+    <string name="retrieved_files">Successfully retrieved %1$d file(s)</string>
+    <string name="retry">Please try again.</string>
+    <string name="retry_later">Please try again later.</string>
+    <string name="return_desktop">Go to Home Screen</string>
+    <string name="reverse_password">Reverse Password</string>
+    <string name="reverse_password_explanation">If the current time is 12:34, the password is 4321</string>
+    <string name="reward_author">Donate</string>
+    <string name="right">Right</string>
+    <string name="rock_close">Shake Close</string>
+    <string name="rock_close_explanation">Shake the phone go to home screen</string>
+    <string name="rock_close_premium">Shake Close (Premium)</string>
+    <string name="roger">GOT IT</string>
+    <string name="rotate">Rotate</string>
+    <string name="safe_box">Vault</string>
+    <string name="safe_box2">My Vault</string>
+    <string name="safe_setting">Safe</string>
+    <string name="save">Save</string>
+    <string name="save_picture">Save Picture</string>
+    <string name="save_success">Saved successfully.</string>
+    <string name="screen_monitor_intruduce">Hidden Eye allows you to easily see who has tried to unlock your device without your authorization.</string>
+    <string name="screen_off_action">Screen Off Action</string>
+    <string name="screen_off_action_explanation">The status of Locked after screen is locked</string>
+    <string name="screen_off_after">After Screen Off</string>
+    <string name="screen_off_apps_lock_prompt">The app will be re-locked, after screen is locked.</string>
+    <string name="screen_off_rehide_app">The app will be re-hided, after screen off.</string>
+    <string name="screen_shoot_forbid">Prohibit Screenshots</string>
+    <string name="screen_shoot_forbid_explanation">Block screenshots of all the interfaces in the app</string>
+    <string name="screen_shoot_forbid_premium">Prohibit Screenshots (Premium)</string>
+    <string name="screen_short">Screenshots</string>
+    <string name="sd_card">SD Card</string>
+    <string name="search">Search</string>
+    <string name="search_menu_title">Pesquisar</string>
+    <string name="secret_album">Secret album</string>
+    <string name="secret_camera">Private Camera</string>
+    <string name="secret_camera_explanation">Click to create a desktop shortcut for Private Camera, which can take photos and automatically encrypt them into vault</string>
+    <string name="secret_camera_setting">Private Camera</string>
+    <string name="secret_notes">Secret Notes</string>
+    <string name="security_question_set">Secret Question</string>
+    <string name="seleck_no_more_than_one">Selecione no máximo um.</string>
+    <string name="select_all">Select All</string>
+    <string name="select_an_account">Choose an account</string>
+    <string name="select_browse_file_way">Select Files From</string>
+    <string name="select_folder">Choose a folder</string>
+    <string name="select_none">Deselect All</string>
+    <string name="select_open_duration">Choose a Plan</string>
+    <string name="select_pay_way">Select a Payment Method</string>
+    <string name="select_picture">Select Picture</string>
+    <string name="select_theme">Select Theme</string>
+    <string name="select_validate_way">Select a Verification Method</string>
+    <string name="send">SEND</string>
+    <string name="send_email_to">Please send feedback to support@secretvault.app.</string>
+    <string name="sending">Sending…</string>
+    <string name="sent_verification_mail_successfully">Sent Verification Mail Successfully</string>
+    <string name="server_maintaining">The server is maintaining…</string>
+    <string name="set">Set</string>
+    <string name="set_calculator_password_msg">"Please set a 4–8 digit password into Calculator and press '=' button to confirm."</string>
+    <string name="set_calculator_password_title">Set App Password</string>
+    <string name="set_cover">Set Cover</string>
+    <string name="set_cover_success">Set cover successfully.</string>
+    <string name="set_gesture_password_msg">Please set the Unlock Pattern first.</string>
+    <string name="set_mock_space_password">Choose Fake PIN</string>
+    <string name="set_number_password_msg">Please set the Unlock PIN first.</string>
+    <string name="set_password_explanation">Please set your unlock password, tap the \"NEXT\" button to continue.</string>
+    <string name="set_password_explanation2">The unlock password is the only way to view the encrypted data before registering an account. If you accidentally uninstalled the Locked, you need to re-install the Locked, then enter the same unlock password to continue viewing the previous encrypted data.</string>
+    <string name="set_password_explanation2_vault">The unlock password is the only way to view the encrypted data. If you accidentally uninstalled the Locked, you need to re-install the Locked, then enter the same unlock password to continue viewing the previous encrypted data.</string>
+    <string name="set_password_explanation_vault">Please set your Password Protection, tap the \"NEXT\" button to continue.</string>
+    <string name="set_security_question_confirm_msg">Are you sure to set this security question? Once you forget the answer to the question, your encrypted data will be lost.</string>
+    <string name="set_your_password">Choose your password to unlock</string>
+    <string name="setting">Settings</string>
+    <string name="share">Share</string>
+    <string name="share_text_gp_fake2">Hey! I am using LOCKED. It hides my pictures, videos and files. It is really great app! MUST HAVE 100% Download: https://play.google.com/store/apps/details?id=com.itsnilith.locked</string>
+    <string name="share_tip_msg">By sharing from gallery or file browser, you can select photos, videos and other files and encrypt them to Locked.</string>
+    <string name="shift_out">Move Out</string>
+    <string name="shortcut_mark">Shortcut</string>
+    <string name="shortcut_mark_detail">Whether to add the Locked mark in the lower right corner of the shortcut</string>
+    <string name="size">Text Size       </string>
+    <string name="skip_security_question_warning">Use a secret question if you forget your password. Please set a question that you can easily remember. Once you forget the password and the answer for the secret question your encrypted data may be lost</string>
+    <string name="slide">Slideshow</string>
+    <string name="slideshow_interval">Slideshow Interval</string>
+    <string name="slideshow_interval_value">%1$d sec</string>
+    <string name="slideshow_random_play">Slideshow Random Play</string>
+    <string name="slideshow_transition">Slideshow Transition</string>
+    <string name="slogan">Keep your secrets safe</string>
+    <string name="slogan_bold"><b>>Hide Photos &amp; Videos</b></string>
+    <string name="sort">Sort</string>
+    <string name="sort_by_character">By Letter</string>
+    <string name="sort_by_create_time">Creation date</string>
+    <string name="sort_by_update_time">Last modified</string>
+    <string name="sort_mode">Sort by</string>
+    <string name="sort_mode_explanation">App Hide fragment icon layout</string>
+    <string name="spare_start_number">Launcher number is *#*#1397#*#*</string>
+    <string name="staggered">Staggered Grid</string>
+    <string name="start_app">Apply</string>
+    <string name="start_app_failed">App failed to start:%1$s</string>
+    <string name="start_backup">Back Up Now</string>
+    <string name="start_backup_detail">The backup file will be saved to the Locked/Backups/LockedBackup.db in the device root directory.</string>
+    <string name="start_backup_msg">Due to factors such as the size of the encrypted data, the processing time may be slightly longer. Back up now?</string>
+    <string name="start_download_picture">Start downloading picture…</string>
+    <string name="start_trial">TRY FOR FREE</string>
+    <string name="start_way">Launcher Methods</string>
+    <string name="start_way_of_browser">Launcher form Browser</string>
+    <string name="start_way_of_browser_explanation">"1)Visit file:///sdcard/.locked_vault/locked_vault.html in the system browser 
+2)Press the OPEN button"</string>
+    <string name="start_way_of_browser_url">file:///sdcard/.locked_vault/locked_vault.html</string>
+    <string name="start_way_of_dial">Launcher from Dialer (Galaxy is invalid)</string>
+    <string name="start_way_of_dial_explanation">"1)Open dial 
+2)Enter the Launcher Number 
+3)Press the dial key"</string>
+    <string name="start_way_of_manager_cloud">Launcher by Manage Space button</string>
+    <string name="start_way_of_manager_cloud_explanation">"1) > Open Settings 
+2) > Find Apps 
+3) > Find Locked 
+4) > Tap Storage 
+5) > Tap Manage Space button"</string>
+    <string name="status_bar_background_color">Status Bar Background Color</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="stop_operate">Stop the operation</string>
+    <string name="storage_not_available_msg">Device storage is not available! Please check your device storage and start Locked again.</string>
+    <string name="storage_space">Storage</string>
+    <string name="success">Success</string>
+    <string name="suggestion_feedback">Feedback</string>
+    <string name="support_three_devices">Supports simultaneous use of 3 devices</string>
+    <string name="sure">OK</string>
+    <string name="sure_alter">Done</string>
+    <string name="sure_cancel_decrypt_files">Are you sure to cancel?</string>
+    <string name="sure_cancel_encrypt_files">Are you sure to cancel?</string>
+    <string name="sure_cancel_export_files">Are you sure to cancel?</string>
+    <string name="sure_cancel_restore_files">Are you sure to cancel?</string>
+    <string name="sure_clear_up_selected_file_no_restore">Empty files from Recycle Bin is permanent. Are you sure to empty?</string>
+    <string name="sure_delete_selected_file">Are you sure to delete these files?</string>
+    <string name="sure_delete_selected_file_no_restore">Delete files from Recycle Bin is permanent. Are you sure to delete?</string>
+    <string name="sure_delete_selected_folder">Files in this folder will be deleted. Are you sure to delete this folder?</string>
+    <string name="sure_delete_selected_one_file">Are you sure to delete this file?</string>
+    <string name="sure_export_selected_file">Are you sure to export these files?</string>
+    <string name="sure_export_selected_folder">Export all files in this folder?</string>
+    <string name="sure_export_selected_one_file">Are you sure to export this file?</string>
+    <string name="sure_restore_selected_file">Are you sure to restore these files?</string>
+    <string name="sure_restore_selected_folder">Restore all files in this folder?</string>
+    <string name="sure_restore_selected_one_file">Are you sure to restore this file?</string>
+    <string name="sure_second">OK(%1$d)</string>
+    <string name="system_app">System Apps</string>
+    <string name="tap">Short Press</string>
+    <string name="tell_us_bad_places">Can you spend some precious time telling us where you are not satisfied?</string>
+    <string name="temp_file_delete_mechanism">Temporary File Deletion Time</string>
+    <string name="temp_file_delete_mechanism_msg">For your privacy, the decrypted temporary file will be cleared automatically after the app is locked, and you can change it.</string>
+    <string name="thank_feedback">Thank you for your feedback.</string>
+    <string name="thanks_five_star">We really appreciate if you give us a five star at Google Play.</string>
+    <string name="theme">Theme</string>
+    <string name="theme_change">Theme Manager</string>
+    <string name="theme_change_explanation">"Customize the app's look-and-feel, the way you want to"</string>
+    <string name="theme_manager">Theme Manager (Premium)</string>
+    <string name="theme_manager_cal">Theme Manager</string>
+    <string name="three_minute">3 minutes</string>
+    <string name="three_time">3 Times</string>
+    <string name="time_password">Time PIN</string>
+    <string name="time_password_explanation">Unlock password is the current system time. If the current time is 12:34, the password is 1234</string>
+    <string name="time_password_is">Current Time PIN is %1$s</string>
+    <string name="timer_pin_notice">Please note that the Time PIN is a 24-hour format. For example, if the current time is 1:30 pm, then the unlock password is 1330.</string>
+    <string name="tip">Tips</string>
+    <string name="tip_me_how_open_msg">You have successfully found how to enter your Vault. Should we turn off the remind hint?</string>
+    <string name="tips_not_wifi">Você está usando a rede móvel, você deseja mesmo ver o video?</string>
+    <string name="tips_not_wifi_cancel">Parar</string>
+    <string name="tips_not_wifi_confirm">Continuar</string>
+    <string name="title">Title</string>
+    <string name="to_rate">RATE IT</string>
+    <string name="toolbar_dark_theme">Menu Bar Dark theme</string>
+    <string name="top">Top</string>
+    <string name="translate_msg">We appreciate your help translating the app into different languages</string>
+    <string name="trash">Trash</string>
+    <string name="try_it">TRY</string>
+    <string name="turn_off">TURN OFF</string>
+    <string name="tutorial">Tutorial</string>
+    <string name="tutorial_reminder">Tutorial Reminder</string>
+    <string name="unable_open_db">Unable to open the database file, you may need to restart your phone.</string>
+    <string name="unbind">Unbind</string>
+    <string name="unbind_account_msg">After unbind, your account will log out, Are you sure to unbind?</string>
+    <string name="unbind_advanced_account_msg">After unbind, your account will log out and all premium features settings will be reset. Are you sure to unbind?</string>
+    <string name="unbind_explanation">The same account can only be registered on the same device at the same time. Please unbind before flashing or logging in on other devices.</string>
+    <string name="unbind_explanation_plus">The same account can support login on 3 devices at the same time. Please unbind before you flash.</string>
+    <string name="unbind_simple">UNBIND</string>
+    <string name="unbind_success">Unbind successful.</string>
+    <string name="unfound_backup_file">No backup file found.</string>
+    <string name="unhide_all">Remove All</string>
+    <string name="unhide_all_msg">Are you sure to unhide all apps and move them out of the list?</string>
+    <string name="unhide_app_failed">Unhide app failed, make sure you have successfully set up Device Owner mode or that your device is ROOT and go to ROOT authorization management to authorize.</string>
+    <string name="unhide_apps_success">%1$d app(s) have been successfully unhidden and moved out of the list.</string>
+    <string name="unhide_first">Please unhide first.</string>
+    <string name="unhiding">Unhiding…</string>
+    <string name="unhiding_and_removing">Removing from hidden list…</string>
+    <string name="unhiding_and_starting">Unhiding and launching…</string>
+    <string name="uninstall_me">Uninstall Locked</string>
+    <string name="uninstall_me_msg">Please unhide all apps before uninstall the Locked or you may lose them.</string>
+    <string name="uninstall_reinstall_retry">"
+If this error occurs all the time, please uninstall and reinstall and try again."</string>
+    <string name="unknown_error">Unknown error.</string>
+    <string name="unlock_mode">Lock Type</string>
+    <string name="unlock_mode_gesture">Pattern</string>
+    <string name="unlock_mode_number">PIN</string>
+    <string name="unlock_mode_setting">Lock Type</string>
+    <string name="unlock_mode_time">Time PIN</string>
+    <string name="unlock_mode_time_premium">Time PIN (Premium)</string>
+    <string name="unlock_wallpaper">Lock Screen Wallpaper</string>
+    <string name="unregister_email">Unregistered email address.</string>
+    <string name="update">UPGRADE</string>
+    <string name="update_account">Go Premium</string>
+    <string name="update_and_restore_account">Go Premium / Restore Purchases</string>
+    <string name="update_app">Update</string>
+    <string name="update_content">Changelog:</string>
+    <string name="update_now">UPGRADE NOW</string>
+    <string name="update_to_advanced_account">Go Premium</string>
+    <string name="updating_account_info">Updating account info…</string>
+    <string name="upgrading_database">Atualizando banco de dados…</string>
+    <string name="use_fingerprint_unlock">Use fingerprint to unlock</string>
+    <string name="use_fingerprint_unlock_spp">Use fingerprint to unlock \"%1$s\"</string>
+    <string name="user_agreement">Terms of Service</string>
+    <string name="user_agreement_has_link"><u>Terms of Service</u></string>
+    <string name="username_already_exist">Username already exists.</string>
+    <string name="valid_period">Expiry Date：%1$s</string>
+    <string name="validate_by_security_question">Confirm password protection</string>
+    <string name="validate_by_security_question2">Confirm password protection.</string>
+    <string name="validate_security_question">Confirm Password Protection</string>
+    <string name="validate_success_msg">The validation is successful, the unlock password is cleared. Please reset it.</string>
+    <string name="validating">Validating…</string>
+    <string name="verify_email">Send Verification Mail</string>
+    <string name="verify_success">Verify successfully</string>
+    <string name="verify_success_draw_pattern">Verify successfully, please draw this pattern.</string>
+    <string name="version_update">Check for Updates</string>
+    <string name="vibrate_feedback">Tactile Feedback</string>
+    <string name="video">Video</string>
+    <string name="video_play_method">Play Video Mode</string>
+    <string name="video_play_method_explanation">"Use the app's built-in video player to open the video and play it"</string>
+    <string name="view_app_version">View App Version</string>
+    <string name="view_detail">VIEW DETAIL</string>
+    <string name="view_note">View Note</string>
+    <string name="view_now">SEE NOW</string>
+    <string name="view_tutorial">View Tutorial</string>
+    <string name="vip_function_explanation">No Ads, Powerful Features, More Safe!</string>
+    <string name="visit_site">VISIT SITE</string>
+    <string name="volume_down">Volume Down</string>
+    <string name="volume_up">Volume Up</string>
+    <string name="volunteers">Volunteers</string>
+    <string name="wait_operation_complete">Please wait for the current operation to complete.</string>
+    <string name="waring">Tips</string>
+    <string name="warm_tip">Tips</string>
+    <string name="warm_tips_msg">To ensure the stable use of the \"%1$s\" feature, please add Locked to the lock screen cleanup whitelist and do not clean up the app and allow the app auto-launch.</string>
+    <string name="we_chat">WeChat</string>
+    <string name="welcome_aboard">Welcome Aboard!</string>
+    <string name="welcome_to_privacysafe">Welcome to Locked</string>
+    <string name="with"> and </string>
+    <string name="word_count">Count:%1$d</string>
+    <string name="yes">Yes</string>
+    <string name="your_password_is">Your password is %1$s</string>
+    <string name="your_password_will_be_send">"Your password will be sent to following email id.
+
+%1$s"</string>
+    <string name="your_pattern">"Your password is %1$s.
+
+Tips: Pattern points are arranged from %2$d to %3$d. 
+As follows: 
+
+1      2      3 
+
+4      5      6 
+
+7      8      9"</string>
+    <string name="your_pattern2">"Your password is %1$s.
+
+Tips: Pattern points are arranged from %2$d to %3$d. 
+As follows: 
+
+0      1      2 
+
+3      4      5 
+
+6      7      8"</string>
+    <string name="your_timer_password">"Your password is the current system time. 
+Tips：Please note that the Time PIN is a 24-hour format. For example, if the current time is 1:30 pm, then the unlock password is 1330."</string>
+    <string name="your_timer_password_reverse">"Your password is the current system time and is the reverse password (If the current time is 12:34, the password is 4321). 
+Note：Please note that the Time PIN is a 24-hour format. For example, if the current time is 1:30 pm, then the unlock password is 1330."</string>
+    <string name="zoom">Zoom</string>
+</resources>

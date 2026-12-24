@@ -1,0 +1,62 @@
+.class public final Li05;
+.super Ljava/lang/Object;
+.source "Proguard"
+
+# interfaces
+.implements Lay7;
+
+
+# instance fields
+.field private final Wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww:Lf05;
+
+
+# direct methods
+.method public constructor <init>(Lf05;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Li05;->Wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww:Lf05;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic Wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww()Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Li05;->Wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww:Lf05;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lf05;->Wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww()Lst6;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    return-object v0
+.end method
+
+.method public final Wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww()Lst6;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Li05;->Wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww:Lf05;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lf05;->Wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww()Lst6;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    return-object v0
+.end method

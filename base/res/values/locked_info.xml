@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="locked_offline">This beta works offline. Keep a separate backup of important files. Email recovery is unavailable.</string>
+    <string name="locked_terms">Modifications by itsnilith · AGPL-3.0-only. Original code and third-party assets retain their own terms.</string>
+    <string name="locked_skip_notice">If you skip this step and forget your password, you may lose access to your files.</string>
+</resources>

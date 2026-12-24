@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout app:layout_behavior="@string/appbar_scrolling_view_behavior" style="@style/root_layout"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/appbar_layout" />
+    <ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:id="@id/hide_icon_group" android:visibility="gone" style="@style/common_setting_rlyt">
+                <ImageView style="@style/common_setting_extend_iv" />
+                <TextView android:id="@id/hide_app_icon_tv" android:text="@string/hide_app_icon" style="@style/common_setting_single_title_tv" />
+                <TextView android:id="@id/current_hide_icon_status_tv" android:text="@string/no_open" style="@style/common_setting_detail_right_tv" />
+            </RelativeLayout>
+            <View android:visibility="gone" style="@style/common_setting_divider" />
+            <RelativeLayout android:id="@id/dial_need_unlock_group" android:visibility="gone" style="@style/common_setting_rlyt">
+                <Switch android:id="@id/dial_need_unlock_switch" style="@style/common_setting_switch" />
+                <TextView android:text="@string/dial_need_unlock" style="@style/common_setting_title_tv" />
+                <TextView android:text="@string/dial_need_unlock_explanation" android:layout_toStartOf="@id/dial_need_unlock_switch" style="@style/common_setting_detail_tv" />
+            </RelativeLayout>
+            <View android:visibility="gone" style="@style/common_setting_divider" />
+            <RelativeLayout android:id="@id/fake_calculator_icon_group" android:visibility="gone" style="@style/common_setting_rlyt">
+                <ImageView style="@style/common_setting_extend_iv" />
+                <TextView android:text="@string/fake_icon" style="@style/common_setting_title_tv" />
+                <TextView android:id="@id/current_fake_calculator_icon_status_tv" android:text="@string/no_open" style="@style/common_setting_detail_right_tv" />
+                <TextView android:text="@string/fake_calculator_icon_explanation" android:layout_toStartOf="@id/current_fake_calculator_icon_status_tv" style="@style/common_setting_detail_tv" />
+            </RelativeLayout>
+            <View android:id="@id/fake_calculator_icon_group_divider" android:visibility="gone" style="@style/common_setting_divider" />
+            <RelativeLayout android:id="@id/fake_icon_group" android:visibility="gone" style="@style/common_setting_rlyt">
+                <ImageView style="@style/common_setting_extend_iv" />
+                <TextView android:text="@string/fake_icon" style="@style/common_setting_title_tv" />
+                <TextView android:id="@id/current_fake_icon_status_tv" android:text="@string/no_open" style="@style/common_setting_detail_right_tv" />
+                <TextView android:text="@string/fake_icon_explanation" android:layout_toStartOf="@id/current_fake_icon_status_tv" style="@style/common_setting_detail_tv" />
+            </RelativeLayout>
+            <View android:id="@id/fake_icon_group_divider" android:visibility="gone" style="@style/common_setting_divider" />
+            <RelativeLayout android:id="@id/fake_icon_premium_group" android:visibility="gone" style="@style/common_setting_rlyt">
+                <ImageView style="@style/common_setting_extend_iv" />
+                <TextView android:text="@string/fake_icon_premium" style="@style/common_setting_title_tv" />
+                <TextView android:id="@id/current_fake_icon_premium_status_tv" android:text="@string/no_open" style="@style/common_setting_detail_right_tv" />
+                <TextView android:text="@string/fake_icon_premium_explanation" android:layout_toStartOf="@id/current_fake_icon_premium_status_tv" style="@style/common_setting_detail_tv" />
+            </RelativeLayout>
+            <View android:id="@id/fake_icon_premium_group_divider" android:visibility="gone" style="@style/common_setting_divider" />
+            <RelativeLayout android:id="@id/change_cal_icon_group" style="@style/common_setting_rlyt">
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/calculator_iv_group" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_alignParentEnd="true">
+                    <ImageView android:layout_gravity="center" android:id="@id/calculator_iv" android:padding="5.0dip" android:layout_width="38.0dip" android:layout_height="38.0dip" android:src="@mipmap/ic_calculator2" />
+                    <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_more_down" android:layout_marginStart="5.0dip" />
+                </LinearLayout>
+                <TextView android:text="@string/change_application_icon" style="@style/common_setting_title_tv" />
+                <TextView android:text="@string/change_application_icon_explanation" android:layout_toStartOf="@id/calculator_iv_group" style="@style/common_setting_detail_tv" />
+            </RelativeLayout>
+            <View style="@style/common_setting_divider" />
+            <RelativeLayout android:id="@id/quick_unlock_group" style="@style/common_setting_rlyt">
+                <ImageView style="@style/common_setting_extend_iv" />
+                <TextView android:id="@id/quick_unlock_type_tv" android:text="@string/tap" style="@style/common_setting_detail_right_tv" />
+                <TextView android:text="@string/quick_unlock" style="@style/common_setting_title_tv" />
+                <TextView android:text="@string/quick_unlock_explanation" android:layout_toStartOf="@id/quick_unlock_type_tv" style="@style/common_setting_detail_tv" />
+            </RelativeLayout>
+            <View style="@style/common_setting_divider" />
+            <RelativeLayout android:id="@id/prohibit_long_press_tile_unlock_group" android:visibility="gone" style="@style/common_setting_rlyt">
+                <Switch android:id="@id/prohibit_long_press_tile_unlock_switch" android:checked="false" style="@style/common_setting_switch" />
+                <TextView android:text="@string/prohibit_long_press_tile_unlock" style="@style/common_setting_title_tv" />
+                <TextView android:text="@string/prohibit_long_press_tile_unlock_explanation" android:layout_toStartOf="@id/prohibit_long_press_tile_unlock_switch" style="@style/common_setting_detail_tv" />
+            </RelativeLayout>
+            <View android:visibility="gone" style="@style/common_setting_divider" />
+            <RelativeLayout android:id="@id/allow_fingerprint_unlock_fake_group" style="@style/common_setting_rlyt">
+                <Switch android:id="@id/allow_fingerprint_unlock_fake_switch" android:checked="false" style="@style/common_setting_switch" />
+                <TextView android:text="@string/fingerprint_lock" style="@style/common_setting_title_tv" />
+                <TextView android:text="@string/allow_fingerprint_unlock_fake_explanation" android:layout_toStartOf="@id/allow_fingerprint_unlock_fake_switch" style="@style/common_setting_detail_tv" />
+            </RelativeLayout>
+            <View style="@style/common_setting_divider" />
+            <RelativeLayout android:id="@id/incorrect_fingerprint_go_home_group" style="@style/common_setting_rlyt">
+                <Switch android:id="@id/incorrect_fingerprint_go_home_switch" style="@style/common_setting_switch" />
+                <TextView android:text="@string/incorrect_fingerprint_go_home" style="@style/common_setting_title_tv" />
+                <TextView android:text="@string/incorrect_fingerprint_go_home_explanation" android:layout_toStartOf="@id/incorrect_fingerprint_go_home_switch" style="@style/common_setting_detail_tv" />
+            </RelativeLayout>
+            <View style="@style/common_setting_divider" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

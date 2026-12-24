@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:paddingLeft="@dimen/activity_horizontal_margin" android:paddingTop="@dimen/activity_vertical_margin" android:paddingRight="@dimen/activity_horizontal_margin" android:paddingBottom="@dimen/activity_vertical_margin" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_gravity="center" android:id="@id/fake_icon_logo_iv" android:layout_width="150.0dip" android:layout_height="150.0dip" android:layout_margin="30.0dip" android:src="@mipmap/ic_fake_icon" />
+        <TextView android:textSize="@dimen/big_small" android:textColor="@color/primary_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/open_fake_icon_explanation1" />
+        <TextView android:textSize="@dimen/small" android:textColor="@color/secondary_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/open_fake_icon_explanation2" />
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="30.0dip">
+            <Button android:theme="@style/ButtonThemeGray" android:id="@id/open_fake_icon_btn" android:tag="@string/ignore_color" android:text="@string/open_fake_icon" style="@style/common_button" />
+            <Button android:id="@id/close_fake_icon_btn" android:visibility="gone" android:text="@string/close_fake_icon" style="@style/common_button" />
+        </FrameLayout>
+    </LinearLayout>
+</ScrollView>

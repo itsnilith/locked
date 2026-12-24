@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/group" android:background="?selectableItemBackground" android:padding="@dimen/item_margin" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/file_iv_flyt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_alignParentStart="true">
+        <ImageView android:layout_gravity="center" android:id="@id/app_icon_iv" android:layout_width="38.0dip" android:layout_height="38.0dip" />
+        <ImageView android:id="@id/app_selected_iv" android:visibility="gone" android:layout_width="38.0dip" android:layout_height="38.0dip" />
+    </FrameLayout>
+    <TextView android:textSize="@dimen/small" android:textColor="@color/primary_text" android:layout_gravity="center" android:id="@id/app_name_tv" android:padding="@dimen/item_margin" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_toEndOf="@id/file_iv_flyt" />
+</RelativeLayout>

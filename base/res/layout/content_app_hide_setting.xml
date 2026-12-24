@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@id/sort_mode_group" style="@style/common_setting_rlyt">
+            <ImageView style="@style/common_setting_extend_iv" />
+            <TextView android:text="@string/sort_mode" style="@style/common_setting_title_tv" />
+            <TextView android:id="@id/current_sort_mode_tv" style="@style/common_setting_detail_right_tv" />
+            <TextView android:text="@string/sort_mode_explanation" android:layout_toStartOf="@id/current_sort_mode_tv" style="@style/common_setting_detail_tv" />
+        </RelativeLayout>
+        <View style="@style/common_setting_divider" />
+        <RelativeLayout android:id="@id/hide_mode_group" style="@style/common_setting_rlyt">
+            <ImageView style="@style/common_setting_extend_iv" />
+            <TextView android:text="@string/hide_mode" style="@style/common_setting_title_tv" />
+            <TextView android:id="@id/current_hide_mode_tv" style="@style/common_setting_detail_right_tv" />
+            <TextView android:text="@string/hide_mode_explanation" android:layout_toStartOf="@id/current_hide_mode_tv" style="@style/common_setting_detail_tv" />
+        </RelativeLayout>
+        <View style="@style/common_setting_divider" />
+        <RelativeLayout android:id="@id/auto_hide_condition_group" style="@style/common_setting_rlyt">
+            <ImageView style="@style/common_setting_extend_iv" />
+            <TextView android:text="@string/auto_hide_condition" style="@style/common_setting_title_tv" />
+            <TextView android:id="@id/current_auto_hide_condition_tv" style="@style/common_setting_detail_right_tv" />
+            <TextView android:text="@string/auto_hide_condition_extension" android:layout_toStartOf="@id/current_auto_hide_condition_tv" style="@style/common_setting_detail_tv" />
+        </RelativeLayout>
+        <View style="@style/common_setting_divider" />
+        <RelativeLayout android:id="@id/lock_delay_group" style="@style/common_setting_rlyt">
+            <ImageView style="@style/common_setting_extend_iv" />
+            <TextView android:text="@string/lock_delay" style="@style/common_setting_title_tv" />
+            <TextView android:id="@id/current_lock_delay_status_tv" android:text="@string/no_open" style="@style/common_setting_detail_right_tv" />
+            <TextView android:text="@string/lock_delay_explanation" android:layout_toStartOf="@id/current_lock_delay_status_tv" style="@style/common_setting_detail_tv" />
+        </RelativeLayout>
+        <View android:id="@id/lock_delay_group_dv" style="@style/common_setting_divider" />
+        <LinearLayout android:orientation="vertical" android:id="@id/shortcut_mark_parent" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:id="@id/shortcut_mark_group" style="@style/common_setting_rlyt">
+                <Switch android:id="@id/shortcut_mark_switch" style="@style/common_setting_switch" />
+                <TextView android:text="@string/shortcut_mark" style="@style/common_setting_title_tv" />
+                <TextView android:text="@string/shortcut_mark_detail" android:layout_toStartOf="@id/shortcut_mark_switch" style="@style/common_setting_detail_tv" />
+            </RelativeLayout>
+            <View style="@style/common_setting_divider" />
+        </LinearLayout>
+        <RelativeLayout android:id="@id/hide_all_shortcut_group" style="@style/common_setting_rlyt">
+            <ImageView android:id="@id/one_key_hide_iv" style="@style/common_setting_extend_iv" />
+            <TextView android:text="@string/one_key_hide" style="@style/common_setting_title_tv" />
+            <TextView android:text="@string/one_key_hide_explanation" android:layout_toStartOf="@id/one_key_hide_iv" style="@style/common_setting_detail_tv" />
+        </RelativeLayout>
+        <View style="@style/common_setting_divider" />
+        <RelativeLayout android:id="@id/hide_all_fake_shortcut_group" style="@style/common_setting_rlyt">
+            <ImageView android:id="@id/one_key_fake_hide_iv" style="@style/common_setting_extend_iv" />
+            <TextView android:text="@string/one_key_fake_hide" style="@style/common_setting_title_tv" />
+            <TextView android:text="@string/one_key_fake_hide_explanation" android:layout_toStartOf="@id/one_key_fake_hide_iv" style="@style/common_setting_detail_tv" />
+        </RelativeLayout>
+        <View style="@style/common_setting_divider" />
+        <RelativeLayout android:id="@id/cancel_device_admin_group" style="@style/common_setting_rlyt">
+            <ImageView style="@style/common_setting_extend_iv" />
+            <TextView android:text="@string/cancel_device_admin" style="@style/common_setting_single_title_tv" />
+        </RelativeLayout>
+        <View style="@style/common_setting_divider" />
+    </LinearLayout>
+</ScrollView>

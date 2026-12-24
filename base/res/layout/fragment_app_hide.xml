@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/background" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.hld.anzenbokusu.widgets.SideBar android:id="@id/sideBar" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginEnd="30.0dip" />
+    <include layout="@layout/progress_loading" />
+    <com.google.android.material.floatingactionbutton.FloatingActionButton android:src="@mipmap/ic_fab_add" style="@style/fab_btn" />
+</FrameLayout>

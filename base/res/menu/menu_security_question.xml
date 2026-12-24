@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/my_birthday" android:orderInCategory="100" android:title="@string/my_birthday" />
+    <item android:id="@id/my_birthplace" android:orderInCategory="200" android:title="@string/my_birthplace" />
+    <item android:id="@id/my_mother_birthday" android:orderInCategory="300" android:title="@string/my_mother_birthday" />
+    <item android:id="@id/my_father_birthday" android:orderInCategory="400" android:title="@string/my_father_birthday" />
+    <item android:id="@id/custom_question" android:orderInCategory="500" android:title="@string/custom_question" />
+</menu>

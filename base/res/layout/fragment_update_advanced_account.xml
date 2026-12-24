@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/update_account_group" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/activity_vertical_margin" android:layout_alignParentBottom="true">
+        <ProgressBar android:layout_gravity="center" android:id="@id/button_pb" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <com.google.android.material.button.MaterialButton android:id="@id/update_account_btn" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" android:text="@string/update_to_advanced_account" style="@style/common_button2" />
+    </FrameLayout>
+    <androidx.core.widget.NestedScrollView android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/update_account_group">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <RelativeLayout style="@style/update_account_rlyt">
+                <ImageView android:id="@id/no_advertisement_iv" android:src="@mipmap/ic_account_no_advertisement" style="@style/update_account_iv" />
+                <TextView android:text="@string/no_advertisement" android:layout_toEndOf="@id/no_advertisement_iv" style="@style/update_account_title_tv" />
+                <TextView android:text="@string/no_advertisement_explanation" android:layout_toEndOf="@id/no_advertisement_iv" style="@style/update_account_detail_tv" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/create_folder_limit_group" style="@style/update_account_rlyt">
+                <ImageView android:id="@id/create_folder_limit_iv" android:src="@mipmap/ic_account_folder" style="@style/update_account_iv" />
+                <TextView android:text="@string/create_folder_limit" android:layout_toEndOf="@id/create_folder_limit_iv" style="@style/update_account_title_tv" />
+                <TextView android:text="@string/create_folder_limit_explanation" android:layout_toEndOf="@id/create_folder_limit_iv" style="@style/update_account_detail_tv" />
+            </RelativeLayout>
+            <RelativeLayout android:visibility="gone" style="@style/update_account_rlyt">
+                <ImageView android:id="@id/theme_change_iv" android:src="@mipmap/ic_account_theme_manager" style="@style/update_account_iv" />
+                <TextView android:text="@string/theme_change" android:layout_toEndOf="@id/theme_change_iv" style="@style/update_account_title_tv" />
+                <TextView android:text="@string/theme_change_explanation" android:layout_toEndOf="@id/theme_change_iv" style="@style/update_account_detail_tv" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/fake_icon_premium_group" style="@style/update_account_rlyt">
+                <ImageView android:id="@id/fake_icon_premium_iv" android:src="@mipmap/ic_account_fake" style="@style/update_account_iv" />
+                <TextView android:text="@string/fake_icon_premium" android:layout_toEndOf="@id/fake_icon_premium_iv" style="@style/update_account_title_tv" />
+                <TextView android:text="@string/fake_icon_premium_explanation" android:layout_toEndOf="@id/fake_icon_premium_iv" style="@style/update_account_detail_tv" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/hide_app_unlimited_group" style="@style/update_account_rlyt">
+                <ImageView android:id="@id/hide_app_unlimited_iv" android:src="@mipmap/ic_account_hide_app_unlimited_advanced" style="@style/update_account_iv" />
+                <TextView android:text="@string/hide_app_unlimited" android:layout_toEndOf="@id/hide_app_unlimited_iv" style="@style/update_account_title_tv" />
+                <TextView android:text="@string/hide_app_unlimited_explanation" android:layout_toEndOf="@id/hide_app_unlimited_iv" style="@style/update_account_detail_tv" />
+            </RelativeLayout>
+            <RelativeLayout style="@style/update_account_rlyt">
+                <ImageView android:id="@id/fingerprint_iv" android:src="@mipmap/ic_account_fingerprint" style="@style/update_account_iv" />
+                <TextView android:text="@string/fingerprint_unlock" android:layout_toEndOf="@id/fingerprint_iv" style="@style/update_account_title_tv" />
+                <TextView android:text="@string/fingerprint_unlock_explanation" android:layout_toEndOf="@id/fingerprint_iv" style="@style/update_account_detail_tv" />
+            </RelativeLayout>
+            <RelativeLayout style="@style/update_account_rlyt">
+                <ImageView android:id="@id/intruder_shoot_iv" android:src="@mipmap/ic_account_intruder_shoot_advanced" style="@style/update_account_iv" />
+                <TextView android:text="@string/intruder_shoot" android:layout_toEndOf="@id/intruder_shoot_iv" style="@style/update_account_title_tv" />
+                <TextView android:text="@string/intruder_shoot_explanation" android:layout_toEndOf="@id/intruder_shoot_iv" style="@style/update_account_detail_tv" />
+            </RelativeLayout>
+            <RelativeLayout style="@style/update_account_rlyt">
+                <ImageView android:id="@id/screen_shoot_forbid_iv" android:src="@mipmap/ic_account_screenshots_forbid" style="@style/update_account_iv" />
+                <TextView android:text="@string/screen_shoot_forbid" android:layout_toEndOf="@id/screen_shoot_forbid_iv" style="@style/update_account_title_tv" />
+                <TextView android:text="@string/screen_shoot_forbid_explanation" android:layout_toEndOf="@id/screen_shoot_forbid_iv" style="@style/update_account_detail_tv" />
+            </RelativeLayout>
+            <RelativeLayout style="@style/update_account_rlyt">
+                <ImageView android:id="@id/rock_close_iv" android:src="@mipmap/ic_account_rock_close_advanced" style="@style/update_account_iv" />
+                <TextView android:text="@string/rock_close" android:layout_toEndOf="@id/rock_close_iv" style="@style/update_account_title_tv" />
+                <TextView android:text="@string/rock_close_explanation" android:layout_toEndOf="@id/rock_close_iv" style="@style/update_account_detail_tv" />
+            </RelativeLayout>
+            <RelativeLayout style="@style/update_account_rlyt">
+                <ImageView android:id="@id/mock_space_password_iv" android:src="@mipmap/ic_account_mock_space_password_advanced" style="@style/update_account_iv" />
+                <TextView android:text="@string/mock_space_password" android:layout_toEndOf="@id/mock_space_password_iv" style="@style/update_account_title_tv" />
+                <TextView android:text="@string/mock_space_password_explanation" android:layout_toEndOf="@id/mock_space_password_iv" style="@style/update_account_detail_tv" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/random_keyboard_group" style="@style/update_account_rlyt">
+                <ImageView android:id="@id/random_keyboard_iv" android:src="@mipmap/ic_account_random_keyboard_advanced" style="@style/update_account_iv" />
+                <TextView android:text="@string/random_keyboard" android:layout_toEndOf="@id/random_keyboard_iv" style="@style/update_account_title_tv" />
+                <TextView android:text="@string/random_keyboard_explanation" android:layout_toEndOf="@id/random_keyboard_iv" style="@style/update_account_detail_tv" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/app_lock_fake_group" style="@style/update_account_rlyt">
+                <ImageView android:id="@id/app_lock_fake_iv" android:src="@mipmap/ic_account_app_lock_fake_advanced" style="@style/update_account_iv" />
+                <TextView android:text="@string/app_lock_fake" android:layout_toEndOf="@id/app_lock_fake_iv" style="@style/update_account_title_tv" />
+                <TextView android:text="@string/app_lock_fake_explanation" android:layout_toEndOf="@id/app_lock_fake_iv" style="@style/update_account_detail_tv" />
+            </RelativeLayout>
+            <RelativeLayout style="@style/update_account_rlyt">
+                <ImageView android:id="@id/time_password_iv" android:src="@mipmap/ic_account_time_password_advanced" style="@style/update_account_iv" />
+                <TextView android:text="@string/time_password" android:layout_toEndOf="@id/time_password_iv" style="@style/update_account_title_tv" />
+                <TextView android:text="@string/time_password_explanation" android:layout_toEndOf="@id/time_password_iv" style="@style/update_account_detail_tv" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/encrypt_folder_group" style="@style/update_account_rlyt">
+                <ImageView android:id="@id/encrypt_folder_iv" android:src="@mipmap/ic_account_encrypt_folder_advanced" style="@style/update_account_iv" />
+                <TextView android:text="@string/encrypt_folder" android:layout_toEndOf="@id/encrypt_folder_iv" style="@style/update_account_title_tv" />
+                <TextView android:text="@string/encrypt_folder_explanation" android:layout_toEndOf="@id/encrypt_folder_iv" style="@style/update_account_detail_tv" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/custom_wallpaper_group" style="@style/update_account_rlyt">
+                <ImageView android:id="@id/custom_wallpaper_iv" android:src="@mipmap/ic_account_custom_wallpaper_advanced" style="@style/update_account_iv" />
+                <TextView android:text="@string/custom_wallpaper" android:layout_toEndOf="@id/custom_wallpaper_iv" style="@style/update_account_title_tv" />
+                <TextView android:id="@id/custom_wallpaper_detail_tv" android:text="@string/custom_wallpaper_explanation" android:layout_toEndOf="@id/custom_wallpaper_iv" style="@style/update_account_detail_tv" />
+            </RelativeLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</RelativeLayout>
