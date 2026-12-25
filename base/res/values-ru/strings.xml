@@ -72,7 +72,7 @@
     <string name="account_or_password_incorrect">Аккаунт или пароль неверны</string>
     <string name="account_password">Пароль от аккаунта</string>
     <string name="account_status">Статус аккаунта</string>
-    <string name="account_update_success">Вы успешно обновились до премиум-аккаунта.</string>
+    <string name="account_update_success">Вы успешно обновились до -аккаунта.</string>
     <string name="add_app">Добавить приложение</string>
     <string name="add_bookmark">Добавить закладку</string>
     <string name="add_files_by_share">Добавить файлы с помощью общего доступа</string>
@@ -83,12 +83,12 @@
     <string name="add_to_vault">Добавить</string>
     <string name="added_a_bookmark">Закладка добавлена</string>
     <string name="address_already_copied">URL был скопирован в буфер обмена.</string>
-    <string name="advanced_account">Премиум</string>
+    <string name="advanced_account"></string>
     <string name="advanced_account_about_to_expired_msg">ваш премиальный период действителен в течение %1$d дней, пополнить сейчас?</string>
-    <string name="advanced_account_expired">Премиум истек</string>
-    <string name="advanced_account_expired_msg">Срок действия вашего премиум-аккаунта истек, перезаказать сейчас?</string>
-    <string name="advanced_account_function">Это Премиум-функция</string>
-    <string name="advanced_account_function_msg">Повысьте статус до Премиум-аккаунта, чтобы использовать эту и другие премиум-функции.</string>
+    <string name="advanced_account_expired"> истек</string>
+    <string name="advanced_account_expired_msg">Срок действия вашего -аккаунта истек, перезаказать сейчас?</string>
+    <string name="advanced_account_function">Это -функция</string>
+    <string name="advanced_account_function_msg">Повысьте статус до -аккаунта, чтобы использовать эту и другие -функции.</string>
     <string name="advanced_setting">Расширенные</string>
     <string name="advice">ОБРАТНАЯ СВЯЗЬ</string>
     <string name="after_exit_app">После выхода</string>
@@ -100,7 +100,7 @@
     <string name="alipay">Alipay</string>
     <string name="all_encrypted_files_export">Все зашифрованные файлы (кроме файлов в корзине) будут дешифрованы и экспортированы по пути Locked/Export в корневой каталог устройства. Вы уверены, что хотите экспортировать?</string>
     <string name="all_encrypted_files_restore">Все зашифрованные файлы (кроме файлов в корзине) будут дешифрованы и восстановлены по первоначальному пути. Вы уверены, что хотите восстановить?</string>
-    <string name="allow_fingerprint_unlock_fake">Разрешить вход по отпечатку пальца (Премиум)</string>
+    <string name="allow_fingerprint_unlock_fake">Разрешить вход по отпечатку пальца</string>
     <string name="allow_fingerprint_unlock_fake_explanation">Отпечаток пальца разрешен для входа в LOCKED через Калькулятор</string>
     <string name="already_copy_result">Копировать результаты операции</string>
     <string name="already_expired">Истекло</string>
@@ -134,7 +134,7 @@
     <string name="app_lock_fake">Маскировка блокировки</string>
     <string name="app_lock_fake_explanation">Показать Подменное диалоговое окно, чтобы другие не пытались прорваться</string>
     <string name="app_lock_fake_introduce">Длительно зажмите кнопку «ОК».</string>
-    <string name="app_lock_fake_premium">Маскировка блокировки (Премиум)</string>
+    <string name="app_lock_fake_premium">Маскировка блокировки</string>
     <string name="app_lock_help_part1">«Блокировка приложений» - это доступность для блокировки приложений, нужно убедиться, что переключатель доступности включен и фоновый режим работает.</string>
     <string name="app_lock_help_part2">"Переключатель специальных возможностей может быть неожиданно выключен, пожалуйста, включите переключатель специальных возможностей. 
 
@@ -200,14 +200,14 @@
     <string name="backuping">"Обработка … 
 
 Это может занять несколько минут. Пожалуйста, НЕ ВЫКЛЮЧАЙТЕ телефон и не используйте другие приложения."</string>
-    <string name="bargain_sale_content_text">Перейти на премиум-аккаунт. Распродажа …</string>
+    <string name="bargain_sale_content_text">Перейти на -аккаунт. Распродажа …</string>
     <string name="bargain_sale_msg">Планы \"Навсегда\" уже в продаже, мероприятие скоро закончится!</string>
     <string name="bargain_sale_title">Скидка</string>
-    <string name="before_day">"%d  дней назад"</string>
+    <string name="before_day">"%d дней назад"</string>
     <string name="before_half_hour">полчаса назад</string>
-    <string name="before_hour">"%d  час. назад"</string>
-    <string name="before_month">"%d  мес. назад"</string>
-    <string name="before_year">"%d  год (лет) назад"</string>
+    <string name="before_hour">"%d час. назад"</string>
+    <string name="before_month">"%d мес. назад"</string>
+    <string name="before_year">"%d год (лет) назад"</string>
     <string name="binary_system">Двоичный</string>
     <string name="black_hole_intruduce">BlackHole может заморозить приложения, которые вы редко использовали, и скрыть приложения, которые вы не хотите, чтобы другие видели.</string>
     <string name="bottom">Вниз</string>
@@ -370,10 +370,10 @@
     <string name="credit">Credit</string>
     <string name="current_encrypt_mode_explanation">Полный: шифрует все биты файла. Подходит для небольших файлов для высокого уровня безопасности. Упрощенный: обрабатывает только имена файлов. Подходит для больших файлов с невысоким уровнем необходимой безопасности.</string>
     <string name="current_open_number">Текущий номер ланчера %1$s, нажмите здесь, чтобы изменить.</string>
-    <string name="custom_app_hide_wallpaper">Пользовательские обои (Премиум)</string>
+    <string name="custom_app_hide_wallpaper">Пользовательские обои</string>
     <string name="custom_color">Пользовательский цвет</string>
     <string name="custom_define">Пользовательский</string>
-    <string name="custom_picture">Пользовательское изображение (Премиум)</string>
+    <string name="custom_picture">Пользовательское изображение</string>
     <string name="custom_picture_out_of_memory">В зависимости от размера изображения, переполнение памяти может легко произойти на младших моделях или когда на устройстве недостаточно памяти, что приведет к сбою в работе приложения.</string>
     <string name="custom_question">Пользовательский вопрос</string>
     <string name="custom_wallpaper">Пользовательские обои</string>
@@ -401,7 +401,7 @@
     <string name="default_fragment_explanation">Фрагмент отображения по умолчанию после запуска приложения</string>
     <string name="default_wallpaper">Обои по умолчанию</string>
     <string name="degrade_to_free_account">Даунгрейд</string>
-    <string name="degrade_to_free_account_success">Ваш акаунт был понижен до бесплатной учетной записи, все премиум-функции аннулированы!</string>
+    <string name="degrade_to_free_account_success">Ваш акаунт был понижен до бесплатной учетной записи, все -функции аннулированы!</string>
     <string name="delete">Удалить</string>
     <string name="delete_bookmark">Удалить закладку</string>
     <string name="delete_bookmark_msg">Вы уверены, что хотите удалить эту закладку?</string>
@@ -510,7 +510,7 @@
     <string name="fake_calculator_icon_explanation">Замаскируйте LOCKED под калькулятор.</string>
     <string name="fake_icon">Маскировка иконки</string>
     <string name="fake_icon_explanation">Замаскируйте LOCKED под конвертер.</string>
-    <string name="fake_icon_premium">Маскировка иконки (Премиум)</string>
+    <string name="fake_icon_premium">Маскировка иконки</string>
     <string name="fake_icon_premium_explanation">Замаскируйте LOCKED под \"BlackHole\"</string>
     <string name="fake_icon_setting">Маскировка иконки</string>
     <string name="fake_lock_unlock">Блокировка Маскировки</string>
@@ -558,7 +558,7 @@
     <string name="find_way">Получить Путь</string>
     <string name="finger_identification_failed">Не удалось распознать отпечаток пальца, у вас есть еще %1$d попыток.</string>
     <string name="finger_identification_failed_one">Невозможно распознать отпечаток пальца, у вас есть еще 1 попытка.</string>
-    <string name="fingerprint_lock">Отпечаток пальца (Премиум)</string>
+    <string name="fingerprint_lock">Отпечаток пальца</string>
     <string name="fingerprint_lock_explanation">Использовать отпечаток пальца при разблокировке</string>
     <string name="fingerprint_show">Дисплей блокировки отпечатков пальцев</string>
     <string name="fingerprint_show_explanation">Интерфейс разблокировки отображает мод отпечатка пальца</string>
@@ -581,14 +581,14 @@
     <string name="found_old_encrypted_files_msg">Обнаружено, что у вас есть файлы, зашифрованные с версией до V1.2, пожалуйста, используйте опцию \"Ручной поиск\".</string>
     <string name="found_order">Найден незаконченный заказ: %1$s</string>
     <string name="free_account">Бесплатно</string>
-    <string name="free_account_encrypt_file_count_msg">Бесплатная учетная запись может скрывать до 100 файлов одновременно. Повысьте статус до премиум-аккаунта, чтобы скрыть неограниченное количество файлов и использовать другие премиум-функции.</string>
-    <string name="free_account_hide_app_count_msg">Бесплатная учетная запись может скрывать только до 10 приложений одновременно. Повысьте статус до премиум-аккаунта, чтобы скрыть неограниченное количество приложений и использовать другие премиум-функции.</string>
+    <string name="free_account_encrypt_file_count_msg">Бесплатная учетная запись может скрывать до 100 файлов одновременно. Повысьте статус до -аккаунта, чтобы скрыть неограниченное количество файлов и использовать другие -функции.</string>
+    <string name="free_account_hide_app_count_msg">Бесплатная учетная запись может скрывать только до 10 приложений одновременно. Повысьте статус до -аккаунта, чтобы скрыть неограниченное количество приложений и использовать другие -функции.</string>
     <string name="free_trial">ПОПРОБУЙТЕ БЕСПЛАТНО</string>
-    <string name="free_trial_msg">Получите премиум-аккаунт на 3 дня бесплатно, насладитесь премиум-функциями!</string>
-    <string name="free_update_account">Получите Премиум бесплатно</string>
-    <string name="free_update_account_msg">Получите премиум-аккаунт на 3 дня бесплатно, наслайждайтесь премиум-функциями!</string>
-    <string name="free_update_advanced_account">ПОЛУЧИТЬ ПРЕМИУМ БЕСПЛАТНО</string>
-    <string name="free_update_success">Вы обновили премиум-аккаунт бесплатно (действует в течение 3 дней).</string>
+    <string name="free_trial_msg">Получите -аккаунт на 3 дня бесплатно, насладитесь -функциями!</string>
+    <string name="free_update_account">Account settings</string>
+    <string name="free_update_account_msg">Получите -аккаунт на 3 дня бесплатно, наслайждайтесь -функциями!</string>
+    <string name="free_update_advanced_account">Account settings</string>
+    <string name="free_update_success">Вы обновили -аккаунт бесплатно (действует в течение 3 дней).</string>
     <string name="free_version">Бесплатная версия</string>
     <string name="freeze">Заморозка</string>
     <string name="friend_share">Поделиться</string>
@@ -625,7 +625,7 @@
     <string name="hide_app_icon">Скрыть значок приложения</string>
     <string name="hide_app_icon_before_needs_prompt">Пожалуйста, попробуйте следующие методы в первую очередь.</string>
     <string name="hide_app_icon_msg">Используя функцию «Скрыть значок приложения», вы должны убедиться, что приложение не закрыто. В некоторых особых случаях ланчер может быть недействительным, продолжить ли работу?</string>
-    <string name="hide_app_icon_premium">Скрыть значок приложения (Премиум)</string>
+    <string name="hide_app_icon_premium">Скрыть значок приложения</string>
     <string name="hide_app_success">%1$d приложений успешно скрыты.</string>
     <string name="hide_app_unlimited">Скрыть неограниченное количество приложений</string>
     <string name="hide_app_unlimited_explanation">Нет ограничений по количеству одновременно скрытых приложений</string>
@@ -708,7 +708,7 @@
     <string name="intruder_shoot">Селфи взломщика</string>
     <string name="intruder_shoot_explanation">Если пароль для разблокировки LOCKED введен неправильно, будет сделана фотография злоумышленника</string>
     <string name="intruder_shoot_msg_privacy_browser">Автоматически делает снимок злоумышленника во время попытки проникнуть в секретное хранилище</string>
-    <string name="intruder_shoot_premium">Селфи взломщика (Премиум)</string>
+    <string name="intruder_shoot_premium">Селфи взломщика</string>
     <string name="invalid_account">Обнаружена аномальная активность аккаунта. Пожалуйста, повысьте статус своего аккаунта. Если у вас есть какие-либо возражения, пожалуйста, свяжитесь с нами!</string>
     <string name="just_now">прямо сейчас</string>
     <string name="key_password3">CnUI</string>
@@ -744,7 +744,7 @@
     <string name="login_validate">Войдите, чтобы подтвердить</string>
     <string name="logoff">Выход</string>
     <string name="logoff_msg">Вы уверены, что хотите выйти из своего аккаунта?</string>
-    <string name="logoff_msg_premium">После выхода все настройки премиум-функции будут сброшены. Вы уверены, что хотите выйти из своего аккаунта?</string>
+    <string name="logoff_msg_premium">После выхода все настройки -функции будут сброшены. Вы уверены, что хотите выйти из своего аккаунта?</string>
     <string name="long_tap">Долгое нажатие</string>
     <string name="manage_subscriptions">Управление подписками</string>
     <string name="meet_pay_problem_contact_us">Если у вас есть проблемы с оплатой, пожалуйста, свяжитесь с нами незамедлительно.</string>
@@ -753,7 +753,7 @@
     <string name="mock_space_password">Подменное хранилище</string>
     <string name="mock_space_password_and_password_same">Поддельный PIN-код совпадает с PIN-кодом разблокировки</string>
     <string name="mock_space_password_explanation">Имитация содержимого при разблокировке LOCKED с использованием подложного пароля</string>
-    <string name="mock_space_password_premium">Подменное хранилище (Премиум)</string>
+    <string name="mock_space_password_premium">Подменное хранилище</string>
     <string name="mock_space_password_set_success">Установлено успешно</string>
     <string name="more">Больше</string>
     <string name="more_detail">Подробнее</string>
@@ -878,7 +878,7 @@ Os aplicativos que requerem acesso ao armazenamento externo devem solicitar aces
 2.Надежно сохраните пароль."</string>
     <string name="one_time">Однократно</string>
     <string name="only_digits_password">только цифры разрешены для пароля.</string>
-    <string name="only_vip_support_encrypt_folder">Только премиум-аккаунт может шифровать папки. Повысьте статус до премиум-аккаунт для шифрования папок и использования других премиум-функций.</string>
+    <string name="only_vip_support_encrypt_folder">Только -аккаунт может шифровать папки. Повысьте статус до -аккаунт для шифрования папок и использования других -функций.</string>
     <string name="open_accessibility_introduce">Найдите на экране приложение LOCKED и включите его.</string>
     <string name="open_accessibility_introduce_fake">Найдите на экране приложение Калькулятор и включите его.</string>
     <string name="open_app_failed_msg">Это приложение не может быть запущено. Служебное приложение и удаленное приложение не могут быть открыты. Если такой проблемы нет, удалите приложение и добавьте его заново.</string>
@@ -966,7 +966,7 @@ Os aplicativos que requerem acesso ao armazenamento externo devem solicitar aces
     <string name="pay_price_us">US$%1$.2f</string>
     <string name="pay_record">Записи о платежах</string>
     <string name="pay_success">оплаченный</string>
-    <string name="pay_title">Перейти на Премиум(%1$s)</string>
+    <string name="pay_title">Account settings</string>
     <string name="paying">Платеж</string>
     <string name="permission_btn_next">ПРЕДОСТАВИТЬ</string>
     <string name="permission_camera">Камера</string>
@@ -995,7 +995,7 @@ Os aplicativos que requerem acesso ao armazenamento externo devem solicitar aces
     <string name="please_specify_an_encryption_method_for_the_files">Пожалуйста, укажите метод шифрования для файлов</string>
     <string name="please_wait">Пожалуйста, подождите…</string>
     <string name="premium">Account</string>
-    <string name="premium_version">Премиум версия</string>
+    <string name="premium_version"> версия</string>
     <string name="press_again_exit">Нажмите еще раз, чтобы выйти</string>
     <string name="primary_color">Основной цвет</string>
     <string name="primary_color_explanation">Установите основной цвет вашей пользовательской темы</string>
@@ -1004,7 +1004,7 @@ Os aplicativos que requerem acesso ao armazenamento externo devem solicitar aces
     <string name="privacy_policy">Политика приватности</string>
     <string name="privacy_policy_has_link"><u>Политика приватности</u></string>
     <string name="probation_account">Пробная</string>
-    <string name="probation_account_about_to_expired_msg">Пробный период аккаунта истекает. Желаете перейти на премиум-аккаунт?</string>
+    <string name="probation_account_about_to_expired_msg">Пробный период аккаунта истекает. Желаете перейти на -аккаунт?</string>
     <string name="probation_account_expired">Пробное время истекло</string>
     <string name="probation_account_expired_msg">Срок действия вашего пробного аккаунта истек.</string>
     <string name="process_lost_file_auto_success_msg">Обработка завершена, путь восстановления: папка Locked/LostFileRestore в корневом каталоге устройства.</string>
@@ -1025,7 +1025,7 @@ Os aplicativos que requerem acesso ao armazenamento externo devem solicitar aces
     <string name="random">Случайный</string>
     <string name="random_keyboard">Произвольный пароль</string>
     <string name="random_keyboard_explanation">Пароль будет отличаться каждый раз</string>
-    <string name="random_keyboard_premium">Клавиатура с произвольным паролем (Премиум)</string>
+    <string name="random_keyboard_premium">Клавиатура с произвольным паролем</string>
     <string name="random_skin">Случайная тема</string>
     <string name="random_skin_explanation">Установить случайный цвет при запуске</string>
     <string name="rate_5">ОЦЕНИТЬ</string>
@@ -1105,7 +1105,7 @@ Os aplicativos que requerem acesso ao armazenamento externo devem solicitar aces
     <string name="right">Направо</string>
     <string name="rock_close">Встряхивание</string>
     <string name="rock_close_explanation">Встряхнуть телефон для перехода на домашний экран</string>
-    <string name="rock_close_premium">Встряхивание (Премиум)</string>
+    <string name="rock_close_premium">Встряхивание</string>
     <string name="roger">ПОНЯТНО</string>
     <string name="rotate">Поворот</string>
     <string name="s1">Сохранить изображение</string>
@@ -1129,7 +1129,7 @@ Os aplicativos que requerem acesso ao armazenamento externo devem solicitar aces
     <string name="screen_off_rehide_app">Приложение будет скрыто после отключения экрана.</string>
     <string name="screen_shoot_forbid">Запретить скриншоты</string>
     <string name="screen_shoot_forbid_explanation">Блокировать скриншоты всех интерфейсов в приложении</string>
-    <string name="screen_shoot_forbid_premium">Запретить скриншоты (Премиум)</string>
+    <string name="screen_shoot_forbid_premium">Запретить скриншоты</string>
     <string name="screen_short">Скриншоты</string>
     <string name="sd_card">SD Card</string>
     <string name="search">Поиск</string>
@@ -1271,7 +1271,7 @@ Os aplicativos que requerem acesso ao armazenamento externo devem solicitar aces
     <string name="theme">Тема</string>
     <string name="theme_change">Менеджер тем оформления</string>
     <string name="theme_change_explanation">Настройте внешний вид приложения так, как вы хотите</string>
-    <string name="theme_manager">Менеджер Темы (Премиум)</string>
+    <string name="theme_manager">Менеджер Темы</string>
     <string name="theme_manager_cal">Менеджер тем</string>
     <string name="three_minute">3 минуты</string>
     <string name="three_time">Три раза</string>
@@ -1295,7 +1295,7 @@ Os aplicativos que requerem acesso ao armazenamento externo devem solicitar aces
     <string name="unable_open_db">Unable to open the database file, you may need to restart your phone.</string>
     <string name="unbind">Отвязать</string>
     <string name="unbind_account_msg">После отмены привязки ваша учетная запись выйдет из системы. Вы уверены, что хотите отменить привязку?</string>
-    <string name="unbind_advanced_account_msg">После отмены привязки ваша учетная запись выйдет из системы и все настройки премиум-функций будут сброшены. Вы уверены, что хотите отвязать?</string>
+    <string name="unbind_advanced_account_msg">После отмены привязки ваша учетная запись выйдет из системы и все настройки -функций будут сброшены. Вы уверены, что хотите отвязать?</string>
     <string name="unbind_explanation">Одну и ту же учетную запись можно зарегистрировать только на одном устройстве одновременно. Пожалуйста, отсоедините, прежде чем прошивать или входить в систему на других устройствах.</string>
     <string name="unbind_explanation_plus">Одна и та же учетная запись может поддерживать вход на 3 устройствах одновременно. Пожалуйста, отсоедините, прежде чем прошить.</string>
     <string name="unbind_simple">UNBIND</string>
@@ -1319,16 +1319,16 @@ Os aplicativos que requerem acesso ao armazenamento externo devem solicitar aces
     <string name="unlock_mode_number">PIN-код</string>
     <string name="unlock_mode_setting">Тип блокировки</string>
     <string name="unlock_mode_time">PIN-код по времени</string>
-    <string name="unlock_mode_time_premium">PIN-код по времени (Премиум)</string>
+    <string name="unlock_mode_time_premium">PIN-код по времени</string>
     <string name="unlock_wallpaper">Обои экрана блокировки</string>
     <string name="unregister_email">Незарегистрированный адрес электронной почты.</string>
     <string name="update">ОБНОВИТЬ</string>
-    <string name="update_account">Перейти на Премиум</string>
-    <string name="update_and_restore_account">Перейти на Премиум / Восстановить покупки</string>
+    <string name="update_account">Account settings</string>
+    <string name="update_and_restore_account">Account settings</string>
     <string name="update_app">Обновить</string>
     <string name="update_content">Changelog:</string>
     <string name="update_now">ПОВЫСИТЬ СТАТУС</string>
-    <string name="update_to_advanced_account">Перейти на Премиум</string>
+    <string name="update_to_advanced_account">Account settings</string>
     <string name="updating_account_info">Обновление информации об аккаунте…</string>
     <string name="upgrading_database">Обновление базы данных…</string>
     <string name="use_fingerprint_unlock">Используйте отпечаток пальца для разблокировки</string>

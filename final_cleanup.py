@@ -253,6 +253,237 @@ source=source.replace('    const-string p1, "vault_premium_account"\n\n    .line
                       '    const-string p1, "vault_premium_account"\n\n    .line 2\n    .line 3\n    const/4 v0, 0x1',1)
 preference.write_text(source)
 
+# Normalize the MaterialDrawer library's dark palette as well as the custom
+# drawer rows. Those library colors were still pointing at legacy gray/Roboto
+# styling when the app selected its dark theme.
+colors=BASE/'res/values/colors.xml'
+source=colors.read_text()
+dark_palette={
+    'material_drawer_dark_background':'#0E0E0F',
+    'material_drawer_dark_divider':'#353537',
+    'material_drawer_dark_header_selection_text':'#FAF9F7',
+    'material_drawer_dark_hint_icon':'#B9B7B6',
+    'material_drawer_dark_hint_text':'#B9B7B6',
+    'material_drawer_dark_primary_icon':'#FAF9F7',
+    'material_drawer_dark_primary_text':'#FAF9F7',
+    'material_drawer_dark_secondary_text':'#B9B7B6',
+    'material_drawer_dark_selected':'#443133',
+    'material_drawer_dark_selected_text':'#FF9290',
+}
+for name,value in dark_palette.items():
+    pattern=r'(<color name="'+re.escape(name)+r'"[^>]*>).*?(</color>)'
+    source=re.sub(pattern,lambda m:m.group(1)+value+m.group(2),source,count=1,flags=re.S)
+colors.write_text(source)
+
+# Normalize all locale-specific paid-tier copy. Keep the original string IDs,
+# but avoid translated variants such as "full edition" or "premium account"
+# appearing beside features in Settings.
+neutral_labels={
+    'random_keyboard_premium':'Random Password Keyboard',
+    'app_lock_fake_premium':'Lock Disguise',
+    'fake_icon_premium':'Icon Disguise',
+    'hide_app_icon_premium':'Hide App Icon',
+    'intruder_shoot_premium':'Intruder Selfie',
+    'rock_close_premium':'Shake Close',
+    'screen_shoot_forbid_premium':'Prohibit Screenshots',
+    'theme_manager':'Theme Manager',
+    'fingerprint_lock':'Fingerprint Unlock',
+    'unlock_mode_time_premium':'Time PIN',
+    'primary_color_premium':'Primary Color',
+    'accent_color_premium':'Accent Color',
+    'custom_app_hide_wallpaper':'Custom App Wallpaper',
+    'custom_picture':'Custom Picture',
+    'allow_fingerprint_unlock_fake':'Fingerprint Unlock',
+    'mock_space_password_premium':'Fake Vault',
+    'premium':'Account',
+    'premium_key':'Account key',
+    'premium_version':'Free version',
+    'advanced_account':'Account',
+    'advanced_account_expired':'Account unavailable',
+    'advanced_account_function':'Feature unavailable',
+    'advanced_account_function_msg':'This feature is available in this build.',
+    'update_account':'Account settings',
+    'update_and_restore_account':'Account settings',
+    'update_to_advanced_account':'Account settings',
+    'free_update_account':'Account settings',
+    'free_update_advanced_account':'Account settings',
+    'pay_title':'Account settings',
+}
+paid_markers=(
+    r'(?i)premium\s+accounts?', r'(?i)premium\s+features?',
+    r'(?i)premium\s+versions?', r'(?i)full\s+versions?',
+    r'高级账户|高級賬戶|高级版|高級版|プレミアム|Премиум|премиум',
+    r'النسخة\s+الكاملة|versión\s+completa|versão\s+completa',
+)
+for locale_file in (BASE/'res').glob('values*/strings.xml'):
+    source=locale_file.read_text()
+    if locale_file.parent.name in ('values','values-en','values-en-rAU','values-en-rCA','values-en-rGB','values-en-rIN'):
+        for name,label in neutral_labels.items():
+            pattern=r'(^[ \t]*<string name="'+re.escape(name)+r'"[^>]*>).*?(</string>)'
+            source=re.sub(pattern,lambda m:m.group(1)+label+m.group(2),source,count=1,flags=re.S|re.M)
+    def clean_paid_copy(match):
+        content=match.group(2)
+        for marker in paid_markers:
+            content=re.sub(marker,'',content)
+        content=re.sub(r'(?i)[ \t]*\([ \t]*\)', '', content)
+        content=re.sub(r' +([,.;:!?])',r'\1',content)
+        content=re.sub(r'([A-Za-z])  +',r'\1 ',content)
+        return match.group(1)+content+match.group(3)
+    source=re.sub(r'(^[ \t]*<string\b[^>]*>)(.*?)(</string>)',clean_paid_copy,source,flags=re.S|re.M)
+    for name,label in {
+        'free_update_account':'Account settings',
+        'free_update_advanced_account':'Account settings',
+        'update_account':'Account settings',
+        'update_and_restore_account':'Account settings',
+        'update_to_advanced_account':'Account settings',
+        'pay_title':'Account settings',
+    }.items():
+        pattern=r'(^[ \t]*<string name="'+re.escape(name)+r'"[^>]*>).*?(</string>)'
+        source=re.sub(pattern,lambda m:m.group(1)+label+m.group(2),source,count=1,flags=re.S|re.M)
+    locale_file.write_text(source)
+
+# Records inside an existing vault were written under the account that was
+# active when they were encrypted. When the unlock PIN later changes, the app
+# filters every folder/file query by the *current* account, so a vault whose
+# rows still carry the previous account renders as "No files" even though the
+# database opens correctly. Keep those rows visible by also registering every
+# account that is actually present in the vault. This is read-only: no row in
+# the vault database is rewritten, re-tagged, or re-encrypted.
+z7 = BASE / "smali_classes2/z7.smali"
+value = z7.read_text()
+session_field = "Wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwq"
+
+if session_field not in value:
+    marker = ".field private static volatile Wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww:Lz7;\n"
+    if marker not in value:
+        raise SystemExit("z7 static field anchor missing")
+    value = value.replace(
+        marker,
+        marker + "\n.field private static " + session_field + ":Lcom/hld/anzenbokusu/db/entity/DaoSession;\n",
+        1,
+    )
+
+ctor_anchor = "    iput-object v0, p0, Lz7;->Wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww:Lcom/hld/anzenbokusu/db/entity/DaoSession;\n"
+if "sput-object v0, Lz7;->" + session_field not in value:
+    if ctor_anchor not in value:
+        raise SystemExit("z7 constructor anchor missing")
+    value = value.replace(
+        ctor_anchor,
+        ctor_anchor + "\n    .line 121\n    sput-object v0, Lz7;->" + session_field + ":Lcom/hld/anzenbokusu/db/entity/DaoSession;\n",
+        1,
+    )
+
+scan = """    .line 69
+    :try_start_a
+    sget-object v3, Lz7;->SESSIONFIELD:Lcom/hld/anzenbokusu/db/entity/DaoSession;
+
+    if-eqz v3, :cond_scan_done
+
+    invoke-virtual {v3}, Lcom/hld/anzenbokusu/db/entity/DaoSession;->getSafeBoxDao()Lcom/hld/anzenbokusu/db/entity/SafeBoxDao;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Lorg/greenrobot/greendao/Wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww;->loadAll()Ljava/util/List;
+
+    move-result-object v3
+
+    invoke-interface {v3}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v3
+
+    :goto_scan
+    invoke-interface {v3}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_scan_done
+
+    invoke-interface {v3}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Lcom/hld/anzenbokusu/db/entity/SafeBox;
+
+    invoke-virtual {v4}, Lcom/hld/anzenbokusu/db/entity/SafeBox;->getAccount()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static {v4}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v5
+
+    if-nez v5, :goto_scan
+
+    sget-object v5, Lz7;->Wwwwwwwwwwwwwwwwwwwwwwwwwwwww:Ljava/util/List;
+
+    invoke-interface {v5, v4}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
+
+    move-result v5
+
+    if-nez v5, :goto_scan
+
+    sget-object v5, Lz7;->Wwwwwwwwwwwwwwwwwwwwwwwwwwwww:Ljava/util/List;
+
+    invoke-interface {v5, v4}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    goto :goto_scan
+
+    :cond_scan_done
+    :try_end_a
+    .catch Ljava/lang/Throwable; {:try_start_a .. :try_end_a} :catch_a
+
+    goto :goto_scan_exit
+
+    :catch_a
+    move-exception v3
+
+    :goto_scan_exit
+    return-void
+.end method
+""".replace("SESSIONFIELD", session_field)
+
+if "goto_scan" not in value:
+    refresh_tail = (
+        "    .line 66\n"
+        "    sput-object v0, Lz7;->Wwwwwwwwwwwwwwwwwwwwwwwwwwwwwww:Ljava/lang/String;\n\n"
+        "    .line 67\n"
+        "    .line 68\n"
+        "    return-void\n"
+        ".end method\n"
+    )
+    if refresh_tail not in value:
+        raise SystemExit("z7 account refresh anchor missing")
+    value = value.replace(refresh_tail, refresh_tail.replace("    return-void\n.end method\n", "") + scan, 1)
+    value = value.replace(
+        ".method private static Wwwwwwwwwwwwwwwwwwwwwwwwwwwwwvv()V\n    .locals 3\n",
+        ".method private static Wwwwwwwwwwwwwwwwwwwwwwwwwwwwwvv()V\n    .locals 6\n",
+        1,
+    )
+z7.write_text(value)
+
+# The drawer header subtitle used to advertise the old paid tier ("Free
+# version"). Use the product name so the header stays on-brand.
+strings = BASE / "res/values/strings.xml"
+value = strings.read_text()
+for name in ("free_version", "premium_version"):
+    pattern = r'(<string name="' + name + r'"[^>]*>).*?(</string>)'
+    value = re.sub(pattern, lambda m: m.group(1) + "Locked" + m.group(2), value, count=1, flags=re.S)
+strings.write_text(value)
+
+# The vault rename is performed by Samsung My Files/MediaProvider because
+# external-storage directories are provider-owned on modern Android. The
+# app deliberately contains no copy/delete fallback that could risk data.
+for path in (
+    BASE/'smali_classes2/qx0.smali',
+    BASE/'smali_classes2/com/hld/anzenbokusu/App.smali',
+    BASE/'smali_classes2/com/hld/anzenbokusu/mvp/ui/activity/SplashActivity.smali',
+):
+    source=path.read_text()
+    source=re.sub(r'(?ms)^\.method public static Wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwv\(\)[VZ]\n.*?^\.end method\n?', '', source)
+    source=re.sub(r'(?m)^    invoke-static \{\}, Lqx0;->Wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwv\(\)V\n', '', source)
+    source=re.sub(r'\n{4,}', '\n\n\n', source)
+    path.write_text(source)
+
 # The night-qualified drawer resources must use the same metrics and text
 # styles as day mode; shared rows are normalized by locked_ui.py.
 

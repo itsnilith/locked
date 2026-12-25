@@ -67,7 +67,7 @@
     <string name="account_or_password_incorrect">アカウントまたはパスワードが間違っています。</string>
     <string name="account_password">アカウントパスワード</string>
     <string name="account_status">アカウントのステータス</string>
-    <string name="account_update_success">プレミアムアカウントにアップグレードしました。</string>
+    <string name="account_update_success">アカウントにアップグレードしました。</string>
     <string name="add_app">アプリを追加</string>
     <string name="add_bookmark">ブックマークを追加</string>
     <string name="add_files_by_share">共有によるファイルの追加</string>
@@ -78,12 +78,12 @@
     <string name="add_to_vault">ボールトに追加</string>
     <string name="added_a_bookmark">ブックマークを追加しました。</string>
     <string name="address_already_copied">アドレスがクリップボードにコピーされました</string>
-    <string name="advanced_account">プレミアム</string>
-    <string name="advanced_account_about_to_expired_msg">あなたのプレミアムアカウントはまだ%1$d日有効です、今すぐ更新しますか？</string>
-    <string name="advanced_account_expired">プレミアム期限切れ</string>
-    <string name="advanced_account_expired_msg">あなたのプレミアムアカウントは期限が切れています、それを支払い続けますか？</string>
-    <string name="advanced_account_function">これはプレミアム機能です</string>
-    <string name="advanced_account_function_msg">この機能およびその他のプレミアム機能を使用するには、プレミアムアカウントにアップグレードしてください。</string>
+    <string name="advanced_account"></string>
+    <string name="advanced_account_about_to_expired_msg">あなたのアカウントはまだ%1$d日有効です、今すぐ更新しますか？</string>
+    <string name="advanced_account_expired">期限切れ</string>
+    <string name="advanced_account_expired_msg">あなたのアカウントは期限が切れています、それを支払い続けますか？</string>
+    <string name="advanced_account_function">これは機能です</string>
+    <string name="advanced_account_function_msg">この機能およびその他の機能を使用するには、アカウントにアップグレードしてください。</string>
     <string name="advanced_setting">上級設定</string>
     <string name="advice">フィードバック</string>
     <string name="after_exit_app">Lockedを終了した後</string>
@@ -95,7 +95,7 @@
     <string name="alipay">Alipay</string>
     <string name="all_encrypted_files_export">暗号化されたすべてのファイル（ごみ箱の中のファイルを除く）は復号化され、デバイスストレージのルートディレクトリLocked/Exportフォルダにエクスポートされます。エクスポートしてよろしいですか？</string>
     <string name="all_encrypted_files_restore">暗号化されたすべてのファイル（ごみ箱内のファイルを除く）は復号化されて元のパスに復元されます。回復してもよろしいですか？</string>
-    <string name="allow_fingerprint_unlock_fake">指紋アクセスを許可する(プレミアム)</string>
+    <string name="allow_fingerprint_unlock_fake">指紋アクセスを許可する</string>
     <string name="allow_fingerprint_unlock_fake_explanation">指紋は電卓からLockedのロックを解除することが許可されています</string>
     <string name="already_copy_result">操作結果をコピーする</string>
     <string name="already_expired">期限切れ</string>
@@ -124,7 +124,7 @@
     <string name="app_lock_fake">ロックの偽装</string>
     <string name="app_lock_fake_explanation">ロックされているアプリを開くと、偽装の強制ダイアログが表示される</string>
     <string name="app_lock_fake_introduce">「OK」ボタンを長押しする</string>
-    <string name="app_lock_fake_premium">ロックの偽装(プレミアム)</string>
+    <string name="app_lock_fake_premium">ロックの偽装</string>
     <string name="app_lock_help_part1">"「アプリロック」はユーザー補助サービスを使ってアプリをロックすることです。ユーザー補助サービスを開いたままバックグラウンドで実行し続ける必要があります。
 ユーザー補助サービスのアクセス許可は特別なもので、ユーザーが手動で開くことしかできません。"</string>
     <string name="app_lock_help_part2">"ユーザー補助機能スイッチが突然オフになることがあります。ユーザー補助機能スイッチをオンにしてください。          
@@ -358,10 +358,10 @@
     <string name="create_vault">ボールトを作成</string>
     <string name="current_encrypt_mode_explanation">暗号化：ファイルのすべての部分を暗号化します。小型でセキュリティの高いファイルに適しています。非表示：ファイル名のみを扱います。サイズが大きくセキュリティの低いファイルに適しています</string>
     <string name="current_open_number">起動番号：%1$sクリックして変更を入力する</string>
-    <string name="custom_app_hide_wallpaper">カスタム壁紙(プレミアム)</string>
+    <string name="custom_app_hide_wallpaper">カスタム壁紙</string>
     <string name="custom_color">カスタムカラー</string>
     <string name="custom_define">カスタム</string>
-    <string name="custom_picture">カスタム写真(プレミアム)</string>
+    <string name="custom_picture">カスタム写真</string>
     <string name="custom_picture_out_of_memory">画像のサイズに影響され、ローエンドモデルやデバイスに十分なメモリがない場合にメモリオーバーフローが発生しやすくなり、アプリがクラッシュします。</string>
     <string name="custom_question">カスタム質問</string>
     <string name="custom_wallpaper">ロック画面の壁紙をカスタムする</string>
@@ -389,7 +389,7 @@
     <string name="default_fragment_explanation">アプリ起動後のデフォルトの表示フラグメント</string>
     <string name="default_wallpaper">デフォルトの壁紙</string>
     <string name="degrade_to_free_account">ダウングレード</string>
-    <string name="degrade_to_free_account_success">あなたは無料アカウントに格下げされました、すべてのプレミアム機能はリセットされました！</string>
+    <string name="degrade_to_free_account_success">あなたは無料アカウントに格下げされました、すべての機能はリセットされました！</string>
     <string name="delete">削除</string>
     <string name="delete_bookmark">ブックマークを削除</string>
     <string name="delete_bookmark_msg">このブックマークを削除してもよろしいですか？</string>
@@ -490,7 +490,7 @@
     <string name="fake_calculator_icon_explanation">「Locked」を「電卓」に偽装します</string>
     <string name="fake_icon">アイコンの変装</string>
     <string name="fake_icon_explanation">「Locked」を「Converter」に偽装します</string>
-    <string name="fake_icon_premium">アイコンの変装(プレミアム)</string>
+    <string name="fake_icon_premium">アイコンの変装</string>
     <string name="fake_icon_premium_explanation">「Locked」を「BlackHole」に偽装します</string>
     <string name="fake_icon_setting">アイコンの変装</string>
     <string name="fake_lock_unlock">変装ロック解除</string>
@@ -557,13 +557,13 @@
     <string name="found_old_encrypted_files_msg">V1.2より前のバージョンで暗号化されたファイルがあることがわかりました。\"手動検索\"オプションを使用してください。</string>
     <string name="found_order">未完成の注文が見つかりました：%1$s</string>
     <string name="free_account">無料</string>
-    <string name="free_account_encrypt_file_count_msg">無料アカウントでは、同時に最大100ファイルまでしか非表示にできません。無制限のファイルを非表示にし、その他のプレミアム機能を使用するには、プレミアムアカウントにアップグレードしてください。</string>
+    <string name="free_account_encrypt_file_count_msg">無料アカウントでは、同時に最大100ファイルまでしか非表示にできません。無制限のファイルを非表示にし、その他の機能を使用するには、アカウントにアップグレードしてください。</string>
     <string name="free_trial">無料お試し</string>
-    <string name="free_trial_msg">無料で3日間のプレミアムアカウントを取得し、プレミアム機能をお楽しみください！</string>
-    <string name="free_update_account">無料でプレミアムを入手</string>
-    <string name="free_update_account_msg">無料で3日間のプレミアムアカウントを取得し、プレミアム機能をお楽しみください！</string>
-    <string name="free_update_advanced_account">プレミアムアカウントの無料お試し</string>
-    <string name="free_update_success">プレミアムアカウントに無料でアップグレードしました（3日間有効）。</string>
+    <string name="free_trial_msg">無料で3日間のアカウントを取得し、機能をお楽しみください！</string>
+    <string name="free_update_account">Account settings</string>
+    <string name="free_update_account_msg">無料で3日間のアカウントを取得し、機能をお楽しみください！</string>
+    <string name="free_update_advanced_account">Account settings</string>
+    <string name="free_update_success">アカウントに無料でアップグレードしました（3日間有効）。</string>
     <string name="free_version">無料 バージョン</string>
     <string name="freeze">フリーズ</string>
     <string name="friend_share">共有</string>
@@ -600,7 +600,7 @@
     <string name="hide_app_icon">アイコンの非表示</string>
     <string name="hide_app_icon_before_needs_prompt">起動アイコンを隠す前に、次の起動方法を試す必要があります。</string>
     <string name="hide_app_icon_msg">「アイコンの非表示」機能をオンにすると、プログラムが正常に実行されるようにする必要があります。特別な場合には、ダイヤルアップの起動に失敗することがあります、それを操作し続けますか？</string>
-    <string name="hide_app_icon_premium">アイコンの非表示(プレミアム)</string>
+    <string name="hide_app_icon_premium">アイコンの非表示</string>
     <string name="hide_app_success">%1$dのアプリを隠しました</string>
     <string name="hide_app_unlimited">アプリの隠しは無制限である</string>
     <string name="hide_app_unlimited_explanation">同時に隠すアプリの数に制限はありません</string>
@@ -670,7 +670,7 @@
     <string name="intruder_shoot">侵入者のスナップショット</string>
     <string name="intruder_shoot_explanation">Locked のロック解除を失敗した場合は、フロントカメラを起動して写真を撮る</string>
     <string name="intruder_shoot_msg_privacy_browser">誰か間違ったパスワードを入力してあなたのプライバシーを侵害しようとすると自動的に侵入者の写真を撮ります</string>
-    <string name="intruder_shoot_premium">侵入者のスナップショット(プレミアム)</string>
+    <string name="intruder_shoot_premium">侵入者のスナップショット</string>
     <string name="invalid_account">あなたのアカウントは異常と検出されました。アカウントをアップグレードしてください。異議がある場合は、開発者に連絡して処理を依頼してください。</string>
     <string name="just_now">ただ</string>
     <string name="kitcat_can_not_write_sd_msg">Android 4.4では、SDカードはシステム以外のアプリには書き込みできなくなりました。暗号化が完了したら、元のファイルを手動で削除する必要があります。</string>
@@ -706,7 +706,7 @@
     <string name="login_validate">ログイン</string>
     <string name="logoff">ログアウト</string>
     <string name="logoff_msg">ログアウトしてもよろしいですか？</string>
-    <string name="logoff_msg_premium">ログアウトすると、すべてのプレミアムアカウント機能設定がリセットされます。ログアウトしてもよろしいですか？</string>
+    <string name="logoff_msg_premium">ログアウトすると、すべてのアカウント機能設定がリセットされます。ログアウトしてもよろしいですか？</string>
     <string name="long_tap">長押し</string>
     <string name="love_it_five_star">評価する</string>
     <string name="manage_subscriptions">サブスクリプションの管理</string>
@@ -716,7 +716,7 @@
     <string name="mock_space_password">フェイク ボールト</string>
     <string name="mock_space_password_and_password_same">偽スペースPINは実際のPINと同じにすることはできません</string>
     <string name="mock_space_password_explanation">フェイクパスワードを使用してアンロックした場合にフェイクコンテンツを表示する</string>
-    <string name="mock_space_password_premium">フェイク ボールト(プレミアム)</string>
+    <string name="mock_space_password_premium">フェイク ボールト</string>
     <string name="mock_space_password_set_success">偽スペースパスワードが正常に設定されました。</string>
     <string name="more">もっと</string>
     <string name="more_detail">もっと詳しく</string>
@@ -836,7 +836,7 @@
 2.パスワードは脳内に記録されています。"</string>
     <string name="one_time">1回</string>
     <string name="only_digits_password">パスワードに使用できるのは数字だけです。</string>
-    <string name="only_vip_support_encrypt_folder">プレミアムアカウントのみがフォルダの暗号化をサポートし、プレミアムアカウントにアップグレードしてフォルダを暗号化し、その他のプレミアムアカウント機能を使用する</string>
+    <string name="only_vip_support_encrypt_folder">アカウントのみがフォルダの暗号化をサポートし、アカウントにアップグレードしてフォルダを暗号化し、その他のアカウント機能を使用する</string>
     <string name="open_accessibility_introduce">ページをスワイプして「Locked」をクリックして、スイッチをオンにします</string>
     <string name="open_accessibility_introduce_fake">ページをスワイプして「電卓」をクリックして、スイッチをオンにします</string>
     <string name="open_app_failed_msg">このアプリは起動できません。サービスアプリケーションとアンインストールしたアプリケーションを開くことができません。問題がない場合は、アプリケーションを削除して再度追加してください。</string>
@@ -914,7 +914,7 @@
     <string name="pay_price_us">US$%1$.2f</string>
     <string name="pay_record">支払い記録</string>
     <string name="pay_success">支払い済み</string>
-    <string name="pay_title">プレミアムへ(%1$s)</string>
+    <string name="pay_title">Account settings</string>
     <string name="paying">支払っています…</string>
     <string name="permission_btn_next">次に</string>
     <string name="permission_camera">カメラ</string>
@@ -943,7 +943,7 @@
     <string name="please_specify_an_encryption_method_for_the_files">ファイルの暗号化方法を指定してください</string>
     <string name="please_wait">お待ちください…</string>
     <string name="premium">Account</string>
-    <string name="premium_version">プレミアム バージョン</string>
+    <string name="premium_version"> バージョン</string>
     <string name="press_again_exit">もう一度押すと終了します</string>
     <string name="primary_color">メインカラー</string>
     <string name="primary_color_explanation">カスタムテーマのメインカラを設定する</string>
@@ -953,9 +953,9 @@
     <string name="privacy_policy_2">に同意したとみなされます。</string>
     <string name="privacy_policy_has_link"><u>プライバシーポリシー</u></string>
     <string name="probation_account">お試し</string>
-    <string name="probation_account_about_to_expired_msg">あなたの試用期間はもうすぐ切れます。 今すぐプレミアムアカウントにアップグレードしますか？</string>
+    <string name="probation_account_about_to_expired_msg">あなたの試用期間はもうすぐ切れます。 今すぐアカウントにアップグレードしますか？</string>
     <string name="probation_account_expired">試用期限切れ</string>
-    <string name="probation_account_expired_msg">トライアルアカウントの有効期限が切れました。プレミアムアカウントにアップグレードしますか？</string>
+    <string name="probation_account_expired_msg">トライアルアカウントの有効期限が切れました。アカウントにアップグレードしますか？</string>
     <string name="process_lost_file_auto_success_msg">処理が完了しました。回復パスは次のとおり: デバイスのルートディレクトリ/Locked/LostFileRestoreフォルダ。</string>
     <string name="process_lost_file_success_msg">"処理が完了しました。回復パスは次のとおり: デバイスのルートディレクトリ/Locked/LostFileRestoreフォルダ。 
 
@@ -973,7 +973,7 @@
     <string name="random">ランダム</string>
     <string name="random_keyboard">ランダム キー</string>
     <string name="random_keyboard_explanation">PIN キーの配置は毎回異なる</string>
-    <string name="random_keyboard_premium">ランダム キー(プレミアム)</string>
+    <string name="random_keyboard_premium">ランダム キー</string>
     <string name="random_skin">ランダムカラー</string>
     <string name="random_skin_explanation">起動時にランダムな色を設定する</string>
     <string name="rate_5">★5</string>
@@ -1043,7 +1043,7 @@
     <string name="right">右</string>
     <string name="rock_close">シェイク クローズ</string>
     <string name="rock_close_explanation">端末を振るとすぐに Locked を閉じることができる</string>
-    <string name="rock_close_premium">シェイク クローズ(プレミアム)</string>
+    <string name="rock_close_premium">シェイク クローズ</string>
     <string name="roger">OK</string>
     <string name="rotate">回転</string>
     <string name="s1">画像の保存</string>
@@ -1067,7 +1067,7 @@
     <string name="screen_off_rehide_app">スクリーンオフ後、アプリは再び非表示になります</string>
     <string name="screen_shoot_forbid">スクリーンショットを禁止する</string>
     <string name="screen_shoot_forbid_explanation">アプリ内のすべてのインターフェースのスクリーンショットをブロックする</string>
-    <string name="screen_shoot_forbid_premium">スクリーンショットを禁止する(プレミアム)</string>
+    <string name="screen_shoot_forbid_premium">スクリーンショットを禁止する</string>
     <string name="screen_short">スクリーンショット</string>
     <string name="sd_card">SDカード</string>
     <string name="search">サーチ</string>
@@ -1194,7 +1194,7 @@
     <string name="theme">テーマ</string>
     <string name="theme_change">テーマ管理</string>
     <string name="theme_change_explanation">カスタマイズし、あなたのニーズに合わせてアプリの外観を変更する</string>
-    <string name="theme_manager">テーマ管理(プレミアム)</string>
+    <string name="theme_manager">テーマ管理</string>
     <string name="theme_manager_cal">テーマ管理</string>
     <string name="three_minute">3分</string>
     <string name="three_time">3回</string>
@@ -1218,7 +1218,7 @@
     <string name="tutorial_reminder">チュートリアルリマインダー</string>
     <string name="unbind">バインド解除</string>
     <string name="unbind_account_msg">バインドを解除すると、アカウントはログアウトします。バインドを解除してもよろしいですか？</string>
-    <string name="unbind_advanced_account_msg">バインドを解除すると、アカウントはログアウトし、すべてのプレミアム機能設定がリセットされます。バインドを解除しますか？</string>
+    <string name="unbind_advanced_account_msg">バインドを解除すると、アカウントはログアウトし、すべての機能設定がリセットされます。バインドを解除しますか？</string>
     <string name="unbind_explanation">同じアカウントは、同じデバイスに同時に登録することしかできません。他のデバイスをフラッシュまたはログインする前に、バインドを解除してください。</string>
     <string name="unbind_explanation_plus">同じアカウントで同時に3つのデバイスへのログインをサポートできます。フラッシュする前にバインドを解除してください。</string>
     <string name="unbind_simple">アンタイド</string>
@@ -1242,16 +1242,16 @@
     <string name="unlock_mode_number">PIN</string>
     <string name="unlock_mode_setting">ロックモード設定</string>
     <string name="unlock_mode_time">タイム PIN</string>
-    <string name="unlock_mode_time_premium">タイム PIN(プレミアム)</string>
+    <string name="unlock_mode_time_premium">タイム PIN</string>
     <string name="unlock_wallpaper">ロック画面の壁紙</string>
     <string name="unregister_email">無効なメールアドレスです。</string>
     <string name="update">アップグレード</string>
-    <string name="update_account">アップグレード</string>
-    <string name="update_and_restore_account">アップグレード/購入を復元</string>
+    <string name="update_account">Account settings</string>
+    <string name="update_and_restore_account">Account settings</string>
     <string name="update_app">更新</string>
     <string name="update_content">変更履歴：</string>
     <string name="update_now">アップグレード</string>
-    <string name="update_to_advanced_account">プレミアムにアップグレード</string>
+    <string name="update_to_advanced_account">Account settings</string>
     <string name="updating_account_info">アカウント情報を更新しています…</string>
     <string name="upgrading_database">データベースをアップグレードしています…</string>
     <string name="use_fingerprint_unlock">指紋を使ってロックを解除</string>

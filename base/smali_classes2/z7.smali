@@ -20,6 +20,8 @@
 
 .field private static volatile Wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww:Lz7;
 
+.field private static Wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwq:Lcom/hld/anzenbokusu/db/entity/DaoSession;
+
 
 # instance fields
 .field private final Wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww:Ljava/lang/String;
@@ -331,6 +333,9 @@
 
     .line 121
     iput-object v0, p0, Lz7;->Wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww:Lcom/hld/anzenbokusu/db/entity/DaoSession;
+
+    .line 121
+    sput-object v0, Lz7;->Wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwq:Lcom/hld/anzenbokusu/db/entity/DaoSession;
 
     .line 122
     .line 123
@@ -1562,7 +1567,7 @@
 .end method
 
 .method private static Wwwwwwwwwwwwwwwwwwwwwwwwwwwwwvv()V
-    .locals 3
+    .locals 6
 
     .line 1
     const-string v0, "account_name"
@@ -1700,6 +1705,71 @@
 
     .line 67
     .line 68
+    .line 69
+    :try_start_a
+    sget-object v3, Lz7;->Wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwq:Lcom/hld/anzenbokusu/db/entity/DaoSession;
+
+    if-eqz v3, :cond_scan_done
+
+    invoke-virtual {v3}, Lcom/hld/anzenbokusu/db/entity/DaoSession;->getSafeBoxDao()Lcom/hld/anzenbokusu/db/entity/SafeBoxDao;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Lorg/greenrobot/greendao/Wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww;->loadAll()Ljava/util/List;
+
+    move-result-object v3
+
+    invoke-interface {v3}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object v3
+
+    :goto_scan
+    invoke-interface {v3}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_scan_done
+
+    invoke-interface {v3}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Lcom/hld/anzenbokusu/db/entity/SafeBox;
+
+    invoke-virtual {v4}, Lcom/hld/anzenbokusu/db/entity/SafeBox;->getAccount()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static {v4}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v5
+
+    if-nez v5, :goto_scan
+
+    sget-object v5, Lz7;->Wwwwwwwwwwwwwwwwwwwwwwwwwwwww:Ljava/util/List;
+
+    invoke-interface {v5, v4}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
+
+    move-result v5
+
+    if-nez v5, :goto_scan
+
+    sget-object v5, Lz7;->Wwwwwwwwwwwwwwwwwwwwwwwwwwwww:Ljava/util/List;
+
+    invoke-interface {v5, v4}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    goto :goto_scan
+
+    :cond_scan_done
+    :try_end_a
+    .catch Ljava/lang/Throwable; {:try_start_a .. :try_end_a} :catch_a
+
+    goto :goto_scan_exit
+
+    :catch_a
+    move-exception v3
+
+    :goto_scan_exit
     return-void
 .end method
 

@@ -105,7 +105,7 @@ To ensure your stable use, please add Locked to the lock screen cleanup whitelis
     <string name="advanced_account_expired">Account unavailable</string>
     <string name="advanced_account_expired_msg">Account status is unavailable offline.</string>
     <string name="advanced_account_function">Feature unavailable</string>
-    <string name="advanced_account_function_msg">This feature is unavailable offline.</string>
+    <string name="advanced_account_function_msg">This feature is available in this build.</string>
     <string name="advanced_setting">Advanced</string>
     <string name="advice">FEEDBACK</string>
     <string name="after_exit_app">After Exiting Locked</string>
@@ -177,7 +177,7 @@ To ensure your stable use, please add Locked to the lock screen cleanup whitelis
     <string name="alipay_tip">Payment abnormalities may occur when using the latest Alipay client payment, which is currently not recommended.</string>
     <string name="all_encrypted_files_export">All encrypted files (except files in the Recycle Bin) will be decrypted and exported to the path Locked/Export in the device root directory. Are you sure to export?</string>
     <string name="all_encrypted_files_restore">All encrypted files (except files in the Recycle Bin) will be decrypted and restored to the original path. Are you sure to restore?</string>
-    <string name="allow_fingerprint_unlock_fake">Allow Entry by Fingerprint</string>
+    <string name="allow_fingerprint_unlock_fake">Fingerprint Unlock</string>
     <string name="allow_fingerprint_unlock_fake_explanation">Fingerprint is allowed to enter the Locked from Calculator</string>
     <string name="already_activated_code">This activation code has been used.</string>
     <string name="already_copy_result">Copy operation results</string>
@@ -334,11 +334,11 @@ This may take a few minutes. Please DO NOT power off the phone or use other appl
     <string name="bargain_sale_content_text"></string>
     <string name="bargain_sale_msg">The Lifetime plans are on sale, the event will end soon!!</string>
     <string name="bargain_sale_title">Discount</string>
-    <string name="before_day">"%d  day(s) ago"</string>
+    <string name="before_day">"%d day(s) ago"</string>
     <string name="before_half_hour">half an hour ago</string>
-    <string name="before_hour">"%d  hour(s) ago"</string>
-    <string name="before_month">"%d  month(s) ago"</string>
-    <string name="before_year">"%d  year(s) ago"</string>
+    <string name="before_hour">"%d hour(s) ago"</string>
+    <string name="before_month">"%d month(s) ago"</string>
+    <string name="before_year">"%d year(s) ago"</string>
     <string name="binary_system">Binary</string>
     <string name="black_hole">BlackHole</string>
     <string name="black_hole_intruduce">BlackHole can freeze the apps you rarely used, and hide the apps that you do not want others to see.</string>
@@ -525,7 +525,7 @@ Created: %2$s"</string>
     <string name="credit">Credit</string>
     <string name="current_encrypt_mode_explanation">Full: Encrypts all bits of a file and is suitable for small, high-security files. Light: Handles only file names and is suitable for large, low-security files.</string>
     <string name="current_open_number">The current Launcher Number is %1$s, click here to change.</string>
-    <string name="custom_app_hide_wallpaper">Custom Wallpaper</string>
+    <string name="custom_app_hide_wallpaper">Custom App Wallpaper</string>
     <string name="custom_color">Custom Color</string>
     <string name="custom_define">Custom</string>
     <string name="custom_picture">Custom Picture</string>
@@ -562,7 +562,7 @@ Created: %2$s"</string>
     <string name="define_materialdrawer">year;owner</string>
     <string name="define_materialize">year;owner</string>
     <string name="degrade_to_free_account">Downgrade</string>
-    <string name="degrade_to_free_account_success">You have been downgraded to a free account, all  features have been reset!</string>
+    <string name="degrade_to_free_account_success">You have been downgraded to a free account, all features have been reset!</string>
     <string name="delete">Delete</string>
     <string name="delete_bookmark">Delete Bookmark</string>
     <string name="delete_bookmark_msg">Are you sure to delete this bookmark?</string>
@@ -764,9 +764,9 @@ Recovery path: Locked/LostFileRestore folder in the root directory of the device
     <string name="free_trial_msg">This feature is available in this build.</string>
     <string name="free_update_account">Account settings</string>
     <string name="free_update_account_msg">This feature is available in this build.</string>
-    <string name="free_update_advanced_account">ACCOUNT SETTINGS</string>
+    <string name="free_update_advanced_account">Account settings</string>
     <string name="free_update_success">Feature access is available in this build.</string>
-    <string name="free_version">Free version</string>
+    <string name="free_version">Locked</string>
     <string name="freeze">Freeze</string>
     <string name="friend_share">Share</string>
     <string name="from_browser">From Browser</string>
@@ -1017,7 +1017,7 @@ As a small reward, we will add your name to list of translation contributors."</
     <string name="login_validate">Login to verify</string>
     <string name="logoff">Sign Out</string>
     <string name="logoff_msg">Are you sure to sign out of your account?</string>
-    <string name="logoff_msg_premium">After signing out, all your  feature settings will be reset. Are you sure to sign out of your account?</string>
+    <string name="logoff_msg_premium">After signing out, all your feature settings will be reset. Are you sure to sign out of your account?</string>
     <string name="long_tap">Long Press</string>
     <string name="love_and_give_five_star">If you like, please give us five-star, thank you!</string>
     <string name="love_it_five_star">SEND LOVE</string>
@@ -1329,7 +1329,7 @@ Setup path: Apps->%3$s->Permissions."</string>
     <string name="please_wait">Please wait…</string>
     <string name="premium">Account</string>
     <string name="premium_key">Account key</string>
-    <string name="premium_version">Free version</string>
+    <string name="premium_version">Locked</string>
     <string name="press_again_exit">Press again to exit</string>
     <string name="primary_color">Primary Color</string>
     <string name="primary_color_explanation">Set the primary color of your custom theme</string>
@@ -1646,7 +1646,7 @@ Please restart your phone and try again. If you still find this error, please ma
     <string name="unable_open_db">Unable to open the database file, you may need to restart your phone.</string>
     <string name="unbind">Unbind</string>
     <string name="unbind_account_msg">After unbind, your account will log out, Are you sure to unbind?</string>
-    <string name="unbind_advanced_account_msg">After unbind, your account will log out and all  features settings will be reset. Are you sure to unbind?</string>
+    <string name="unbind_advanced_account_msg">After unbind, your account will log out and all features settings will be reset. Are you sure to unbind?</string>
     <string name="unbind_explanation">The same account can only be registered on the same device at the same time. Please unbind before flashing or logging in on other devices.</string>
     <string name="unbind_explanation_plus">The same account can support login on 3 devices at the same time. Please unbind before you flash.</string>
     <string name="unbind_simple">UNBIND</string>
@@ -1676,12 +1676,12 @@ If this error occurs all the time, please uninstall and reinstall and try again.
     <string name="unlock_wallpaper">Lock Screen Wallpaper</string>
     <string name="unregister_email">Unregistered email address.</string>
     <string name="update">UPGRADE</string>
-    <string name="update_account"></string>
-    <string name="update_and_restore_account"></string>
+    <string name="update_account">Account settings</string>
+    <string name="update_and_restore_account">Account settings</string>
     <string name="update_app">UPDATE</string>
     <string name="update_content">Changelog:</string>
     <string name="update_now"></string>
-    <string name="update_to_advanced_account"></string>
+    <string name="update_to_advanced_account">Account settings</string>
     <string name="updating_account_info">Updating account info…</string>
     <string name="upgrading_database">Upgrading database…</string>
     <string name="use_fingerprint_unlock">Use fingerprint to unlock</string>

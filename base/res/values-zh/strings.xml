@@ -47,7 +47,7 @@
     <string name="account_update_success">您的賬戶已成功升級</string>
     <string name="activate">激活</string>
     <string name="activate_code">激活碼</string>
-    <string name="activate_code_explanation">每月將在QQ群(303173272)內，免費發放一定數量的高級賬戶月訂閱激活碼</string>
+    <string name="activate_code_explanation">每月將在QQ群(303173272)內，免費發放一定數量的月訂閱激活碼</string>
     <string name="activite_xposed_please">请在 Xposed installer 中激活\"一个视界\"模块，并重启设备。如果無法激活請確保您沒有對 Xposed installer 做任何限制處理，並且可以嘗試重新勾選，重啟。</string>
     <string name="add_app">添加應用</string>
     <string name="add_bookmark">添加書籤</string>
@@ -59,12 +59,12 @@
     <string name="add_to_vault">添加到保險箱</string>
     <string name="added_a_bookmark">添加了一個書籤</string>
     <string name="address_already_copied">地址已復製到剪貼板</string>
-    <string name="advanced_account">高級賬戶</string>
-    <string name="advanced_account_about_to_expired_msg">您的高級賬戶有效期還剩餘%1$d天，現在續費嗎？</string>
-    <string name="advanced_account_expired">高級賬戶已過期</string>
-    <string name="advanced_account_expired_msg">您的高級賬戶已過期，繼續付費使用嗎？</string>
-    <string name="advanced_account_function">這是一個高級賬戶功能</string>
-    <string name="advanced_account_function_msg">升級到高級賬戶來使用此功能和其他高級賬戶功能</string>
+    <string name="advanced_account"></string>
+    <string name="advanced_account_about_to_expired_msg">您的有效期還剩餘%1$d天，現在續費嗎？</string>
+    <string name="advanced_account_expired">已過期</string>
+    <string name="advanced_account_expired_msg">您的已過期，繼續付費使用嗎？</string>
+    <string name="advanced_account_function">這是一個功能</string>
+    <string name="advanced_account_function_msg">升級到來使用此功能和其他功能</string>
     <string name="advanced_setting">高級設置</string>
     <string name="advice">我要吐槽</string>
     <string name="after_exit_app">退出Locked後</string>
@@ -76,7 +76,7 @@
     <string name="aiqiyi">愛奇藝</string>
     <string name="alipay">支付寶</string>
     <string name="alipay_after_add_friend">溫馨提示：完成轉賬後請一定要添加支付寶好友</string>
-    <string name="alipay_msg">"親，十分感謝您使用Locked。請使用【支付寶】轉賬至Locked的官方支付寶，我們將快速(1個工作日內)為您升級/續費高級賬戶，感謝支持！ 
+    <string name="alipay_msg">"親，十分感謝您使用Locked。請使用【支付寶】轉賬至Locked的官方支付寶，我們將快速(1個工作日內)為您升級/續費，感謝支持！ 
 操作如下： 
   1.點擊【支付】按鈕 
   2.輸入欲開通時長的金額 
@@ -88,12 +88,12 @@ Locked將在支付寶中向您發送通知消息。"</string>
     <string name="alipay_tip">使用最新的支付寶客戶端支付時可能會出現支付異常的情況，目前不推薦使用</string>
     <string name="all_encrypted_files_export">全部加密文件(回收站中的文件除外)將會被解密並導出到設備存儲根目錄Locked/Export文件夹中，確定要導出嗎?</string>
     <string name="all_encrypted_files_restore">全部加密文件(回收站中的文件除外)將會被解密並恢復到原始路徑，確定要恢復嗎?</string>
-    <string name="allow_fingerprint_unlock_fake">允許使用指紋進入(高級版)</string>
+    <string name="allow_fingerprint_unlock_fake">允許使用指紋進入</string>
     <string name="allow_fingerprint_unlock_fake_explanation">允許從偽裝界面使用指紋進入Locked</string>
     <string name="already_activated_code">該激活碼已被使用</string>
     <string name="already_copy_result">已復制運算結果</string>
     <string name="already_expired">已過期</string>
-    <string name="already_install_premium_key">您已安裝高級版密鑰，享有所有高級賬戶功能</string>
+    <string name="already_install_premium_key">您已安裝密鑰，享有所有功能</string>
     <string name="already_lifelong_account">您已是\"終身享用\"賬戶!</string>
     <string name="already_new_version">你已經是最新版了</string>
     <string name="already_open">已開啟</string>
@@ -128,7 +128,7 @@ Locked將在支付寶中向您發送通知消息。"</string>
     <string name="app_lock_fake">鎖偽裝</string>
     <string name="app_lock_fake_explanation">打開上鎖應用後，將顯示崩潰提示進行偽裝</string>
     <string name="app_lock_fake_introduce">長按「確定」按鈕</string>
-    <string name="app_lock_fake_premium">鎖偽裝(高級版)</string>
+    <string name="app_lock_fake_premium">鎖偽裝</string>
     <string name="app_lock_help_part1">"\"應用鎖\"是藉助無障礙輔助功能服務來鎖定APP的，需要保持輔助功能服務的開啟和保持後台運行。 
 無障礙輔助功能服務權限比較特殊，只能用戶手動開啟。"</string>
     <string name="app_lock_help_part2">"應用意外關閉或設備在重新啟動後，系統可能會回收「Locked」的輔助功能權限，此時請重新開啟輔助功能開關。 
@@ -228,14 +228,14 @@ Locked將在支付寶中向您發送通知消息。"</string>
 
 這可能會花費較長時間，請耐心等待，勿切換至其他應用，並保持手機為開機狀態。"</string>
     <string name="baidu_picture">百度圖片</string>
-    <string name="bargain_sale_content_text">現在升級高級賬戶，限時優惠中…</string>
+    <string name="bargain_sale_content_text">現在升級，限時優惠中…</string>
     <string name="bargain_sale_msg">目前\"終身享用\"正在進行優惠，不定時恢復原價！！</string>
     <string name="bargain_sale_title">優惠信息</string>
-    <string name="before_day">"%d  天之前"</string>
+    <string name="before_day">"%d 天之前"</string>
     <string name="before_half_hour">半個小時之前</string>
-    <string name="before_hour">"%d  小時之前"</string>
-    <string name="before_month">"%d  個月之前"</string>
-    <string name="before_year">"%d  年之前"</string>
+    <string name="before_hour">"%d 小時之前"</string>
+    <string name="before_month">"%d 個月之前"</string>
+    <string name="before_year">"%d 年之前"</string>
     <string name="binary_system">二進制</string>
     <string name="black_hole">黑洞</string>
     <string name="black_hole_intruduce">無需 ROOT，隱藏敏感應用，凍結流氓應用，保護應用隱私，省電省流量，提升手機運行速度。</string>
@@ -373,10 +373,10 @@ PS：此後要想查看加密數據請登錄該賬戶。"</string>
     <string name="create_vault">創建保險箱</string>
     <string name="current_encrypt_mode_explanation">加密：對文件所有的比特位進行加密處理，適用於體積小、安全性高的文件。隱藏：只針對文件名進行處理，適用於體積大、安全性一般的文件</string>
     <string name="current_open_number">啟動號碼：%1$s 點擊進入修改</string>
-    <string name="custom_app_hide_wallpaper">自定義壁紙(高級版)</string>
+    <string name="custom_app_hide_wallpaper">自定義壁紙</string>
     <string name="custom_color">自定義顏色</string>
     <string name="custom_define">自定義</string>
-    <string name="custom_picture">自定義圖片(高級版)</string>
+    <string name="custom_picture">自定義圖片</string>
     <string name="custom_picture_out_of_memory">受圖片大小的影響，在低端機型上或當設備內存不足的情況下可能容易引起內存溢出，造成應用崩潰閃退</string>
     <string name="custom_question">自定義問題</string>
     <string name="custom_wallpaper">自定義壁紙</string>
@@ -404,7 +404,7 @@ PS：此後要想查看加密數據請登錄該賬戶。"</string>
     <string name="default_fragment_explanation">應用啟動後默認顯示的界面</string>
     <string name="default_wallpaper">默認壁紙</string>
     <string name="degrade_to_free_account">降級到免費賬戶</string>
-    <string name="degrade_to_free_account_success">您已降級到免費賬戶，所有高級賬戶功能設置已被恢復！</string>
+    <string name="degrade_to_free_account_success">您已降級到免費賬戶，所有功能設置已被恢復！</string>
     <string name="delete">删除</string>
     <string name="delete_bookmark">刪除標籤</string>
     <string name="delete_bookmark_msg">確定要刪除此標籤嗎？</string>
@@ -513,7 +513,7 @@ PS：此後要想查看加密數據請登錄該賬戶。"</string>
     <string name="fake_calculator_icon_explanation">偽裝「Locked」為「計算器」</string>
     <string name="fake_icon">偽裝圖標</string>
     <string name="fake_icon_explanation">偽裝「Locked」為「進制轉換」</string>
-    <string name="fake_icon_premium">偽裝圖標(高級版)</string>
+    <string name="fake_icon_premium">偽裝圖標</string>
     <string name="fake_icon_premium_explanation">偽裝「Locked」為「黑洞」</string>
     <string name="fake_icon_setting">偽裝圖標設置</string>
     <string name="fake_lock_unlock">偽裝鎖解鎖</string>
@@ -558,7 +558,7 @@ PS：此後要想查看加密數據請登錄該賬戶。"</string>
     <string name="find_way">找回方式</string>
     <string name="finger_identification_failed">指紋不匹配，還可嘗試%1$d次</string>
     <string name="finger_identification_failed_one">指紋不匹配，還可嘗試1次</string>
-    <string name="fingerprint_lock">指紋鎖(高級版)</string>
+    <string name="fingerprint_lock">指紋鎖</string>
     <string name="fingerprint_lock_explanation">支持通過設備已記錄的指紋來解鎖</string>
     <string name="fingerprint_show">指紋鎖顯示</string>
     <string name="fingerprint_show_explanation">解鎖界面顯示指紋圖案</string>
@@ -581,17 +581,17 @@ PS：此後要想查看加密數據請登錄該賬戶。"</string>
     <string name="found_old_encrypted_files_msg">發現您有使用V1.2以前的版本加密的文件，請使用\"手動找回\"選項</string>
     <string name="found_order">發現未處理完成的訂單：%1$s</string>
     <string name="free_account">免費賬戶</string>
-    <string name="free_account_create_folder_count_msg">免費賬戶最多僅能同時擁有3個加密文件夾，升級到高級賬戶即可無限創建加密文件夾和使用其他高級賬戶功能</string>
-    <string name="free_account_encrypt_file_count_msg">免費賬戶最多僅能同時隱藏100個文件，升級到高級賬戶即可無限隱藏和使用其他高級賬戶功能</string>
-    <string name="free_account_hide_app_count_msg">免費賬戶最多僅能同時隱藏10個應用，升級到高級賬戶即可無限隱藏和使用其他高級賬戶功能</string>
-    <string name="free_get_30days_account">您已免費獲得30天有效期高級賬戶</string>
+    <string name="free_account_create_folder_count_msg">免費賬戶最多僅能同時擁有3個加密文件夾，升級到即可無限創建加密文件夾和使用其他功能</string>
+    <string name="free_account_encrypt_file_count_msg">免費賬戶最多僅能同時隱藏100個文件，升級到即可無限隱藏和使用其他功能</string>
+    <string name="free_account_hide_app_count_msg">免費賬戶最多僅能同時隱藏10個應用，升級到即可無限隱藏和使用其他功能</string>
+    <string name="free_get_30days_account">您已免費獲得30天有效期</string>
     <string name="free_get_lifetime_account">大吉大利，您已免費獲得終身享用賬戶！</string>
     <string name="free_trial">免費試用</string>
-    <string name="free_trial_msg">您將免費獲得3天高級賬戶試用機會，快去享受高級賬戶特權吧！</string>
-    <string name="free_update_account">試用高級賬戶</string>
-    <string name="free_update_account_msg">免費獲得高級賬戶試用機會，快去享受高級賬戶特權吧！</string>
-    <string name="free_update_advanced_account">免費試用高級賬戶</string>
-    <string name="free_update_success">您已免費升級到高級賬戶(有效期3天)</string>
+    <string name="free_trial_msg">您將免費獲得3天試用機會，快去享受特權吧！</string>
+    <string name="free_update_account">Account settings</string>
+    <string name="free_update_account_msg">免費獲得試用機會，快去享受特權吧！</string>
+    <string name="free_update_advanced_account">Account settings</string>
+    <string name="free_update_success">您已免費升級到(有效期3天)</string>
     <string name="free_version">免費版</string>
     <string name="freeze">冰凍</string>
     <string name="friend_share">好友分享</string>
@@ -634,7 +634,7 @@ PS：此後要想查看加密數據請登錄該賬戶。"</string>
     <string name="hide_app_icon">隱藏應用圖標</string>
     <string name="hide_app_icon_before_needs_prompt">隱藏啟動圖標前，您需要嘗試如下的啟動方式</string>
     <string name="hide_app_icon_msg">開啟\"隱藏應用圖標\"功能，期間需要保證程序正常運行。在一些特殊情況下撥號啟動可能會失效，繼續要隱藏應用圖標嗎？</string>
-    <string name="hide_app_icon_premium">隱藏應用圖標(高級版)</string>
+    <string name="hide_app_icon_premium">隱藏應用圖標</string>
     <string name="hide_app_success">%1$d個應用已隱藏成功</string>
     <string name="hide_app_unlimited">無限隱藏應用</string>
     <string name="hide_app_unlimited_explanation">同時隱藏應用的數量沒有任何限制</string>
@@ -718,7 +718,7 @@ PS：此後要想查看加密數據請登錄該賬戶。"</string>
 5.確認存儲空間是否充足。 
 6.確認設備系統版本為6.0或以上。 
 7.小米 Android7.0 以上機型目前不支持。"</string>
-    <string name="intruder_shoot_premium">入侵者抓拍(高級版)</string>
+    <string name="intruder_shoot_premium">入侵者抓拍</string>
     <string name="invalid_account">檢測到您的賬號異常，請升級賬戶，若有異議請聯繫開發者進行處理！</string>
     <string name="invalid_code">無效的激活碼</string>
     <string name="jiandan">煎蛋</string>
@@ -759,7 +759,7 @@ PS：此後要想查看加密數據請登錄該賬戶。"</string>
     <string name="login_validate">登錄效驗</string>
     <string name="logoff">退出登錄</string>
     <string name="logoff_msg">確定要退出登錄嗎？</string>
-    <string name="logoff_msg_premium">退出登錄後，您的所有高級賬戶功能設置將被重置，確定要退出登錄嗎？</string>
+    <string name="logoff_msg_premium">退出登錄後，您的所有功能設置將被重置，確定要退出登錄嗎？</string>
     <string name="long_tap">長按</string>
     <string name="love_and_give_five_star">如果您喜歡，請給我們五星好評，謝謝您！</string>
     <string name="love_it_five_star">喜歡，給個好評</string>
@@ -770,7 +770,7 @@ PS：此後要想查看加密數據請登錄該賬戶。"</string>
     <string name="mock_space_password">假空間</string>
     <string name="mock_space_password_and_password_same">假空間數字密碼不能和真實數字密碼相同</string>
     <string name="mock_space_password_explanation">當使用假空間密碼解鎖Locked時，顯示假空間界面</string>
-    <string name="mock_space_password_premium">假空間(高級版)</string>
+    <string name="mock_space_password_premium">假空間</string>
     <string name="mock_space_password_set_success">假空間密碼設置成功</string>
     <string name="more">更多</string>
     <string name="more_detail">更多詳情</string>
@@ -898,7 +898,7 @@ PS：此後要想查看加密數據請登錄該賬戶。"</string>
     <string name="one_vision">一個視界</string>
     <string name="one_vision_intruduce">Locked的Xposed版。常規的應用鎖軟件使用輪詢或者輔助功能來檢測當前的運行進程，這會耗盡電池並減慢設備的運行速度並且需要程序始終保持後台運行。在Xposed框架的幫助下，一個視界使用事件驅動的方法來檢測應用程序的啟動並鎖定它，從而實現更好的性能和更全面的應用保護。同時當隱藏應用圖標後，通過撥號啟動應用將無需常駐後台。</string>
     <string name="only_digits_password">密碼僅支持數字</string>
-    <string name="only_vip_support_encrypt_folder">僅高級賬戶支持加密文件夾，升級到高級賬即可加密文件夾和使用其他高級賬戶功能</string>
+    <string name="only_vip_support_encrypt_folder">僅支持加密文件夾，升級到高級賬即可加密文件夾和使用其他功能</string>
     <string name="open_accessibility_introduce">滑動頁面找到「Locked」點擊進入，並開啟開關</string>
     <string name="open_accessibility_introduce_fake">滑動頁面找到「計算器」點擊進入，並開啟開關</string>
     <string name="open_alipay_get_reward">打開支付寶即可領取紅包~</string>
@@ -956,7 +956,7 @@ PS：此後要想查看加密數據請登錄該賬戶。"</string>
     <string name="other_pay">轉賬</string>
     <string name="other_pay_ali">支付寶(推薦)：3772304@qq.com(點擊複製)</string>
     <string name="other_pay_email">郵箱：support@secretvault.app(點擊複製)</string>
-    <string name="other_pay_explanation">請添加如下聯繫方式進行轉賬匯款(通過支付寶轉賬後請添加好友)，付款時在備註中寫下您欲開通的應用名+您的【賬戶郵箱】，我們將快速(1個工作日內)為您升級/續費高級賬戶。</string>
+    <string name="other_pay_explanation">請添加如下聯繫方式進行轉賬匯款(通過支付寶轉賬後請添加好友)，付款時在備註中寫下您欲開通的應用名+您的【賬戶郵箱】，我們將快速(1個工作日內)為您升級/續費。</string>
     <string name="other_pay_explanation2">"★優惠信息：若開通\"終身享用\"賬戶，轉賬時附帶酷安里您的五星評分截圖，可優惠 CN¥5(轉賬金額為 CN¥%1$.1f，PLUS 账户转账金额为 CN¥%2$.1f)。 
 
 •如果您已是黑洞終身賬戶，轉賬時附帶您的黑洞終身賬戶郵箱可優惠 CN¥5(轉賬金額為 CN¥%3$.1f，PLUS 账户转账金额为 CN¥%4$.1f)，可與五星評分優惠同時享用(轉賬金額為 CN¥%5$.1f，PLUS 账户转账金额为 CN¥%6$.1f)。"</string>
@@ -1002,7 +1002,7 @@ PS：此後要想查看加密數據請登錄該賬戶。"</string>
     <string name="pay_price_us">US$%1$.2f</string>
     <string name="pay_record">支付記錄</string>
     <string name="pay_success">支付成功</string>
-    <string name="pay_title">開通高級賬戶(%1$s)</string>
+    <string name="pay_title">Account settings</string>
     <string name="paying">正在支付</string>
     <string name="permission_btn_next">去授權</string>
     <string name="permission_camera">拍照權限</string>
@@ -1033,8 +1033,8 @@ PS：此後要想查看加密數據請登錄該賬戶。"</string>
     <string name="please_specify_an_encryption_method_for_the_files">請指定一個文件的加密方式</string>
     <string name="please_wait">請稍候…</string>
     <string name="premium">Account</string>
-    <string name="premium_key">高級版密鑰</string>
-    <string name="premium_version">高級版</string>
+    <string name="premium_key">密鑰</string>
+    <string name="premium_version"></string>
     <string name="press_again_exit">再按一次退出</string>
     <string name="primary_color">主色</string>
     <string name="primary_color_explanation">自定義主題的主色</string>
@@ -1043,9 +1043,9 @@ PS：此後要想查看加密數據請登錄該賬戶。"</string>
     <string name="privacy_policy">隱私政策</string>
     <string name="privacy_policy_has_link"><u>隱私政策</u></string>
     <string name="probation_account">試用期賬戶</string>
-    <string name="probation_account_about_to_expired_msg">您的試用期賬戶即將過期，現在升級到高級賬戶嗎？</string>
+    <string name="probation_account_about_to_expired_msg">您的試用期賬戶即將過期，現在升級到嗎？</string>
     <string name="probation_account_expired">試用賬戶已過期</string>
-    <string name="probation_account_expired_msg">您的試用賬戶已過期，升級到高級賬戶嗎？</string>
+    <string name="probation_account_expired_msg">您的試用賬戶已過期，升級到嗎？</string>
     <string name="process_lost_file_auto_success_msg">處理完成，恢復路徑為：設備根目錄下的 Locked/LostFileRestore 文件夾中</string>
     <string name="process_lost_file_success_msg">"處理完成，恢復路徑為：設備根目錄下的 Locked/LostFileRestore 文件夾中 
 
@@ -1063,7 +1063,7 @@ PS：此後要想查看加密數據請登錄該賬戶。"</string>
     <string name="random">隨機</string>
     <string name="random_keyboard">隨機鍵盤</string>
     <string name="random_keyboard_explanation">密碼鍵盤數字位置每次隨機變換</string>
-    <string name="random_keyboard_premium">隨機鍵盤(高級版)</string>
+    <string name="random_keyboard_premium">隨機鍵盤</string>
     <string name="random_skin">隨機皮膚</string>
     <string name="random_skin_explanation">每次啟動都顯示隨機主題</string>
     <string name="rate_5">去評5★</string>
@@ -1135,7 +1135,7 @@ PS：此後要想查看加密數據請登錄該賬戶。"</string>
     <string name="right">右進</string>
     <string name="rock_close">搖晃關閉應用</string>
     <string name="rock_close_explanation">晃動手機退到桌面</string>
-    <string name="rock_close_premium">搖晃關閉應用(高級版)</string>
+    <string name="rock_close_premium">搖晃關閉應用</string>
     <string name="roger">知道了</string>
     <string name="rotate">旋轉</string>
     <string name="safe_box">保險箱</string>
@@ -1155,7 +1155,7 @@ PS：此後要想查看加密數據請登錄該賬戶。"</string>
     <string name="screen_off_rehide_app">當屏幕熄滅後，將重新隱藏該應用</string>
     <string name="screen_shoot_forbid">禁止截圖</string>
     <string name="screen_shoot_forbid_explanation">阻止對應用內的所有界面進行截圖</string>
-    <string name="screen_shoot_forbid_premium">禁止截圖(高級版)</string>
+    <string name="screen_shoot_forbid_premium">禁止截圖</string>
     <string name="screen_short">屏幕截圖</string>
     <string name="screenshot_and_scan">截下圖，掃一掃</string>
     <string name="sd_card">SD卡</string>
@@ -1292,7 +1292,7 @@ file:///sdcard/.locked_vault/locked_vault.html
     <string name="theme">主題</string>
     <string name="theme_change">主題管理</string>
     <string name="theme_change_explanation">根據您的需要定制和更改應用的外觀</string>
-    <string name="theme_manager">主題管理(高級版)</string>
+    <string name="theme_manager">主題管理</string>
     <string name="theme_manager_cal">主題管理</string>
     <string name="three60_picture">360圖片</string>
     <string name="three_minute">3分鐘</string>
@@ -1321,7 +1321,7 @@ file:///sdcard/.locked_vault/locked_vault.html
     <string name="tutorial_reminder">打開方法提醒</string>
     <string name="unbind">解除綁定</string>
     <string name="unbind_account_msg">解除綁定後，您的賬戶將退出登錄，確定要解除綁定嗎？</string>
-    <string name="unbind_advanced_account_msg">解除綁定後，您的賬戶將退出登錄，且所有高級賬戶功能設置將被重置，確定要解除綁定嗎？</string>
+    <string name="unbind_advanced_account_msg">解除綁定後，您的賬戶將退出登錄，且所有功能設置將被重置，確定要解除綁定嗎？</string>
     <string name="unbind_explanation">同一賬號同時只支持在同一台設備上登錄，刷機或者在其他設備上登錄前請先解除綁定</string>
     <string name="unbind_explanation_plus">同一賬號同時可支持在3台設備上登錄，刷機前請先解除綁定</string>
     <string name="unbind_simple">解綁</string>
@@ -1347,16 +1347,16 @@ file:///sdcard/.locked_vault/locked_vault.html
     <string name="unlock_mode_number">數字解鎖</string>
     <string name="unlock_mode_setting">解鎖方式設置</string>
     <string name="unlock_mode_time">時間密碼</string>
-    <string name="unlock_mode_time_premium">時間密碼(高級版)</string>
+    <string name="unlock_mode_time_premium">時間密碼</string>
     <string name="unlock_wallpaper">鎖屏壁紙</string>
     <string name="unregister_email">未註冊的電子郵箱</string>
     <string name="update">升級</string>
-    <string name="update_account">升級賬戶</string>
-    <string name="update_and_restore_account">升級賬戶/恢復購買</string>
+    <string name="update_account">Account settings</string>
+    <string name="update_and_restore_account">Account settings</string>
     <string name="update_app">更新</string>
     <string name="update_content">更新内容:</string>
     <string name="update_now">現在升級</string>
-    <string name="update_to_advanced_account">升級到高級賬戶</string>
+    <string name="update_to_advanced_account">Account settings</string>
     <string name="updating_account_info">正在更新賬戶信息…</string>
     <string name="upgrading_database">正在升級數據庫…</string>
     <string name="use_fingerprint_unlock">請使用指紋解鎖</string>
@@ -1404,7 +1404,7 @@ file:///sdcard/.locked_vault/locked_vault.html
     <string name="welcome_to_privacysafe">歡迎使用Locked</string>
     <string name="whatsapp">WhatsApp: FishingNet</string>
     <string name="why_not_app_direct_pay">為什麼不能在app内直接支付？</string>
-    <string name="why_not_app_direct_pay_explanation">親，是這樣的。由於支付寶和一些政策的規定，要在app內接入支付寶，必須要註冊企業以及提供一年的商業租賃合同（辦公地點）。 而Locked從成立之初都是堅持小而美的工作室形式運作，目前無實力負擔其他費用。因此才使用轉賬的形式為用戶們開通高級賬戶。親完全可以放心，請認准我們的官方支付寶即可，見下圖：</string>
+    <string name="why_not_app_direct_pay_explanation">親，是這樣的。由於支付寶和一些政策的規定，要在app內接入支付寶，必須要註冊企業以及提供一年的商業租賃合同（辦公地點）。 而Locked從成立之初都是堅持小而美的工作室形式運作，目前無實力負擔其他費用。因此才使用轉賬的形式為用戶們開通。親完全可以放心，請認准我們的官方支付寶即可，見下圖：</string>
     <string name="with">和</string>
     <string name="word_count">字數:%1$d</string>
     <string name="xposed_abnormal">模塊未激活</string>

@@ -67,7 +67,7 @@
     <string name="account_or_password_incorrect">الحساب أو الرقم السري غير صالحين</string>
     <string name="account_password">الرقم السري للحساب</string>
     <string name="account_status">حالة حسابك</string>
-    <string name="account_update_success">لقد قمت بالترقية إلى النسخة الكاملة بنجاح.</string>
+    <string name="account_update_success">لقد قمت بالترقية إلى  بنجاح.</string>
     <string name="add_app">إضافة تطبيق</string>
     <string name="add_bookmark">إضافة للمفضلة</string>
     <string name="add_files_by_share">إضافة الملفات عن طريق المشاركة</string>
@@ -77,12 +77,12 @@
     <string name="add_time">وقت الاضافة:</string>
     <string name="added_a_bookmark">مفضلة مضافة</string>
     <string name="address_already_copied">تم نسخ رابط الموقع إلى الحافظة.</string>
-    <string name="advanced_account">النسخة الكاملة</string>
+    <string name="advanced_account"></string>
     <string name="advanced_account_about_to_expired_msg">فترة الصلاحية لمدة %1$d يوم المتبقية, إعادة الشحن الآن؟</string>
-    <string name="advanced_account_expired">النسخة الكاملة منتهية</string>
+    <string name="advanced_account_expired"> منتهية</string>
     <string name="advanced_account_expired_msg">انتهت مدة صلاحية حسابك المميز ، قم بإعادة الشحن الآن؟</string>
-    <string name="advanced_account_function">هذه النسخة الكاملة المميزة</string>
-    <string name="advanced_account_function_msg">قم بالترقية إلى النسخة الكاملة لاستخدام هذه الميزة وغيرها من المزايا.</string>
+    <string name="advanced_account_function">هذه  المميزة</string>
+    <string name="advanced_account_function_msg">قم بالترقية إلى  لاستخدام هذه الميزة وغيرها من المزايا.</string>
     <string name="advanced_setting">متقدم</string>
     <string name="advice">الاقتراحات</string>
     <string name="after_exit_app">بعد الخروج من التطبيق</string>
@@ -94,7 +94,7 @@
     <string name="alipay">Alipay</string>
     <string name="all_encrypted_files_export">سيتم فك تشفير جميع الملفات المشفرة (باستثناء الملفات الموجودة في المحذوفات) وتصديرها إلى المسار Locked/Export في دليل جذر الجهاز. هل أنت متأكد من التصدير؟</string>
     <string name="all_encrypted_files_restore">سيتم فك تشفير جميع الملفات المشفرة (باستثناء الملفات الموجودة في المحذوفات) واستعادتها إلى المسار الأصلي. هل أنت متأكد من استعادة؟</string>
-    <string name="allow_fingerprint_unlock_fake">السماح بالدخول عن طريق بصمة الإصبع (النسخة الكاملة)</string>
+    <string name="allow_fingerprint_unlock_fake">السماح بالدخول عن طريق بصمة الإصبع</string>
     <string name="allow_fingerprint_unlock_fake_explanation">يُسمح لبصمات الأصابع بالدخول على التطبيق من الحاسبة</string>
     <string name="already_copy_result">نسخ نتائج العملية</string>
     <string name="already_expired">منتهي</string>
@@ -128,7 +128,7 @@
     <string name="app_lock_fake">إخفاء القفل</string>
     <string name="app_lock_fake_explanation">عرض مربع حوار إيقاف جبري مزيف لمنع الآخرين من محاولة الدخول</string>
     <string name="app_lock_fake_introduce">إضغط مطولاً على زر \"موافق\"</string>
-    <string name="app_lock_fake_premium">إخفاء القفل (النسخة الكاملة)</string>
+    <string name="app_lock_fake_premium">إخفاء القفل</string>
     <string name="app_lock_help_part1">\"قفل التطبيق\" من خلال إمكانية الوصول إلى قفل التطبيقات ، تحتاج إلى التأكد من تشغيل مفتاح إمكانية الوصول والحفاظ على الخلفية قيد التشغيل.</string>
     <string name="app_lock_help_part2">"قد يتم إيقاف تشغيل مفتاح ميزة إمكانية الوصول بشكل غير متوقع ، يرجى تشغيل مفتاح ميزة إمكانية الوصول. 
 إذا قمت بإعادة فتح مفتاح الوصول ، فلا يزال لا يعمل ، حاول الخروج من التطبيق وإعادة تشغيله. إذا جربت الطريقة أعلاه ، ما زلت لم تحل المشكلة ، فأنت بحاجة إلى إعادة تشغيل جهازك. 
@@ -181,14 +181,14 @@
     <string name="backuping">"معالجة… 
 
 قد يستغرق هذا بضع دقائق. يرجى عدم إيقاف تشغيل الهاتف أو استخدام تطبيقات أخرى."</string>
-    <string name="bargain_sale_content_text">الآن قم بالترقية إلى النسخة الكاملة ، للبيع …</string>
+    <string name="bargain_sale_content_text">الآن قم بالترقية إلى  ، للبيع …</string>
     <string name="bargain_sale_msg">عرض مدى الحياة معروضة للبيع ، سينتهي العرض قريبًا!!</string>
     <string name="bargain_sale_title">خصم</string>
-    <string name="before_day">"%d  يوم مضى"</string>
+    <string name="before_day">"%d يوم مضى"</string>
     <string name="before_half_hour">نصف ساعة مضت</string>
-    <string name="before_hour">"%d  ساعة مضت"</string>
-    <string name="before_month">"%d  شهر مضى"</string>
-    <string name="before_year">"%d  سنة مضت"</string>
+    <string name="before_hour">"%d ساعة مضت"</string>
+    <string name="before_month">"%d شهر مضى"</string>
+    <string name="before_year">"%d سنة مضت"</string>
     <string name="binary_system">ثنائي</string>
     <string name="black_hole_intruduce">يمكن لـ بلاك هول تجميد التطبيقات التي نادراً ما تستخدمها وإخفاء التطبيقات التي لا تريد أن يراها الآخرون.</string>
     <string name="bottom">أسفل</string>
@@ -320,10 +320,10 @@
 أنشئت في: %2$s"</string>
     <string name="current_encrypt_mode_explanation">تشفير: يقوم بتشفير كل بتات الملف وهو مناسب للملفات الصغيرة عالية الأمان. مخفي: يعالج أسماء الملفات فقط وهو مناسب للملفات الكبيرة منخفضة الأمان.</string>
     <string name="current_open_number">رقم اللنشر الحالي هو %1$s, أنقر هنا للتغيير.</string>
-    <string name="custom_app_hide_wallpaper">خلفيات مخصصة (النسخة الكاملة)</string>
+    <string name="custom_app_hide_wallpaper">خلفيات مخصصة</string>
     <string name="custom_color">تخصيص لون</string>
     <string name="custom_define">تخصيص</string>
-    <string name="custom_picture">تخصيص صورة (النسخة الكاملة)</string>
+    <string name="custom_picture">تخصيص صورة</string>
     <string name="custom_picture_out_of_memory">يتأثر حجم الصورة ، قد يحدث بسهولة تجاوز سعة الذاكرة على الهواتف منخفضة الذاكرة أو عند عدم وجود ذاكرة كافية على الجهاز ، مما يؤدي إلى تعطل التطبيق.</string>
     <string name="custom_question">تخصيص السؤال</string>
     <string name="custom_wallpaper">خلفيات مخصصة</string>
@@ -451,7 +451,7 @@
     <string name="fake_calculator_icon_explanation">تبديل \"Locked\" كـ a \"Calculator\"</string>
     <string name="fake_icon">أيقونة التمويه</string>
     <string name="fake_icon_explanation">تبديل \"Locked\" كـ a \"Converter\"</string>
-    <string name="fake_icon_premium">أيقونة التمويه (النسخة الكاملة)</string>
+    <string name="fake_icon_premium">أيقونة التمويه</string>
     <string name="fake_icon_premium_explanation">تبديل \"Locked\" كـ a \"BlackHole\"</string>
     <string name="fake_icon_setting">أيقونة مزيفه</string>
     <string name="fake_lock_unlock">اقفال زر الاقفال المزيف</string>
@@ -492,7 +492,7 @@
     <string name="find_way">طرق الاسترداد</string>
     <string name="finger_identification_failed">غير قادر على التعرف على بصمات الأصابع ، لديك %1$d محاولات إضافية.</string>
     <string name="finger_identification_failed_one">غير قادر على التعرف على بصمات الأصابع ، لديك محاولة واحدة فقط.</string>
-    <string name="fingerprint_lock">إلغاء القفل بالبصمة (النسخة الكاملة)</string>
+    <string name="fingerprint_lock">إلغاء القفل بالبصمة</string>
     <string name="fingerprint_lock_explanation">إلغاء قفل التطبيق من خلال بصمة مسجلة</string>
     <string name="fingerprint_show">عرض بصمة القفل</string>
     <string name="fingerprint_show_explanation">فتح واجهة يعرض نمط الرقم السري</string>
@@ -518,11 +518,11 @@
     <string name="free_account_encrypt_file_count_msg">يمكن للحساب المجاني فقط إخفاء ما يصل إلى 100 ملف في نفس الوقت ، يمكنك الترقية إلى حساب ممتاز لإخفاء ملفات غير محدودة واستخدام ميزات أخرى.</string>
     <string name="free_account_hide_app_count_msg">يمكن للحساب المجاني فقط إخفاء ما يصل إلى 10 تطبيقات في نفس الوقت ، قم بالترقية إلى حساب ممتاز لإخفاء تطبيقات غير محدودة واستخدام ميزات أخرى.</string>
     <string name="free_trial">التجربة المجانية</string>
-    <string name="free_trial_msg">احصل على النسخة الكاملة لمدة 3 أيام مجانًا ، واستمتع بجميع المزايا!</string>
-    <string name="free_update_account">الحصول على النسخة الكاملة مجانا</string>
-    <string name="free_update_account_msg">احصل على النسخة الكاملة لمدة 3 أيام مجانًا ، واستمتع بالمزايا!</string>
-    <string name="free_update_advanced_account">احصل على النسخة الكاملة مجانا</string>
-    <string name="free_update_success">لقد قمت بالترقية إلى النسخة الكاملة مجانًا (صالح لمدة 3 أيام).</string>
+    <string name="free_trial_msg">احصل على  لمدة 3 أيام مجانًا ، واستمتع بجميع المزايا!</string>
+    <string name="free_update_account">Account settings</string>
+    <string name="free_update_account_msg">احصل على  لمدة 3 أيام مجانًا ، واستمتع بالمزايا!</string>
+    <string name="free_update_advanced_account">Account settings</string>
+    <string name="free_update_success">لقد قمت بالترقية إلى  مجانًا (صالح لمدة 3 أيام).</string>
     <string name="freeze">تجميد</string>
     <string name="friend_share">مشاركة</string>
     <string name="from_browser">من المتصفح</string>
@@ -557,7 +557,7 @@
     <string name="hide_app_icon">إخفاء أيقونة التطبيق</string>
     <string name="hide_app_icon_before_needs_prompt">يرجى تجربة الطرق التالية أولاً.</string>
     <string name="hide_app_icon_msg">بإستخدام ميزة \"إخفاء أيقونة التطبيق\", يجب التأكد من عدم قتل التطبيق. في بعض الحالات الخاصة اللانشرات المثبته قد تكون غير صالحة ، الاستمرار في تشغيله؟</string>
-    <string name="hide_app_icon_premium">إخفاء أيقونة التطبيق (النسخة الكاملة)</string>
+    <string name="hide_app_icon_premium">إخفاء أيقونة التطبيق</string>
     <string name="hide_app_success">%1$d تطبيقات تم إخفاءها بنجاح.</string>
     <string name="hide_app_unlimited">إخفاء تطبيقات غير محدود</string>
     <string name="hide_app_unlimited_explanation">لا توجد قيود على عدد التطبيقات المخفية في نفس الوقت</string>
@@ -622,7 +622,7 @@
     <string name="intruder_not_found">لم يتم إلتقاط صورة للمتطفل</string>
     <string name="intruder_shoot">أخذ صورة للمتسلل</string>
     <string name="intruder_shoot_explanation">إذا تم إدخال الرقم السري بشكل غير صحيح ، فسيتم التقاط صورة للمتسلل</string>
-    <string name="intruder_shoot_premium">أخذ صورة للمتسلل (النسخة الكاملة)</string>
+    <string name="intruder_shoot_premium">أخذ صورة للمتسلل</string>
     <string name="invalid_account">تم اكتشاف حسابك بشكل غير طبيعي. يرجى ترقية حسابك. إذا كان لديك أي اعتراض ، فيرجى الاتصال بالمطور لمعالجته!</string>
     <string name="just_now">هذه اللحظة</string>
     <string name="key_password3">CnUI</string>
@@ -666,7 +666,7 @@
     <string name="mock_space_password">رقم سري مزيف</string>
     <string name="mock_space_password_and_password_same">الكود الوهمي هو نفس كود فتح القفل</string>
     <string name="mock_space_password_explanation">إظهار محتوى مزيف عند إلغاء التأمين باستخدام الرقم السري المزيف</string>
-    <string name="mock_space_password_premium">رقم سري مزيف (النسخة الكاملة)</string>
+    <string name="mock_space_password_premium">رقم سري مزيف</string>
     <string name="mock_space_password_set_success">تم الضبط بنجاح</string>
     <string name="more_detail">تفاصيل اكثر</string>
     <string name="move">نقل</string>
@@ -862,7 +862,7 @@
     <string name="pay_price_us">US$%1$.2f</string>
     <string name="pay_record">سجلات الدفع</string>
     <string name="pay_success">تم الدفع</string>
-    <string name="pay_title">الحصول على النسخة الكاملة(%1$s)</string>
+    <string name="pay_title">Account settings</string>
     <string name="paying">جارِ الدفع</string>
     <string name="permission_btn_next">التالي</string>
     <string name="permission_camera">الكاميرا</string>
@@ -896,9 +896,9 @@
     <string name="privacy_policy">سياسة الخصوصية</string>
     <string name="privacy_policy_has_link"><u>سياسة الخصوصية</u></string>
     <string name="probation_account">تجريبي</string>
-    <string name="probation_account_about_to_expired_msg">فترة التجربة على وشك الانتهاء. الآن الترقية إلى النسخة الكاملة؟</string>
+    <string name="probation_account_about_to_expired_msg">فترة التجربة على وشك الانتهاء. الآن الترقية إلى ؟</string>
     <string name="probation_account_expired">التجريبي منتهي</string>
-    <string name="probation_account_expired_msg">انتهت صلاحية حسابك التجريبي ، اذهب للحصول على النسخة الكاملة؟</string>
+    <string name="probation_account_expired_msg">انتهت صلاحية حسابك التجريبي ، اذهب للحصول على ؟</string>
     <string name="process_lost_file_auto_success_msg">اكتمال المعالجة ، مسار الاسترداد هو: Locked/LostFileRestore في المسار الجذري للجهاز.</string>
     <string name="process_lost_file_success_msg">"اكتمال المعالجة ، مسار الاسترداد هو: Locked/LostFileRestore في المسار الجذري للجهاز. 
 
@@ -916,7 +916,7 @@
     <string name="random">عشوائي</string>
     <string name="random_keyboard">لوحة مفاتيح رقم سري عشوائي</string>
     <string name="random_keyboard_explanation">ستكون لوحة مفاتيح الرقم السري مختلفة في كل مرة</string>
-    <string name="random_keyboard_premium">لوحة مفاتيح رقم سري عشوائي (النسخة الكاملة)</string>
+    <string name="random_keyboard_premium">لوحة مفاتيح رقم سري عشوائي</string>
     <string name="random_skin">غلاف عشوائي</string>
     <string name="random_skin_explanation">اضبط اللون العشوائي عند بدء التشغيل</string>
     <string name="rate_5">تقييم بخمس ★</string>
@@ -988,7 +988,7 @@
     <string name="right">يمين</string>
     <string name="rock_close">هز للاغلاق</string>
     <string name="rock_close_explanation">هز الجوال للذهاب للشاشة الرئيسية</string>
-    <string name="rock_close_premium">هز للاغلاق (النسخة الكاملة)</string>
+    <string name="rock_close_premium">هز للاغلاق</string>
     <string name="roger">فهمتك</string>
     <string name="rotate">تدوير</string>
     <string name="s1">حفظ الصورة</string>
@@ -1011,7 +1011,7 @@
     <string name="screen_off_rehide_app">سيتم إعادة إخفاء التطبيق ، بعد إيقاف الشاشة.</string>
     <string name="screen_shoot_forbid">حظر إلتقاط صورة للشاشة</string>
     <string name="screen_shoot_forbid_explanation">حظر لقطات الشاشة لجميع الواجهات في التطبيق</string>
-    <string name="screen_shoot_forbid_premium">حظر إلتقاط صورة للشاشة (النسخة الكاملة)</string>
+    <string name="screen_shoot_forbid_premium">حظر إلتقاط صورة للشاشة</string>
     <string name="screen_short">إلتقاط صورة للشاشة</string>
     <string name="sd_card">بطاقة الذاكرة</string>
     <string name="search">بحث</string>
@@ -1132,7 +1132,7 @@
     <string name="theme">الثيم</string>
     <string name="theme_change">إدارة الثيمات</string>
     <string name="theme_change_explanation">"Customize the app's look-and-feel, the way you want to"</string>
-    <string name="theme_manager">إدارة الثيمات (النسخة الكاملة)</string>
+    <string name="theme_manager">إدارة الثيمات</string>
     <string name="theme_manager_cal">إدارة الثيمات</string>
     <string name="three_minute">ثلاث دقائق</string>
     <string name="three_time">ثلاث مرات</string>
@@ -1176,16 +1176,16 @@
     <string name="unlock_mode_number">الرقم السري</string>
     <string name="unlock_mode_setting">نوع القفل</string>
     <string name="unlock_mode_time">الكود الوقتي</string>
-    <string name="unlock_mode_time_premium">الكود الوقتي (النسخة الكاملة)</string>
+    <string name="unlock_mode_time_premium">الكود الوقتي</string>
     <string name="unlock_wallpaper">خلفية شاشة القفل</string>
     <string name="unregister_email">عنوان البريد الإلكتروني غير مسجل.</string>
     <string name="update">الترقية</string>
-    <string name="update_account">إحصل على النسخة الكاملة</string>
-    <string name="update_and_restore_account">الذهاب للنسخة الكاملة / استعادة المشتريات</string>
+    <string name="update_account">Account settings</string>
+    <string name="update_and_restore_account">Account settings</string>
     <string name="update_app">تحديث</string>
     <string name="update_content">التغيير:</string>
     <string name="update_now">الترقية الآن</string>
-    <string name="update_to_advanced_account">الحصول على النسخة الكاملة</string>
+    <string name="update_to_advanced_account">Account settings</string>
     <string name="updating_account_info">تحديث معلومات الحساب …</string>
     <string name="upgrading_database">جاري ترقية قاعدة البيانات …</string>
     <string name="use_fingerprint_unlock">استخدام البصمة للفتح</string>

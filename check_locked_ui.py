@@ -157,3 +157,10 @@ for f in ui.glob('*.smali'):
     if re.search(r'const-class [vp]\d+, L[^;]+/ChooseModeActivity;', f.read_text()):
         raise ValueError('Old chooser reference in '+f.name)
 print('No direct chooser launches found')
+
+# The account-filter fix must stay present: folder/file queries are filtered by
+# account, so a vault written under an earlier PIN only renders when every
+# account found in the vault is part of the filter list.
+z7_text = (base / "smali_classes2/z7.smali").read_text()
+check(z7_text.count("goto_scan") >= 3, "Vault account discovery removed from z7")
+check("loadAll()Ljava/util/List;" in z7_text, "Vault account discovery does not read folders")

@@ -10,9 +10,10 @@ Modified by **itsnilith**. Target version: **v1.0.0-beta**.
 
 ## Status
 
-The source and release APK are built locally. Static UI checks passed; the
-existing install has reached the PIN screen on the target device. Some first-run
-and vault screens still need hands-on validation. See [release notes](RELEASE_NOTES.md).
+The source and release APK are built locally. Static UI checks pass, and the
+build was exercised on a device against a real vault: unlocking shows the
+folder grid with item counts and folders open with decrypted thumbnails. See
+[release notes](RELEASE_NOTES.md).
 
 Package ID: `com.itsnilith.locked`.
 
@@ -47,11 +48,20 @@ This is a decompiled rebuild, not an upstream source release. The original
 application and bundled third-party components may have separate copyrights or
 licenses. See [NOTICE.md](NOTICE.md) before redistributing the combined APK.
 
+## Vault accounts
+
+Folders and files inside a vault are tagged with the account that was active
+when they were added, and every query filters on the current account. If the
+unlock PIN is changed, older rows keep the previous tag and the vault can look
+empty even though the database opens fine. This build also registers the
+accounts already present in the vault for those reads, so existing files stay
+visible. It is a read-only change: no row is rewritten, re-tagged or
+re-encrypted, and the vault files are never touched.
+
 ## A small caution
 
-The previous APK reached the PIN screen. The full path through setup, unlock,
-and file recovery remains unverified. Do not use this beta for the only copy
-of important files.
+This beta has been exercised against a real vault, but it is still a beta.
+Do not use it as the only copy of important files.
 
 ## License
 
